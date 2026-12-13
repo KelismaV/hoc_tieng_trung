@@ -1,14 +1,58 @@
-import { useState } from 'react';
-import { ChevronLeft, ChevronRight, RotateCw, Layers, List, BookmarkPlus } from 'lucide-react';
+import { useEffect, useRef, useState } from 'react';
+import {
+  ChevronLeft,
+  ChevronRight,
+  RotateCw,
+  Layers,
+  List,
+  BookmarkPlus,
+  Headphones,
+  Square,
+} from 'lucide-react';
 import SpeakButton from './SpeakButton';
 import ColoredPinyin from './ColoredPinyin';
+import { speakChinese } from '../utils/speech';
 
 export default function VocabFlashcardTab({ words, speechRate, onRateWord }) {
   const [viewMode, setViewMode] = useState('card'); // card | list
   const [index, setIndex] = useState(0);
   const [flipped, setFlipped] = useState(false);
+  const [passiveListening, setPassiveListening] = useState(false);
+  const timerRef = useRef(null);
 
   const current = words[index];
+
+  // Hands-free passive listening: speaks current word, auto-advances after 3 seconds
+  useEffect(() => {
+    if (!passiveListening || words.length === 0) {
+      if (timerRef.current) clearTimeout(timerRef.current);
+      return;
+    }
+
+    const activeWord = words[index];
+    speakChinese(activeWord.hanzi, speechRate);
+
+    timerRef.current = setTimeout(() => {
+      setFlipped(false);
+      setIndex((prev) => (prev + 1) % words.length);
+    }, 3000);
+
+    return () => {
+      if (timerRef.current) clearTimeout(timerRef.current);
+    };
+  }, [passiveListening, index, words, speechRate]);
+
+  const togglePassiveListening = () => {
+    if (passiveListening) {
+      setPassiveListening(false);
+      if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
+        window.speechSynthesis.cancel();
+      }
+    } else {
+      setFlipped(false);
+      setPassiveListening(true);
+    }
+  };
 
   const handleNext = () => {
     setFlipped(false);
@@ -27,32 +71,47 @@ export default function VocabFlashcardTab({ words, speechRate, onRateWord }) {
 
   return (
     <div className="space-y-5">
-      {/* Mode Switcher */}
-      <div className="flex items-center justify-between">
+      {/* Mode Switcher & Passive Listening */}
+      <div className="flex flex-wrap items-center justify-between gap-2">
         <div className="text-sm text-slate-600 font-medium">
           Từ vựng Unit: <span className="font-bold text-slate-900">{words.length} từ</span>
         </div>
-        <div className="flex gap-1 bg-slate-100 p-1 rounded-xl">
+        <div className="flex flex-wrap items-center gap-2">
           <button
             type="button"
-            onClick={() => setViewMode('card')}
-            className={`flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold transition cursor-pointer ${
-              viewMode === 'card' ? 'bg-white text-slate-900 shadow-sm' : 'text-slate-600'
+            onClick={togglePassiveListening}
+            className={`flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold border transition cursor-pointer ${
+              passiveListening
+                ? 'bg-rose-600 text-white border-rose-600 animate-pulse shadow-sm'
+                : 'bg-indigo-50 hover:bg-indigo-100 text-indigo-700 border-indigo-200'
             }`}
           >
-            <Layers className="w-3.5 h-3.5" />
-            Flashcard
+            {passiveListening ? <Square className="w-3.5 h-3.5 fill-current" /> : <Headphones className="w-3.5 h-3.5" />}
+            <span>{passiveListening ? `Đang nghe (${index + 1}/${words.length})` : 'Nghe toàn bộ từ vựng (3s)'}</span>
           </button>
-          <button
-            type="button"
-            onClick={() => setViewMode('list')}
-            className={`flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold transition cursor-pointer ${
-              viewMode === 'list' ? 'bg-white text-slate-900 shadow-sm' : 'text-slate-600'
-            }`}
-          >
-            <List className="w-3.5 h-3.5" />
-            Danh sách
-          </button>
+
+          <div className="flex gap-1 bg-slate-100 p-1 rounded-xl">
+            <button
+              type="button"
+              onClick={() => setViewMode('card')}
+              className={`flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold transition cursor-pointer ${
+                viewMode === 'card' ? 'bg-white text-slate-900 shadow-sm' : 'text-slate-600'
+              }`}
+            >
+              <Layers className="w-3.5 h-3.5" />
+              Flashcard
+            </button>
+            <button
+              type="button"
+              onClick={() => setViewMode('list')}
+              className={`flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold transition cursor-pointer ${
+                viewMode === 'list' ? 'bg-white text-slate-900 shadow-sm' : 'text-slate-600'
+              }`}
+            >
+              <List className="w-3.5 h-3.5" />
+              Danh sách
+            </button>
+          </div>
         </div>
       </div>
 

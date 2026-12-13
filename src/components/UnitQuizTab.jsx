@@ -187,11 +187,11 @@ export default function UnitQuizTab({
 
   return (
     <div className="space-y-6">
-      <div className="bg-indigo-50 border border-indigo-200 rounded-2xl p-4 flex items-center justify-between gap-3">
+      <div className="bg-gradient-to-r from-amber-50 to-orange-50 border border-amber-200 rounded-2xl p-4 flex items-center justify-between gap-3">
         <div>
-          <h3 className="font-bold text-indigo-950 text-sm">Bài kiểm tra tổng hợp 4 kỹ năng</h3>
-          <p className="text-xs text-indigo-700 mt-0.5">
-            Đạt từ 60% trở lên để mở khóa Unit tiếp theo & nhận +50 XP. Các từ làm sai sẽ tự động thêm vào Sổ tay SRS.
+          <h3 className="font-bold text-amber-950 text-sm">🏆 Thử thách mở khóa (Unit Boss Quiz)</h3>
+          <p className="text-xs text-amber-800 mt-0.5">
+            Đạt tối thiểu <strong>80%</strong> điểm để mở khóa Unit tiếp theo & nhận +60 XP. Các từ làm sai sẽ tự động thêm vào Sổ tay SRS.
           </p>
         </div>
       </div>
@@ -405,9 +405,9 @@ export default function UnitQuizTab({
               </span>
             </div>
             <p className="text-xs text-slate-300">
-              {scorePercent >= 60
-                ? 'Chúc mừng! Bạn đã vượt qua bài kiểm tra, nhận +50 XP và mở khóa Unit tiếp theo.'
-                : 'Cần đạt tối thiểu 60% để mở khóa Unit tiếp theo. Hãy thử lại nhé!'}
+              {scorePercent >= 80
+                ? '🎉 Chúc mừng! Bạn đã chinh phục Unit Boss Quiz (≥ 80%), nhận +60 XP và mở khóa Unit tiếp theo!'
+                : 'Bạn cần đạt tối thiểu 80% để mở khóa Unit tiếp theo. Hãy ôn lại và thử lại nhé!'}
             </p>
           </div>
           <div className="flex gap-2 shrink-0">

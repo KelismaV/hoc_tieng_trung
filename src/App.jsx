@@ -8,6 +8,7 @@ import SrsReviewCenter from './components/SrsReviewCenter';
 import GradedReading from './components/GradedReading';
 import HskMockTest from './components/HskMockTest';
 import SettingsModal from './components/SettingsModal';
+import StageChallengeModal from './components/StageChallengeModal';
 import {
   ROADMAP_STAGES,
   loadLevelData,
@@ -37,6 +38,7 @@ export default function App() {
   const [mockTestsData, setMockTestsData] = useState(null);
   const [loading, setLoading] = useState(false);
   const [settingsOpen, setSettingsOpen] = useState(false);
+  const [activeChallenge, setActiveChallenge] = useState(null);
 
   useEffect(() => {
     saveState(appState);
@@ -99,8 +101,8 @@ export default function App() {
   const handleCompleteUnit = (unitId, words, level, score) => {
     setAppState((prev) => {
       let next = enrollUnitWordsInSrs(prev, words, level, unitId);
-      if (score >= 60) {
-        next = awardXpAndStreak(next, 50);
+      if (score >= 80) {
+        next = awardXpAndStreak(next, 60);
         const completed = next.completedUnits.includes(unitId)
           ? next.completedUnits
           : [...next.completedUnits, unitId];
@@ -166,6 +168,63 @@ export default function App() {
 
   const handleCompleteExam = (xpGain) => {
     setAppState((prev) => awardXpAndStreak(prev, xpGain));
+  };
+
+  const handleStartJumpAhead = async (stage) => {
+    setLoading(true);
+    try {
+      const levelData = await loadLevelData(stage.level);
+      const allWords = levelData.units.flatMap((u) => u.words);
+      setActiveChallenge({
+        type: 'jump',
+        level: stage.level,
+        title: `Thi vượt cấp ${stage.level.toUpperCase()}`,
+        words: allWords,
+        unitIds: stage.unitsMeta.map((u) => u.id),
+        xpReward: 150,
+      });
+    } finally {
+      setLoading(false);
+    }
+  };
+
+  const handleStartCheckpoint = async (stage, fromUnit, toUnit, checkpointId) => {
+    setLoading(true);
+    try {
+      const levelData = await loadLevelData(stage.level);
+      const targetUnits = levelData.units.filter(
+        (u) => u.unitNumber >= fromUnit && u.unitNumber <= toUnit
+      );
+      const words = targetUnits.flatMap((u) => u.words);
+      setActiveChallenge({
+        type: 'checkpoint',
+        level: stage.level,
+        checkpointId,
+        title: `Checkpoint ${stage.level.toUpperCase()} (Unit ${fromUnit}–${toUnit})`,
+        words,
+        xpReward: 100,
+      });
+    } finally {
+      setLoading(false);
+    }
+  };
+
+  const handlePassChallenge = (challenge) => {
+    setAppState((prev) => {
+      let next = awardXpAndStreak(prev, challenge.xpReward);
+      if (challenge.type === 'jump' && challenge.unitIds) {
+        const mergedUnlocked = Array.from(
+          new Set([...(next.unlockedUnits || []), ...challenge.unitIds])
+        );
+        next = { ...next, unlockedUnits: mergedUnlocked };
+      } else if (challenge.type === 'checkpoint' && challenge.checkpointId) {
+        const mergedCps = Array.from(
+          new Set([...(next.completedCheckpoints || []), challenge.checkpointId])
+        );
+        next = { ...next, completedCheckpoints: mergedCps };
+      }
+      return next;
+    });
   };
 
   const handleResetState = () => {
@@ -260,10 +319,13 @@ export default function App() {
       <LearningPath
         unlockedUnits={appState.unlockedUnits}
         completedUnits={appState.completedUnits}
+        completedCheckpoints={appState.completedCheckpoints}
         unitScores={appState.unitScores}
         testUnlockAll={appState.testUnlockAll}
         onToggleTestUnlock={handleToggleTestUnlock}
         onOpenUnit={handleOpenUnit}
+        onStartJumpAhead={handleStartJumpAhead}
+        onStartCheckpoint={handleStartCheckpoint}
         srsCount={Object.keys(appState.srsItems).length}
       />
     );
@@ -293,6 +355,14 @@ export default function App() {
         onToggleSpeechRate={handleToggleSpeechRate}
         onToggleTestUnlock={handleToggleTestUnlock}
       />
+      {activeChallenge && (
+        <StageChallengeModal
+          challenge={activeChallenge}
+          speechRate={appState.speechRate}
+          onClose={() => setActiveChallenge(null)}
+          onPass={handlePassChallenge}
+        />
+      )}
     </div>
   );
 }

@@ -1,8 +1,8 @@
 import { useState } from 'react';
-import { ArrowLeft, BookOpen, PenTool, BookMarked, CheckSquare } from 'lucide-react';
+import { ArrowLeft, BookOpen, MessageSquare, Dumbbell, Trophy } from 'lucide-react';
 import VocabFlashcardTab from './VocabFlashcardTab';
-import WritingPracticeTab from './WritingPracticeTab';
-import GrammarTab from './GrammarTab';
+import MiniDialogueTab from './MiniDialogueTab';
+import ProgressivePracticeTab from './ProgressivePracticeTab';
 import UnitQuizTab from './UnitQuizTab';
 
 export default function UnitWorkspace({
@@ -16,13 +16,13 @@ export default function UnitWorkspace({
   onRecordMistake,
   onCompleteUnit,
 }) {
-  const [activeTab, setActiveTab] = useState('vocab'); // vocab | write | grammar | quiz
+  const [activeTab, setActiveTab] = useState('vocab'); // vocab | dialogue | practice | boss
 
   const tabs = [
     { id: 'vocab', label: '1. Từ vựng', icon: BookOpen },
-    { id: 'write', label: '2. Luyện viết', icon: PenTool },
-    { id: 'grammar', label: '3. Ngữ pháp', icon: BookMarked },
-    { id: 'quiz', label: '4. Kiểm tra', icon: CheckSquare },
+    { id: 'dialogue', label: '2. Hội thoại', icon: MessageSquare },
+    { id: 'practice', label: '3. Luyện tập', icon: Dumbbell },
+    { id: 'boss', label: '4. Thử thách', icon: Trophy },
   ];
 
   return (
@@ -49,7 +49,7 @@ export default function UnitWorkspace({
         </div>
       </div>
 
-      {/* 4-Skill Tab Bar */}
+      {/* 4-Step Progressive Tab Bar */}
       <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 bg-white p-1.5 rounded-2xl border border-slate-200">
         {tabs.map((t) => {
           const Icon = t.icon;
@@ -72,7 +72,7 @@ export default function UnitWorkspace({
         })}
       </div>
 
-      {/* Active Skill Content */}
+      {/* Active Step Content */}
       {activeTab === 'vocab' && (
         <VocabFlashcardTab
           words={unit.words}
@@ -81,15 +81,23 @@ export default function UnitWorkspace({
         />
       )}
 
-      {activeTab === 'write' && (
-        <WritingPracticeTab words={unit.words} speechRate={speechRate} />
+      {activeTab === 'dialogue' && (
+        <MiniDialogueTab
+          unit={unit}
+          grammarPoints={grammarPoints}
+          speechRate={speechRate}
+        />
       )}
 
-      {activeTab === 'grammar' && (
-        <GrammarTab grammarPoints={grammarPoints} speechRate={speechRate} />
+      {activeTab === 'practice' && (
+        <ProgressivePracticeTab
+          unit={unit}
+          speechRate={speechRate}
+          onRecordMistake={(word) => onRecordMistake(word, level, unit.id)}
+        />
       )}
 
-      {activeTab === 'quiz' && (
+      {activeTab === 'boss' && (
         <UnitQuizTab
           unit={unit}
           speechRate={speechRate}
