@@ -14,7 +14,6 @@ import {
   loadLevelData,
   loadGrammarData,
   loadReadingData,
-  loadMockTestsData,
 } from './utils/dataLoader';
 import {
   getInitialState,
@@ -35,7 +34,6 @@ export default function App() {
   const [activeUnitRef, setActiveUnitRef] = useState(null); // { level, unitId }
   const [loadedData, setLoadedData] = useState(null); // { levelData, grammarMap }
   const [readingData, setReadingData] = useState(null);
-  const [mockTestsData, setMockTestsData] = useState(null);
   const [loading, setLoading] = useState(false);
   const [settingsOpen, setSettingsOpen] = useState(false);
   const [activeChallenge, setActiveChallenge] = useState(null);
@@ -140,6 +138,16 @@ export default function App() {
     setAppState((prev) => recordWordMistake(prev, word, level, unitId));
   };
 
+  const handleRecordExamMistakes = (wrongItems) => {
+    setAppState((prev) => {
+      let next = prev;
+      for (const item of wrongItems) {
+        next = recordWordMistake(next, item.word, item.level, item.unitId);
+      }
+      return next;
+    });
+  };
+
   const handleSelectTab = async (tab) => {
     setActiveTab(tab);
     if (tab === 'path') {
@@ -151,15 +159,6 @@ export default function App() {
       try {
         const d = await loadReadingData();
         setReadingData(d);
-      } finally {
-        setLoading(false);
-      }
-    }
-    if (tab === 'mock' && !mockTestsData) {
-      setLoading(true);
-      try {
-        const d = await loadMockTestsData();
-        setMockTestsData(d);
       } finally {
         setLoading(false);
       }
@@ -257,12 +256,12 @@ export default function App() {
       );
     }
 
-    if (activeTab === 'mock' && mockTestsData) {
+    if (activeTab === 'mock') {
       return (
         <HskMockTest
-          data={mockTestsData}
           speechRate={appState.speechRate}
           onCompleteExam={handleCompleteExam}
+          onRecordMistakes={handleRecordExamMistakes}
         />
       );
     }
