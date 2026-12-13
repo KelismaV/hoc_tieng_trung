@@ -1,0 +1,429 @@
+{
+  "g-hsk1-u1-1": {
+    "id": "g-hsk1-u1-1",
+    "level": "hsk1",
+    "title": "Câu định nghĩa với 是 (shì)",
+    "formula": "Chủ ngữ + 是 / 不是 + Danh từ",
+    "summary": "Dùng để giới thiệu tên, nghề nghiệp, quốc tịch. Dạng phủ định dùng 不是 (bú shì).",
+    "examples": [
+      {
+        "zh": "我是越南人。",
+        "py": "Wǒ shì Yuènánrén.",
+        "vi": "Tôi là người Việt Nam.",
+        "parts": [
+          { "text": "我", "role": "Chủ ngữ" },
+          { "text": "是", "role": "Động từ" },
+          { "text": "越南人", "role": "Tân ngữ" }
+        ]
+      },
+      {
+        "zh": "他不是老师。",
+        "py": "Tā bú shì lǎoshī.",
+        "vi": "Anh ấy không phải là giáo viên.",
+        "parts": [
+          { "text": "他", "role": "Chủ ngữ" },
+          { "text": "不是", "role": "Phủ định" },
+          { "text": "老师", "role": "Tân ngữ" }
+        ]
+      }
+    ]
+  },
+  "g-hsk1-u1-2": {
+    "id": "g-hsk1-u1-2",
+    "level": "hsk1",
+    "title": "Câu hỏi Có/Không với 吗 (ma) & Từ hỏi 什么",
+    "formula": "Câu trần thuật + 吗？ | Chủ ngữ + 叫 + 什么 (名字)？",
+    "summary": "Thêm trợ từ nghi vấn 吗 vào cuối câu trần thuật để tạo câu hỏi Có/Không. Dùng 什么 (cái gì) giữ nguyên vị trí câu trả lời.",
+    "examples": [
+      {
+        "zh": "你是学生吗？",
+        "py": "Nǐ shì xuésheng ma?",
+        "vi": "Bạn là học sinh phải không?",
+        "parts": [
+          { "text": "你是学生", "role": "Mệnh đề" },
+          { "text": "吗？", "role": "Trợ từ hỏi" }
+        ]
+      },
+      {
+        "zh": "你叫什么名字？",
+        "py": "Nǐ jiào shénme míngzi?",
+        "vi": "Bạn tên là gì?",
+        "parts": [
+          { "text": "你", "role": "Chủ ngữ" },
+          { "text": "叫", "role": "Động từ" },
+          { "text": "什么名字", "role": "Đại từ hỏi" }
+        ]
+      }
+    ]
+  },
+  "g-hsk1-u2-1": {
+    "id": "g-hsk1-u2-1",
+    "level": "hsk1",
+    "title": "Biểu thị sở hữu với 有 (yǒu) & 没有 (méiyǒu)",
+    "formula": "Chủ ngữ + 有 / 没有 + Danh từ",
+    "summary": "Diễn đạt 'có' hoặc 'không có'. Lưu ý: phủ định của 有 luôn là 没有, KHÔNG dùng 不有.",
+    "examples": [
+      {
+        "zh": "我有两个朋友。",
+        "py": "Wǒ yǒu liǎng gè péngyou.",
+        "vi": "Tôi có hai người bạn.",
+        "parts": [
+          { "text": "我", "role": "Chủ ngữ" },
+          { "text": "有", "role": "Sở hữu" },
+          { "text": "两个朋友", "role": "Số + Lượng + Danh" }
+        ]
+      },
+      {
+        "zh": "我没有中国朋友。",
+        "py": "Wǒ méiyǒu Zhōngguó péngyou.",
+        "vi": "Tôi không có bạn Trung Quốc.",
+        "parts": [
+          { "text": "我", "role": "Chủ ngữ" },
+          { "text": "没有", "role": "Phủ định" },
+          { "text": "中国朋友", "role": "Tân ngữ" }
+        ]
+      }
+    ]
+  },
+  "g-hsk1-u2-2": {
+    "id": "g-hsk1-u2-2",
+    "level": "hsk1",
+    "title": "Số từ + Lượng từ + Danh từ (个)",
+    "formula": "Số từ (一, 两, 三…) + Lượng từ (个, 口…) + Danh từ",
+    "summary": "Trong tiếng Trung, khi đếm danh từ bắt buộc phải có lượng từ ở giữa. Khi đi với lượng từ, số 2 dùng 两 (liǎng) thay vì 二.",
+    "examples": [
+      {
+        "zh": "我家有三口人。",
+        "py": "Wǒ jiā yǒu sān kǒu rén.",
+        "vi": "Nhà tôi có ba người.",
+        "parts": [
+          { "text": "三", "role": "Số từ" },
+          { "text": "口", "role": "Lượng từ" },
+          { "text": "人", "role": "Danh từ" }
+        ]
+      },
+      {
+        "zh": "一个老师",
+        "py": "yí gè lǎoshī",
+        "vi": "một thầy/cô giáo",
+        "parts": [
+          { "text": "一", "role": "Số từ" },
+          { "text": "个", "role": "Lượng từ" },
+          { "text": "老师", "role": "Danh từ" }
+        ]
+      }
+    ]
+  },
+  "g-hsk2-u1-1": {
+    "id": "g-hsk2-u1-1",
+    "level": "hsk2",
+    "title": "Vị trí trạng ngữ thời gian (每天 / 早上)",
+    "formula": "Chủ ngữ + Thời gian + Động từ + Tân ngữ (hoặc Thời gian + Chủ ngữ + …)",
+    "summary": "Khác với tiếng Việt, thời gian trong tiếng Trung luôn đứng TRƯỚC động từ (ngay trước hoặc ngay sau chủ ngữ), không đứng cuối câu.",
+    "examples": [
+      {
+        "zh": "我每天早上跑步。",
+        "py": "Wǒ měitiān zǎoshang pǎobù.",
+        "vi": "Mỗi sáng tôi đều chạy bộ.",
+        "parts": [
+          { "text": "我", "role": "Chủ ngữ" },
+          { "text": "每天早上", "role": "Thời gian" },
+          { "text": "跑步", "role": "Động từ" }
+        ]
+      },
+      {
+        "zh": "今天下午我休息。",
+        "py": "Jīntiān xiàwǔ wǒ xiūxi.",
+        "vi": "Chiều nay tôi nghỉ ngơi.",
+        "parts": [
+          { "text": "今天下午", "role": "Thời gian" },
+          { "text": "我", "role": "Chủ ngữ" },
+          { "text": "休息", "role": "Động từ" }
+        ]
+      }
+    ]
+  },
+  "g-hsk2-u1-2": {
+    "id": "g-hsk2-u1-2",
+    "level": "hsk2",
+    "title": "Câu nhân quả: 因为…，所以…",
+    "formula": "因为 + [Nguyên nhân]，所以 + [Kết quả]",
+    "summary": "Diễn đạt mối quan hệ nguyên nhân - kết quả ('Bởi vì... cho nên...'). Trong tiếng Trung thường dùng cả cặp 因为…所以…",
+    "examples": [
+      {
+        "zh": "因为生病了，所以我没去上课。",
+        "py": "Yīnwèi shēngbìng le, suǒyǐ wǒ méi qù shàngkè.",
+        "vi": "Vì bị ốm nên tôi đã không đi học.",
+        "parts": [
+          { "text": "因为", "role": "Liên từ" },
+          { "text": "生病了", "role": "Nguyên nhân" },
+          { "text": "所以", "role": "Liên từ" },
+          { "text": "我没去上课", "role": "Kết quả" }
+        ]
+      },
+      {
+        "zh": "因为时间不够，所以我们坐出租车。",
+        "py": "Yīnwèi shíjiān bú gòu, suǒyǐ wǒmen zuò chūzūchē.",
+        "vi": "Vì không đủ thời gian nên chúng tôi đi taxi.",
+        "parts": [
+          { "text": "因为", "role": "Nguyên nhân" },
+          { "text": "时间不够", "role": "Mệnh đề 1" },
+          { "text": "所以", "role": "Kết quả" },
+          { "text": "我们坐出租车", "role": "Mệnh đề 2" }
+        ]
+      }
+    ]
+  },
+  "g-hsk2-u2-1": {
+    "id": "g-hsk2-u2-1",
+    "level": "hsk2",
+    "title": "Câu so sánh hơn với 比 (bǐ)",
+    "formula": "A + 比 + B + Tính từ (+ 一点儿 / 得多)",
+    "summary": "Dùng để so sánh A hơn B ở tính chất nào đó. Lưu ý: KHÔNG dùng 很 (rất) trước tính từ trong câu chữ 比.",
+    "examples": [
+      {
+        "zh": "这件衣服比那件贵。",
+        "py": "Zhè jiàn yīfu bǐ nà jiàn guì.",
+        "vi": "Bộ quần áo này đắt hơn bộ kia.",
+        "parts": [
+          { "text": "这件衣服", "role": "A" },
+          { "text": "比", "role": "So sánh" },
+          { "text": "那件", "role": "B" },
+          { "text": "贵", "role": "Tính từ" }
+        ]
+      },
+      {
+        "zh": "今天比昨天冷一点儿。",
+        "py": "Jīntiān bǐ zuótiān lěng yìdiǎnr.",
+        "vi": "Hôm nay lạnh hơn hôm qua một chút.",
+        "parts": [
+          { "text": "今天", "role": "A" },
+          { "text": "比", "role": "So sánh" },
+          { "text": "昨天", "role": "B" },
+          { "text": "冷一点儿", "role": "Tính từ + Mức độ" }
+        ]
+      }
+    ]
+  },
+  "g-hsk2-u2-2": {
+    "id": "g-hsk2-u2-2",
+    "level": "hsk2",
+    "title": "Câu chuyển ngoặt: 虽然…，但是…",
+    "formula": "虽然 + [Vế 1]，但是 + [Vế 2]",
+    "summary": "Diễn đạt 'Tuy... nhưng...'. Hai liên từ này có thể đi cùng nhau trong câu để nhấn mạnh sự tương phản.",
+    "examples": [
+      {
+        "zh": "虽然很贵，但是很好看。",
+        "py": "Suīrán hěn guì, dànshì hěn hǎokàn.",
+        "vi": "Tuy rất đắt nhưng rất đẹp.",
+        "parts": [
+          { "text": "虽然", "role": "Nhượng bộ" },
+          { "text": "很贵", "role": "Vế 1" },
+          { "text": "但是", "role": "Chuyển ngoặt" },
+          { "text": "很好看", "role": "Vế 2" }
+        ]
+      },
+      {
+        "zh": "虽然他很累，但是还在工作。",
+        "py": "Suīrán tā hěn lèi, dànshì hái zài gōngzuò.",
+        "vi": "Tuy anh ấy rất mệt nhưng vẫn đang làm việc.",
+        "parts": [
+          { "text": "虽然", "role": "Nhượng bộ" },
+          { "text": "他很累", "role": "Vế 1" },
+          { "text": "但是", "role": "Chuyển ngoặt" },
+          { "text": "还在工作", "role": "Vế 2" }
+        ]
+      }
+    ]
+  },
+  "g-hsk3-u1-1": {
+    "id": "g-hsk3-u1-1",
+    "level": "hsk3",
+    "title": "Câu chữ 把 (bǎ) — Xử lý đối tượng",
+    "formula": "Chủ ngữ + 把 + Tân ngữ + Động từ + Thành phần khác (了 / 在… / 出来…)",
+    "summary": "Nhấn mạnh hành động tác động làm thay đổi vị trí hoặc trạng thái của tân ngữ. Động từ phía sau KHÔNG được đứng trơ một mình.",
+    "examples": [
+      {
+        "zh": "请把护照拿出来。",
+        "py": "Qǐng bǎ hùzhào ná chūlái.",
+        "vi": "Vui lòng lấy hộ chiếu ra.",
+        "parts": [
+          { "text": "请", "role": "Mời" },
+          { "text": "把", "role": "Giới từ 把" },
+          { "text": "护照", "role": "Tân ngữ" },
+          { "text": "拿出来", "role": "Động từ + Bổ ngữ" }
+        ]
+      },
+      {
+        "zh": "他把地图放在桌子上了。",
+        "py": "Tā bǎ dìtú fàng zài zhuōzi shàng le.",
+        "vi": "Anh ấy đã đặt bản đồ lên bàn rồi.",
+        "parts": [
+          { "text": "他", "role": "Chủ ngữ" },
+          { "text": "把地图", "role": "把 + Tân ngữ" },
+          { "text": "放在桌子上了", "role": "Động từ + Vị trí + 了" }
+        ]
+      }
+    ]
+  },
+  "g-hsk3-u1-2": {
+    "id": "g-hsk3-u1-2",
+    "level": "hsk3",
+    "title": "Giới từ chỉ phương hướng: 向 / 往 + Phương hướng + Động từ",
+    "formula": "向 / 往 + [Phương hướng: 前, 后, 左, 右] + [Động từ: 走, 拐, 看]",
+    "summary": "Dùng để chỉ đường và phương hướng di chuyển.",
+    "examples": [
+      {
+        "zh": "一直向前走，然后向右拐。",
+        "py": "Yìzhí xiàng qián zǒu, ránhòu xiàng yòu guǎi.",
+        "vi": "Đi thẳng về phía trước, sau đó rẽ phải.",
+        "parts": [
+          { "text": "一直", "role": "Thẳng" },
+          { "text": "向前", "role": "Hướng trước" },
+          { "text": "走", "role": "Động từ" },
+          { "text": "向右拐", "role": "Rẽ phải" }
+        ]
+      }
+    ]
+  },
+  "g-hsk3-u2-1": {
+    "id": "g-hsk3-u2-1",
+    "level": "hsk3",
+    "title": "Bổ ngữ kết quả (完 / 懂 / 清楚)",
+    "formula": "Động từ + [完 / 懂 / 清楚 / 见] (+ 了) | Phủ định: 没 + Động từ + Bổ ngữ",
+    "summary": "Đứng ngay sau động từ để nói rõ kết quả của hành động: 做完 (làm xong), 听懂 (nghe hiểu), 看清楚 (nhìn rõ).",
+    "examples": [
+      {
+        "zh": "我听懂老师的话了。",
+        "py": "Wǒ tīng dǒng lǎoshī de huà le.",
+        "vi": "Tôi đã nghe hiểu lời thầy giáo rồi.",
+        "parts": [
+          { "text": "我", "role": "Chủ ngữ" },
+          { "text": "听", "role": "Động từ" },
+          { "text": "懂", "role": "Bổ ngữ KQ" },
+          { "text": "老师的话了", "role": "Tân ngữ + 了" }
+        ]
+      },
+      {
+        "zh": "我还没做完练习。",
+        "py": "Wǒ hái méi zuò wán liànxí.",
+        "vi": "Tôi vẫn chưa làm xong bài tập.",
+        "parts": [
+          { "text": "我", "role": "Chủ ngữ" },
+          { "text": "还没", "role": "Phủ định" },
+          { "text": "做完", "role": "Động từ + Bổ ngữ" },
+          { "text": "练习", "role": "Tân ngữ" }
+        ]
+      }
+    ]
+  },
+  "g-hsk3-u2-2": {
+    "id": "g-hsk3-u2-2",
+    "level": "hsk3",
+    "title": "Cấu trúc tăng tiến: 越 A 越 B",
+    "formula": "Chủ ngữ + 越 + [Động từ/Tính từ 1] + 越 + [Tính từ/Động từ 2]",
+    "summary": "Diễn tả 'càng... càng...', mức độ của B thay đổi tỷ lệ thuận theo A.",
+    "examples": [
+      {
+        "zh": "汉语越学越有意思。",
+        "py": "Hànyǔ yuè xué yuè yǒuyìsi.",
+        "vi": "Tiếng Hán càng học càng thú vị.",
+        "parts": [
+          { "text": "汉语", "role": "Chủ ngữ" },
+          { "text": "越学", "role": "Càng học" },
+          { "text": "越有意思", "role": "Càng thú vị" }
+        ]
+      },
+      {
+        "zh": "雨越下越大。",
+        "py": "Yǔ yuè xià yuè dà.",
+        "vi": "Trời mưa càng lúc càng to.",
+        "parts": [
+          { "text": "雨", "role": "Chủ ngữ" },
+          { "text": "越下", "role": "Càng rơi" },
+          { "text": "越大", "role": "Càng to" }
+        ]
+      }
+    ]
+  },
+  "g-hsk4-u1-1": {
+    "id": "g-hsk4-u1-1",
+    "level": "hsk4",
+    "title": "Cấu trúc điều kiện đủ: 只要…，就…",
+    "formula": "只要 + [Điều kiện]，(Chủ ngữ) + 就 + [Kết quả]",
+    "summary": "'Chỉ cần... thì...'. Nhấn mạnh điều kiện tối thiểu để kết quả xảy ra.",
+    "examples": [
+      {
+        "zh": "只要坚持努力，就一定能成功。",
+        "py": "Zhǐyào jiānchí nǔlì, jiù yídìng néng chénggōng.",
+        "vi": "Chỉ cần kiên trì nỗ lực thì nhất định có thể thành công.",
+        "parts": [
+          { "text": "只要", "role": "Điều kiện" },
+          { "text": "坚持努力", "role": "Vế 1" },
+          { "text": "就", "role": "Kết quả" },
+          { "text": "一定能成功", "role": "Vế 2" }
+        ]
+      }
+    ]
+  },
+  "g-hsk4-u1-2": {
+    "id": "g-hsk4-u1-2",
+    "level": "hsk4",
+    "title": "Cấu trúc vô điều kiện: 不管…，都 / 也…",
+    "formula": "不管 + [Từ nghi vấn / A 还是 B]，(Chủ ngữ) + 都 / 也 + [Kết quả]",
+    "summary": "'Bất kể... đều...'. Kết quả không thay đổi dù hoàn cảnh thế nào.",
+    "examples": [
+      {
+        "zh": "不管遇到什么困难，都不要放弃。",
+        "py": "Bùguǎn yùdào shénme kùnnan, dōu búyào fàngqì.",
+        "vi": "Bất kể gặp khó khăn gì đều đừng từ bỏ.",
+        "parts": [
+          { "text": "不管", "role": "Vô điều kiện" },
+          { "text": "遇到什么困难", "role": "Hoàn cảnh" },
+          { "text": "都", "role": "Phó từ" },
+          { "text": "不要放弃", "role": "Kết luận" }
+        ]
+      }
+    ]
+  },
+  "g-hsk4-u2-1": {
+    "id": "g-hsk4-u2-1",
+    "level": "hsk4",
+    "title": "Câu bị động với 被 (bèi)",
+    "formula": "Chủ thể chịu tác động + 被 (+ Tác nhân) + Động từ + Thành phần khác",
+    "summary": "Dùng khi chủ ngữ bị/được tác động bởi một người hoặc sự việc khác. Có thể lược bỏ tác nhân nếu không cần thiết.",
+    "examples": [
+      {
+        "zh": "我的手机被弟弟弄坏了。",
+        "py": "Wǒ de shǒujī bèi dìdi nònghuài le.",
+        "vi": "Điện thoại của tôi bị em trai làm hỏng rồi.",
+        "parts": [
+          { "text": "我的手机", "role": "Bị tác động" },
+          { "text": "被", "role": "Bị động" },
+          { "text": "弟弟", "role": "Tác nhân" },
+          { "text": "弄坏了", "role": "Động từ + KQ" }
+        ]
+      }
+    ]
+  },
+  "g-hsk4-u2-2": {
+    "id": "g-hsk4-u2-2",
+    "level": "hsk4",
+    "title": "Cấu trúc nhượng bộ giả định: 即使…，也…",
+    "formula": "即使 + [Giả thiết cực đoan]，(Chủ ngữ) + 也 + [Kết quả]",
+    "summary": "'Cho dù... cũng...'. Khác với 虽然 (sự thật đã xảy ra), 即使 thường dùng cho giả thiết chưa xảy ra.",
+    "examples": [
+      {
+        "zh": "即使下大雨，我也要去上班。",
+        "py": "Jíshǐ xià dàyǔ, wǒ yě yào qù shàngbān.",
+        "vi": "Cho dù trời mưa to, tôi vẫn phải đi làm.",
+        "parts": [
+          { "text": "即使", "role": "Giả thiết" },
+          { "text": "下大雨", "role": "Tình huống" },
+          { "text": "也", "role": "Vẫn/Cũng" },
+          { "text": "要去上班", "role": "Hành động" }
+        ]
+      }
+    ]
+  }
+}

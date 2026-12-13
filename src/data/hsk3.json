@@ -1,0 +1,5665 @@
+{
+  "level": "hsk3",
+  "title": "HSK 3 — Giao tiếp trung cấp & Câu phức",
+  "targetWords": 299,
+  "units": [
+    {
+      "id": "hsk3-u1",
+      "unitNumber": 1,
+      "title": "Du lịch, Phương hướng & Câu chữ 把",
+      "description": "Chủ đề Du lịch, Phương hướng & Câu chữ 把 (20 từ vựng trọng tâm HSK3).",
+      "grammarIds": [
+        "g-hsk3-u1-1",
+        "g-hsk3-u1-2"
+      ],
+      "sentenceExercises": [
+        {
+          "tokens": [
+            "我们",
+            "学习",
+            "阿姨",
+            "。"
+          ],
+          "pinyin": "Wǒmen xuéxí ā yí.",
+          "meaning": "Chúng ta học từ \"阿姨\" (dì ngoại, mẹ kế)."
+        },
+        {
+          "tokens": [
+            "我们",
+            "学习",
+            "啊",
+            "。"
+          ],
+          "pinyin": "Wǒmen xuéxí a.",
+          "meaning": "Chúng ta học từ \"啊\" (câu kết thúc bằng trợ từ phương thức, thể hiện sự khẳng định)."
+        },
+        {
+          "tokens": [
+            "我们",
+            "学习",
+            "矮",
+            "。"
+          ],
+          "pinyin": "Wǒmen xuéxí ǎi.",
+          "meaning": "Chúng ta học từ \"矮\" (thấp, ngắn)."
+        }
+      ],
+      "words": [
+        {
+          "id": "h3-1",
+          "hanzi": "阿姨",
+          "pinyin": "ā yí",
+          "tones": [
+            1,
+            2
+          ],
+          "meaning": "dì ngoại, mẹ kế",
+          "radicals": "阿: bộ 阝 (phụ/ấp) | 姨: bộ 女 (nữ (phụ nữ))",
+          "etymology": "Cấu tạo chữ: 阿 gồm [阝可]; 姨 gồm [女夷].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“阿姨”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"ā yí\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng “dì”."
+          }
+        },
+        {
+          "id": "h3-2",
+          "hanzi": "啊",
+          "pinyin": "a",
+          "tones": [
+            5
+          ],
+          "meaning": "câu kết thúc bằng trợ từ phương thức, thể hiện sự khẳng định",
+          "radicals": "口 (khẩu (miệng))",
+          "etymology": "Cấu tạo chữ: 啊 gồm [口阿].",
+          "example": {
+            "zh": "学习汉语时常用到“啊”。",
+            "py": "Xuéxí Hànyǔ shí cháng yòngdào \"a\".",
+            "vi": "“À” thường được sử dụng khi học tiếng Trung."
+          }
+        },
+        {
+          "id": "h3-3",
+          "hanzi": "矮",
+          "pinyin": "ǎi",
+          "tones": [
+            3
+          ],
+          "meaning": "thấp, ngắn",
+          "radicals": "矢",
+          "etymology": "Cấu tạo chữ: 矮 gồm [矢委].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“矮”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"ǎi\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng từ “ngắn”."
+          }
+        },
+        {
+          "id": "h3-4",
+          "hanzi": "爱好",
+          "pinyin": "ài hào",
+          "tones": [
+            4,
+            4
+          ],
+          "meaning": "thích, thích thú với",
+          "radicals": "爱: bộ 爫 | 好: bộ 女 (nữ (phụ nữ))",
+          "etymology": "Cấu tạo chữ: 爱 gồm [爫冖友]; 好 gồm [女子].",
+          "example": {
+            "zh": "我们一起爱好吧。",
+            "py": "Wǒmen yìqǐ ài hào ba.",
+            "vi": "Chúng ta hãy cùng nhau thưởng thức nó."
+          }
+        },
+        {
+          "id": "h3-5",
+          "hanzi": "安静",
+          "pinyin": "ān jìng",
+          "tones": [
+            1,
+            4
+          ],
+          "meaning": "yên tĩnh, yên bình",
+          "radicals": "安: bộ 宀 (miên (mái nhà)) | 静: bộ 青",
+          "etymology": "Cấu tạo chữ: 安 gồm [宀女]; 静 gồm [青争].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“安静”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"ān jìng\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng từ “im lặng”."
+          }
+        },
+        {
+          "id": "h3-6",
+          "hanzi": "把",
+          "pinyin": "bǎ",
+          "tones": [
+            3
+          ],
+          "meaning": "đem, lấy (giới từ câu chữ 把)",
+          "radicals": "扌 (tay) + 巴",
+          "etymology": "Dùng tay (扌) nắm giữ sự vật để tác động.",
+          "example": {
+            "zh": "把门关上。",
+            "py": "Bǎ mén guānshàng.",
+            "vi": "Đóng cửa lại."
+          }
+        },
+        {
+          "id": "h3-7",
+          "hanzi": "搬",
+          "pinyin": "bān",
+          "tones": [
+            1
+          ],
+          "meaning": "di chuyển, dịch chuyển",
+          "radicals": "扌 (tài gẩy (tay))",
+          "etymology": "Cấu tạo chữ: 搬 gồm [扌般].",
+          "example": {
+            "zh": "我们一起搬吧。",
+            "py": "Wǒmen yìqǐ bān ba.",
+            "vi": "Hãy cùng nhau di chuyển."
+          }
+        },
+        {
+          "id": "h3-8",
+          "hanzi": "班",
+          "pinyin": "bān",
+          "tones": [
+            1
+          ],
+          "meaning": "đội, lớp",
+          "radicals": "王 (ngọc/vương)",
+          "etymology": "Cấu tạo chữ: 班 gồm [王刂王].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“班”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"bān\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng “đẳng cấp”."
+          }
+        },
+        {
+          "id": "h3-9",
+          "hanzi": "半",
+          "pinyin": "bàn",
+          "tones": [
+            4
+          ],
+          "meaning": "một nửa, nửa",
+          "radicals": "十 (thập (mười))",
+          "etymology": "Cấu tạo chữ: 半 gồm [丷牛].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“半”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"bàn\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng “half”."
+          }
+        },
+        {
+          "id": "h3-10",
+          "hanzi": "办法",
+          "pinyin": "bànfǎ",
+          "tones": [
+            4,
+            3
+          ],
+          "meaning": "cách làm, biện pháp",
+          "radicals": "力 + 丷 / 氵 + 去",
+          "etymology": "Cách thức giải quyết vấn đề.",
+          "example": {
+            "zh": "你有什么好办法吗？",
+            "py": "Nǐ yǒu shénme hǎo bànfǎ ma?",
+            "vi": "Bạn có cách nào hay không?"
+          }
+        },
+        {
+          "id": "h3-11",
+          "hanzi": "办公室",
+          "pinyin": "bàn gōng shì",
+          "tones": [
+            4,
+            1,
+            4
+          ],
+          "meaning": "văn phòng, mặt bằng kinh doanh",
+          "radicals": "办: bộ 力 (lực (sức lực)) | 公: bộ 八 | 室: bộ 宀 (miên (mái nhà))",
+          "etymology": "Cấu tạo chữ: 办 gồm [力八]; 公 gồm [八厶]; 室 gồm [宀至].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“办公室”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"bàn gōng shì\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng từ “văn phòng”."
+          }
+        },
+        {
+          "id": "h3-12",
+          "hanzi": "帮忙",
+          "pinyin": "bāng máng",
+          "tones": [
+            1,
+            2
+          ],
+          "meaning": "giúp đỡ, giúp một tay",
+          "radicals": "帮: bộ 巾 | 忙: bộ 忄 (tâm đứng (tình cảm))",
+          "etymology": "Cấu tạo chữ: 帮 gồm [邦巾]; 忙 gồm [忄亡].",
+          "example": {
+            "zh": "我们一起帮忙吧。",
+            "py": "Wǒmen yìqǐ bāng máng ba.",
+            "vi": "Chúng ta hãy cùng nhau giúp đỡ."
+          }
+        },
+        {
+          "id": "h3-13",
+          "hanzi": "包",
+          "pinyin": "bāo",
+          "tones": [
+            1
+          ],
+          "meaning": "để che, để bọc",
+          "radicals": "勹",
+          "etymology": "Cấu tạo chữ: 包 gồm [勹巳].",
+          "example": {
+            "zh": "我们一起包吧。",
+            "py": "Wǒmen yìqǐ bāo ba.",
+            "vi": "Hãy gói nó lại với nhau."
+          }
+        },
+        {
+          "id": "h3-14",
+          "hanzi": "饱",
+          "pinyin": "bǎo",
+          "tones": [
+            3
+          ],
+          "meaning": "ăn cho no, hài lòng",
+          "radicals": "饣 (thực (ăn uống))",
+          "etymology": "Cấu tạo chữ: 饱 gồm [饣包].",
+          "example": {
+            "zh": "我们一起饱吧。",
+            "py": "Wǒmen yìqǐ bǎo ba.",
+            "vi": "Hãy cùng nhau trọn vẹn nhé."
+          }
+        },
+        {
+          "id": "h3-15",
+          "hanzi": "北方",
+          "pinyin": "běi fāng",
+          "tones": [
+            3,
+            1
+          ],
+          "meaning": "phía bắc, phần phía bắc một đất nước",
+          "radicals": "北: bộ 匕 | 方: bộ 方",
+          "etymology": "Cấu tạo chữ: 北 gồm [？匕]; 方 gồm [亠？].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“北方”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"běi fāng\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “hướng bắc”."
+          }
+        },
+        {
+          "id": "h3-16",
+          "hanzi": "被",
+          "pinyin": "bèi",
+          "tones": [
+            4
+          ],
+          "meaning": "chăn, bởi",
+          "radicals": "衤 (y (áo))",
+          "etymology": "Cấu tạo chữ: 被 gồm [衤皮].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“被”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"bèi\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng “being”."
+          }
+        },
+        {
+          "id": "h3-17",
+          "hanzi": "鼻子",
+          "pinyin": "bí zi",
+          "tones": [
+            2,
+            5
+          ],
+          "meaning": "mũi, 隻|只[zhī]",
+          "radicals": "鼻: bộ 鼻 | 子: bộ 子 (tử (con))",
+          "etymology": "Cấu tạo chữ: 鼻 gồm [自畀]; 子 gồm [了一].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“鼻子”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"bí zi\".",
+            "vi": "Trong cuộc sống chúng ta thường sử dụng “mũi”."
+          }
+        },
+        {
+          "id": "h3-18",
+          "hanzi": "比较",
+          "pinyin": "bǐ jiào",
+          "tones": [
+            3,
+            4
+          ],
+          "meaning": "so sánh, đối chiếu",
+          "radicals": "比: bộ 比 | 较: bộ 车 (xa (xe))",
+          "etymology": "Cấu tạo chữ: 比 gồm [匕匕]; 较 gồm [车交].",
+          "example": {
+            "zh": "我们一起比较吧。",
+            "py": "Wǒmen yìqǐ bǐ jiào ba.",
+            "vi": "Hãy cùng nhau so sánh."
+          }
+        },
+        {
+          "id": "h3-19",
+          "hanzi": "比赛",
+          "pinyin": "bǐ sài",
+          "tones": [
+            3,
+            4
+          ],
+          "meaning": "sự cạnh tranh, trận đấu",
+          "radicals": "比: bộ 比 | 赛: bộ 贝 (bối (tiền bạc))",
+          "etymology": "Cấu tạo chữ: 比 gồm [匕匕]; 赛 gồm [宀 + ？贝].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“比赛”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"bǐ sài\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng từ “match”."
+          }
+        },
+        {
+          "id": "h3-20",
+          "hanzi": "必须",
+          "pinyin": "bì xū",
+          "tones": [
+            4,
+            1
+          ],
+          "meaning": "phải, phải",
+          "radicals": "必: bộ 心 (tâm (lòng)) | 须: bộ 彡",
+          "etymology": "Cấu tạo chữ: 必 gồm [心丿]; 须 gồm [彡页].",
+          "example": {
+            "zh": "我们一起必须吧。",
+            "py": "Wǒmen yìqǐ bì xū ba.",
+            "vi": "Chúng ta phải làm điều đó cùng nhau."
+          }
+        }
+      ]
+    },
+    {
+      "id": "hsk3-u2",
+      "unitNumber": 2,
+      "title": "Học tập, Công việc & Bổ ngữ kết quả",
+      "description": "Chủ đề Học tập, Công việc & Bổ ngữ kết quả (20 từ vựng trọng tâm HSK3).",
+      "grammarIds": [
+        "g-hsk3-u2-1",
+        "g-hsk3-u2-2"
+      ],
+      "sentenceExercises": [
+        {
+          "tokens": [
+            "我们",
+            "学习",
+            "变化",
+            "。"
+          ],
+          "pinyin": "Wǒmen xuéxí biàn huà.",
+          "meaning": "Chúng ta học từ \"变化\" (sự thay đổi, sự biến đổi)."
+        },
+        {
+          "tokens": [
+            "我们",
+            "学习",
+            "表示",
+            "。"
+          ],
+          "pinyin": "Wǒmen xuéxí biǎo shì.",
+          "meaning": "Chúng ta học từ \"表示\" (để thể hiện, thể hiện)."
+        },
+        {
+          "tokens": [
+            "我们",
+            "学习",
+            "表演",
+            "。"
+          ],
+          "pinyin": "Wǒmen xuéxí biǎo yǎn.",
+          "meaning": "Chúng ta học từ \"表演\" (chơi, trình diễn)."
+        }
+      ],
+      "words": [
+        {
+          "id": "h3-21",
+          "hanzi": "变化",
+          "pinyin": "biàn huà",
+          "tones": [
+            4,
+            4
+          ],
+          "meaning": "sự thay đổi, sự biến đổi",
+          "radicals": "变: bộ 又 (hựu (bàn tay)) | 化: bộ 匕",
+          "etymology": "Cấu tạo chữ: 变 gồm [亦又]; 化 gồm [亻匕].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“变化”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"biàn huà\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng từ “thay đổi”."
+          }
+        },
+        {
+          "id": "h3-22",
+          "hanzi": "表示",
+          "pinyin": "biǎo shì",
+          "tones": [
+            3,
+            4
+          ],
+          "meaning": "để thể hiện, thể hiện",
+          "radicals": "表: bộ 衣 (y (áo)) | 示: bộ 示 (thị (tỏ bày))",
+          "etymology": "Cấu tạo chữ: 表 gồm [毛衣]; 示 gồm [二小].",
+          "example": {
+            "zh": "我们一起表示吧。",
+            "py": "Wǒmen yìqǐ biǎo shì ba.",
+            "vi": "Hãy cùng nhau thể hiện nó."
+          }
+        },
+        {
+          "id": "h3-23",
+          "hanzi": "表演",
+          "pinyin": "biǎo yǎn",
+          "tones": [
+            3,
+            3
+          ],
+          "meaning": "chơi, trình diễn",
+          "radicals": "表: bộ 衣 (y (áo)) | 演: bộ 氵 (chấm thủy (nước))",
+          "etymology": "Cấu tạo chữ: 表 gồm [毛衣]; 演 gồm [氵寅].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“表演”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"biǎo yǎn\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng từ “hiệu suất”."
+          }
+        },
+        {
+          "id": "h3-24",
+          "hanzi": "别人",
+          "pinyin": "bié ren",
+          "tones": [
+            2,
+            5
+          ],
+          "meaning": "những người khác, những người khác",
+          "radicals": "别: bộ 刂 (đao đứng (dao)) | 人: bộ 人 (nhân (người))",
+          "etymology": "Cấu tạo chữ: 别 gồm [另刂].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“别人”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"bié ren\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng “người khác”."
+          }
+        },
+        {
+          "id": "h3-25",
+          "hanzi": "宾馆",
+          "pinyin": "bīn guǎn",
+          "tones": [
+            1,
+            3
+          ],
+          "meaning": "nhà nghỉ, nhà trọ",
+          "radicals": "宾: bộ 宀 (miên (mái nhà)) | 馆: bộ 饣 (thực (ăn uống))",
+          "etymology": "Cấu tạo chữ: 宾 gồm [宀兵]; 馆 gồm [饣官].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“宾馆”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"bīn guǎn\".",
+            "vi": "Trong cuộc sống chúng ta thường dùng “khách sạn”."
+          }
+        },
+        {
+          "id": "h3-26",
+          "hanzi": "冰箱",
+          "pinyin": "bīng xiāng",
+          "tones": [
+            1,
+            1
+          ],
+          "meaning": "tủ đá, tủ đông",
+          "radicals": "冰: bộ 冫 | 箱: bộ ⺮ (trúc (tre))",
+          "etymology": "Cấu tạo chữ: 冰 gồm [冫水]; 箱 gồm [⺮相].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“冰箱”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"bīng xiāng\".",
+            "vi": "Trong cuộc sống chúng ta thường xuyên sử dụng “tủ lạnh”."
+          }
+        },
+        {
+          "id": "h3-27",
+          "hanzi": "才",
+          "pinyin": "cái",
+          "tones": [
+            2
+          ],
+          "meaning": "một lúc trước, ngay bây giờ",
+          "radicals": "扌 (tài gẩy (tay))",
+          "etymology": "Cấu tạo chữ: 才 gồm [扌？].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“才”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"cái\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng từ “tài”."
+          }
+        },
+        {
+          "id": "h3-28",
+          "hanzi": "菜单",
+          "pinyin": "cài dān",
+          "tones": [
+            4,
+            1
+          ],
+          "meaning": "thực đơn, 張|张[zhāng]",
+          "radicals": "菜: bộ 艹 (thảo (cỏ cây)) | 单: bộ 丷",
+          "etymology": "Cấu tạo chữ: 菜 gồm [艹采]; 单 gồm [丷？].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“菜单”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"cài dān\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “thực đơn”."
+          }
+        },
+        {
+          "id": "h3-29",
+          "hanzi": "参加",
+          "pinyin": "cān jiā",
+          "tones": [
+            1,
+            1
+          ],
+          "meaning": "tham gia, tham gia",
+          "radicals": "参: bộ 厶 | 加: bộ 力 (lực (sức lực))",
+          "etymology": "Cấu tạo chữ: 参 gồm [厶大彡]; 加 gồm [力口].",
+          "example": {
+            "zh": "我们一起参加吧。",
+            "py": "Wǒmen yìqǐ cān jiā ba.",
+            "vi": "Hãy cùng tham gia nhé."
+          }
+        },
+        {
+          "id": "h3-30",
+          "hanzi": "草",
+          "pinyin": "cǎo",
+          "tones": [
+            3
+          ],
+          "meaning": "cỏ, rơm",
+          "radicals": "艹 (thảo (cỏ cây))",
+          "etymology": "Cấu tạo chữ: 草 gồm [艹早].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“草”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"cǎo\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng từ “cỏ”."
+          }
+        },
+        {
+          "id": "h3-31",
+          "hanzi": "层",
+          "pinyin": "céng",
+          "tones": [
+            2
+          ],
+          "meaning": "lớp, tầng",
+          "radicals": "尸",
+          "etymology": "Cấu tạo chữ: 层 gồm [尸云].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“层”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"céng\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “lớp”."
+          }
+        },
+        {
+          "id": "h3-32",
+          "hanzi": "差",
+          "pinyin": "chà",
+          "tones": [
+            4
+          ],
+          "meaning": "khác biệt với, thiếu sót so với",
+          "radicals": "工",
+          "etymology": "Cấu tạo chữ: 差 gồm [羊工].",
+          "example": {
+            "zh": "我们一起差吧。",
+            "py": "Wǒmen yìqǐ chà ba.",
+            "vi": "Hãy cùng nhau làm điều đó."
+          }
+        },
+        {
+          "id": "h3-33",
+          "hanzi": "超市",
+          "pinyin": "chāo shì",
+          "tones": [
+            1,
+            4
+          ],
+          "meaning": "siêu thị",
+          "radicals": "超: bộ 走 (tẩu (đi/chạy)) | 市: bộ 巾",
+          "etymology": "Cấu tạo chữ: 超 gồm [走召]; 市 gồm [亠巾].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“超市”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"chāo shì\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng từ “siêu thị”."
+          }
+        },
+        {
+          "id": "h3-34",
+          "hanzi": "衬衫",
+          "pinyin": "chèn shān",
+          "tones": [
+            4,
+            1
+          ],
+          "meaning": "áo sơ mi, áo cánh",
+          "radicals": "衬: bộ 衤 (y (áo)) | 衫: bộ 衤 (y (áo))",
+          "etymology": "Cấu tạo chữ: 衬 gồm [衤寸]; 衫 gồm [衤彡].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“衬衫”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"chèn shān\".",
+            "vi": "Trong cuộc sống chúng ta thường sử dụng “áo sơ mi”."
+          }
+        },
+        {
+          "id": "h3-35",
+          "hanzi": "成绩",
+          "pinyin": "chéng jì",
+          "tones": [
+            2,
+            4
+          ],
+          "meaning": "thành tích, hồ sơ thực hiện",
+          "radicals": "成: bộ 戈 (qua (vũ khí)) | 绩: bộ 纟 (mịch (sợi tơ))",
+          "etymology": "Cấu tạo chữ: 成 gồm [丁戈]; 绩 gồm [纟责].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“成绩”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"chéng jì\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng từ “thành tích”."
+          }
+        },
+        {
+          "id": "h3-36",
+          "hanzi": "城市",
+          "pinyin": "chéngshì",
+          "tones": [
+            2,
+            4
+          ],
+          "meaning": "thành phố",
+          "radicals": "土 + 成 / 亠 + 巾",
+          "etymology": "Thành quách (城) và khu chợ buôn bán (市).",
+          "example": {
+            "zh": "河内是一座美丽的城市。",
+            "py": "Hénèi shì yí zuò měilì de chéngshì.",
+            "vi": "Hà Nội là một thành phố xinh đẹp."
+          }
+        },
+        {
+          "id": "h3-37",
+          "hanzi": "迟到",
+          "pinyin": "chí dào",
+          "tones": [
+            2,
+            4
+          ],
+          "meaning": "đến muộn",
+          "radicals": "迟: bộ 辶 (sước (bước đi)) | 到: bộ 刂 (đao đứng (dao))",
+          "etymology": "Cấu tạo chữ: 迟 gồm [辶尺]; 到 gồm [至刂].",
+          "example": {
+            "zh": "我们一起迟到吧。",
+            "py": "Wǒmen yìqǐ chí dào ba.",
+            "vi": "Hãy cùng nhau đi muộn nhé."
+          }
+        },
+        {
+          "id": "h3-38",
+          "hanzi": "出现",
+          "pinyin": "chū xiàn",
+          "tones": [
+            1,
+            4
+          ],
+          "meaning": "xuất hiện, phát sinh",
+          "radicals": "出: bộ 凵 | 现: bộ 王 (ngọc/vương)",
+          "etymology": "Cấu tạo chữ: 出 gồm [屮凵]; 现 gồm [王见].",
+          "example": {
+            "zh": "我们一起出现吧。",
+            "py": "Wǒmen yìqǐ chū xiàn ba.",
+            "vi": "Hãy cùng nhau xuất hiện nhé."
+          }
+        },
+        {
+          "id": "h3-39",
+          "hanzi": "除了",
+          "pinyin": "chú le",
+          "tones": [
+            2,
+            5
+          ],
+          "meaning": "ngoài ra, ngoài",
+          "radicals": "除: bộ 阝 (phụ/ấp) | 了: bộ 亅",
+          "etymology": "Cấu tạo chữ: 除 gồm [阝余]; 了 gồm [乛亅].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“除了”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"chú le\".",
+            "vi": "Trong cuộc sống, chúng ta thường xuyên sử dụng “ngoại trừ”."
+          }
+        },
+        {
+          "id": "h3-40",
+          "hanzi": "厨房",
+          "pinyin": "chú fáng",
+          "tones": [
+            2,
+            2
+          ],
+          "meaning": "nhà bếp",
+          "radicals": "厨: bộ 厂 | 房: bộ 户",
+          "etymology": "Cấu tạo chữ: 厨 gồm [厂 + 豆寸]; 房 gồm [户方].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“厨房”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"chú fáng\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “nhà bếp”."
+          }
+        }
+      ]
+    },
+    {
+      "id": "hsk3-u3",
+      "unitNumber": 3,
+      "title": "Gia đình & Quan hệ xã hội",
+      "description": "Chủ đề Gia đình & Quan hệ xã hội (20 từ vựng trọng tâm HSK3).",
+      "grammarIds": [
+        "g-hsk3-u1-1",
+        "g-hsk3-u1-2"
+      ],
+      "sentenceExercises": [
+        {
+          "tokens": [
+            "我们",
+            "学习",
+            "春",
+            "。"
+          ],
+          "pinyin": "Wǒmen xuéxí chūn.",
+          "meaning": "Chúng ta học từ \"春\" (mùa xuân, đồng tính)."
+        },
+        {
+          "tokens": [
+            "我们",
+            "学习",
+            "词语",
+            "。"
+          ],
+          "pinyin": "Wǒmen xuéxí cí yǔ.",
+          "meaning": "Chúng ta học từ \"词语\" (từ, thuật ngữ)."
+        },
+        {
+          "tokens": [
+            "我们",
+            "学习",
+            "聪明",
+            "。"
+          ],
+          "pinyin": "Wǒmen xuéxí cōng ming.",
+          "meaning": "Chúng ta học từ \"聪明\" (sắc sảo, thông minh)."
+        }
+      ],
+      "words": [
+        {
+          "id": "h3-41",
+          "hanzi": "春",
+          "pinyin": "chūn",
+          "tones": [
+            1
+          ],
+          "meaning": "mùa xuân, đồng tính",
+          "radicals": "日 (nhật (mặt trời/ngày))",
+          "etymology": "Cấu tạo chữ: 春 gồm [？日].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“春”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"chūn\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng “mùa xuân”."
+          }
+        },
+        {
+          "id": "h3-42",
+          "hanzi": "词语",
+          "pinyin": "cí yǔ",
+          "tones": [
+            2,
+            3
+          ],
+          "meaning": "từ, thuật ngữ",
+          "radicals": "词: bộ 讠 (ngôn (lời nói)) | 语: bộ 讠 (ngôn (lời nói))",
+          "etymology": "Cấu tạo chữ: 词 gồm [讠司]; 语 gồm [讠吾].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“词语”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"cí yǔ\".",
+            "vi": "Trong cuộc sống, chúng ta thường xuyên sử dụng “lời nói”."
+          }
+        },
+        {
+          "id": "h3-43",
+          "hanzi": "聪明",
+          "pinyin": "cōng ming",
+          "tones": [
+            1,
+            5
+          ],
+          "meaning": "sắc sảo, thông minh",
+          "radicals": "聪: bộ 耳 (nhĩ (tai)) | 明: bộ 日 (nhật (mặt trời/ngày))",
+          "etymology": "Cấu tạo chữ: 聪 gồm [耳总]; 明 gồm [日月].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“聪明”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"cōng ming\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng từ “thông minh”."
+          }
+        },
+        {
+          "id": "h3-44",
+          "hanzi": "打扫",
+          "pinyin": "dǎ sǎo",
+          "tones": [
+            3,
+            3
+          ],
+          "meaning": "để làm sạch, quét",
+          "radicals": "打: bộ 扌 (tài gẩy (tay)) | 扫: bộ 扌 (tài gẩy (tay))",
+          "etymology": "Cấu tạo chữ: 打 gồm [扌丁]; 扫 gồm [扌彐].",
+          "example": {
+            "zh": "我们一起打扫吧。",
+            "py": "Wǒmen yìqǐ dǎ sǎo ba.",
+            "vi": "Hãy cùng nhau dọn dẹp."
+          }
+        },
+        {
+          "id": "h3-45",
+          "hanzi": "打算",
+          "pinyin": "dǎ suàn",
+          "tones": [
+            3,
+            4
+          ],
+          "meaning": "lên kế hoạch, có ý định",
+          "radicals": "打: bộ 扌 (tài gẩy (tay)) | 算: bộ ⺮ (trúc (tre))",
+          "etymology": "Cấu tạo chữ: 打 gồm [扌丁]; 算 gồm [⺮具].",
+          "example": {
+            "zh": "我们一起打算吧。",
+            "py": "Wǒmen yìqǐ dǎ suàn ba.",
+            "vi": "Hãy cùng nhau lên kế hoạch nhé."
+          }
+        },
+        {
+          "id": "h3-46",
+          "hanzi": "带",
+          "pinyin": "dài",
+          "tones": [
+            4
+          ],
+          "meaning": "mang theo, dẫn theo",
+          "radicals": "廿 + 巾",
+          "etymology": "Dây lưng (巾) để đeo vật bên mình.",
+          "example": {
+            "zh": "出门别忘了带伞。",
+            "py": "Chūmén bié wàng le dài sǎn.",
+            "vi": "Ra ngoài đừng quên mang ô."
+          }
+        },
+        {
+          "id": "h3-47",
+          "hanzi": "担心",
+          "pinyin": "dān xīn",
+          "tones": [
+            1,
+            1
+          ],
+          "meaning": "lo lắng, lo lắng",
+          "radicals": "担: bộ 扌 (tài gẩy (tay)) | 心: bộ 心 (tâm (lòng))",
+          "etymology": "Cấu tạo chữ: 担 gồm [扌旦].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“担心”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"dān xīn\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng từ “lo lắng”."
+          }
+        },
+        {
+          "id": "h3-48",
+          "hanzi": "蛋糕",
+          "pinyin": "dàn gāo",
+          "tones": [
+            4,
+            1
+          ],
+          "meaning": "bánh, 個|个[gè]",
+          "radicals": "蛋: bộ 虫 (trùng (côn trùng)) | 糕: bộ 米 (mễ (gạo))",
+          "etymology": "Cấu tạo chữ: 蛋 gồm [疋虫]; 糕 gồm [米羔].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“蛋糕”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"dàn gāo\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng từ \"bánh\"."
+          }
+        },
+        {
+          "id": "h3-49",
+          "hanzi": "当然",
+          "pinyin": "dāng rán",
+          "tones": [
+            1,
+            2
+          ],
+          "meaning": "chỉ là tự nhiên, như lẽ ra phải thế",
+          "radicals": "当: bộ ⺌ | 然: bộ 灬 (hỏa (lửa))",
+          "etymology": "Cấu tạo chữ: 当 gồm [⺌彐]; 然 gồm [肰灬].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“当然”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"dāng rán\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “tất nhiên”."
+          }
+        },
+        {
+          "id": "h3-50",
+          "hanzi": "地",
+          "pinyin": "de",
+          "tones": [
+            5
+          ],
+          "meaning": "-ly, hạt cấu trúc: dùng trước động từ hoặc tính từ",
+          "radicals": "土 (thổ (đất))",
+          "etymology": "Cấu tạo chữ: 地 gồm [土也].",
+          "example": {
+            "zh": "我们一起地吧。",
+            "py": "Wǒmen yìqǐ de ba.",
+            "vi": "Hãy cùng nhau làm điều đó."
+          }
+        },
+        {
+          "id": "h3-51",
+          "hanzi": "灯",
+          "pinyin": "dēng",
+          "tones": [
+            1
+          ],
+          "meaning": "đèn, ánh sáng",
+          "radicals": "火 (hỏa (lửa))",
+          "etymology": "Cấu tạo chữ: 灯 gồm [火丁].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“灯”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"dēng\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “đèn”."
+          }
+        },
+        {
+          "id": "h3-52",
+          "hanzi": "低",
+          "pinyin": "dī",
+          "tones": [
+            1
+          ],
+          "meaning": "thấp, bên dưới",
+          "radicals": "亻 (nhân đứng (người))",
+          "etymology": "Cấu tạo chữ: 低 gồm [亻氐].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“低”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"dī\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng từ “thấp”."
+          }
+        },
+        {
+          "id": "h3-53",
+          "hanzi": "地方",
+          "pinyin": "dì fang",
+          "tones": [
+            4,
+            5
+          ],
+          "meaning": "khu vực, địa điểm",
+          "radicals": "地: bộ 土 (thổ (đất)) | 方: bộ 方",
+          "etymology": "Cấu tạo chữ: 地 gồm [土也]; 方 gồm [亠？].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“地方”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"dì fang\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “place”."
+          }
+        },
+        {
+          "id": "h3-54",
+          "hanzi": "地铁",
+          "pinyin": "dìtiě",
+          "tones": [
+            4,
+            3
+          ],
+          "meaning": "tàu điện ngầm",
+          "radicals": "土 + 也 / 钅 (kim) + 失",
+          "etymology": "Đường sắt (铁) chạy dưới lòng đất (地).",
+          "example": {
+            "zh": "坐地铁不会堵车。",
+            "py": "Zuò dìtiě bú huì dǔchē.",
+            "vi": "Đi tàu điện ngầm sẽ không bị tắc đường."
+          }
+        },
+        {
+          "id": "h3-55",
+          "hanzi": "地图",
+          "pinyin": "dìtú",
+          "tones": [
+            4,
+            2
+          ],
+          "meaning": "bản đồ",
+          "radicals": "土 + 也 / 囗 + 冬",
+          "etymology": "Hình vẽ (图) mặt đất (地).",
+          "example": {
+            "zh": "请给我一张北京地图。",
+            "py": "Qǐng gěi wǒ yì zhāng Běijīng dìtú.",
+            "vi": "Làm ơn cho tôi một tấm bản đồ Bắc Kinh."
+          }
+        },
+        {
+          "id": "h3-56",
+          "hanzi": "电梯",
+          "pinyin": "diàn tī",
+          "tones": [
+            4,
+            1
+          ],
+          "meaning": "thang máy, thang cuốn",
+          "radicals": "电: bộ 曰 | 梯: bộ 木 (mộc (cây gỗ))",
+          "etymology": "Cấu tạo chữ: 电 gồm [曰乚]; 梯 gồm [木弟].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“电梯”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"diàn tī\".",
+            "vi": "Trong cuộc sống, chúng ta thường xuyên sử dụng “thang máy”."
+          }
+        },
+        {
+          "id": "h3-57",
+          "hanzi": "电子",
+          "pinyin": "diàn zǐ",
+          "tones": [
+            4,
+            3
+          ],
+          "meaning": "điện tử, điện tử",
+          "radicals": "电: bộ 曰 | 子: bộ 子 (tử (con))",
+          "etymology": "Cấu tạo chữ: 电 gồm [曰乚]; 子 gồm [了一].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“电子”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"diàn zǐ\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “electron”."
+          }
+        },
+        {
+          "id": "h3-58",
+          "hanzi": "冬",
+          "pinyin": "dōng",
+          "tones": [
+            1
+          ],
+          "meaning": "âm thanh đánh trống, từ tượng thanh cho chuột-a-tat, v.v.",
+          "radicals": "⺀",
+          "etymology": "Cấu tạo chữ: 冬 gồm [夂⺀].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“冬”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"dōng\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “mùa đông”."
+          }
+        },
+        {
+          "id": "h3-59",
+          "hanzi": "东",
+          "pinyin": "dōng",
+          "tones": [
+            1
+          ],
+          "meaning": "phía đông, chủ nhà",
+          "radicals": "一 (nhất (một))",
+          "etymology": "Cấu tạo chữ: 东 gồm [七小].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“东”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"dōng\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “东”."
+          }
+        },
+        {
+          "id": "h3-60",
+          "hanzi": "动物",
+          "pinyin": "dòng wù",
+          "tones": [
+            4,
+            4
+          ],
+          "meaning": "động vật",
+          "radicals": "动: bộ 力 (lực (sức lực)) | 物: bộ 牛 (ngưu (trâu bò))",
+          "etymology": "Cấu tạo chữ: 动 gồm [云力]; 物 gồm [牛勿].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“动物”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"dòng wù\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “động vật”."
+          }
+        }
+      ]
+    },
+    {
+      "id": "hsk3-u4",
+      "unitNumber": 4,
+      "title": "Sức khỏe & Thói quen sống",
+      "description": "Chủ đề Sức khỏe & Thói quen sống (20 từ vựng trọng tâm HSK3).",
+      "grammarIds": [
+        "g-hsk3-u2-1",
+        "g-hsk3-u2-2"
+      ],
+      "sentenceExercises": [
+        {
+          "tokens": [
+            "我们",
+            "学习",
+            "短",
+            "。"
+          ],
+          "pinyin": "Wǒmen xuéxí duǎn.",
+          "meaning": "Chúng ta học từ \"短\" (ngắn hoặc ngắn gọn, thiếu)."
+        },
+        {
+          "tokens": [
+            "我们",
+            "学习",
+            "段",
+            "。"
+          ],
+          "pinyin": "Wǒmen xuéxí duàn.",
+          "meaning": "Chúng ta học từ \"段\" (đoạn, phần)."
+        },
+        {
+          "tokens": [
+            "我们",
+            "学习",
+            "锻炼",
+            "。"
+          ],
+          "pinyin": "Wǒmen xuéxí duàn liàn.",
+          "meaning": "Chúng ta học từ \"锻炼\" (tham gia tập thể dục, tập thể dục)."
+        }
+      ],
+      "words": [
+        {
+          "id": "h3-61",
+          "hanzi": "短",
+          "pinyin": "duǎn",
+          "tones": [
+            3
+          ],
+          "meaning": "ngắn hoặc ngắn gọn, thiếu",
+          "radicals": "矢",
+          "etymology": "Cấu tạo chữ: 短 gồm [矢豆].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“短”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"duǎn\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng từ “ngắn”."
+          }
+        },
+        {
+          "id": "h3-62",
+          "hanzi": "段",
+          "pinyin": "duàn",
+          "tones": [
+            4
+          ],
+          "meaning": "đoạn, phần",
+          "radicals": "殳",
+          "etymology": "Cấu tạo chữ: 段 gồm [？殳].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“段”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"duàn\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “phần”."
+          }
+        },
+        {
+          "id": "h3-63",
+          "hanzi": "锻炼",
+          "pinyin": "duàn liàn",
+          "tones": [
+            4,
+            4
+          ],
+          "meaning": "tham gia tập thể dục, tập thể dục",
+          "radicals": "锻: bộ 钅 (kim (kim loại)) | 炼: bộ 火 (hỏa (lửa))",
+          "etymology": "Cấu tạo chữ: 锻 gồm [钅段]; 炼 gồm [火柬].",
+          "example": {
+            "zh": "我们一起锻炼吧。",
+            "py": "Wǒmen yìqǐ duàn liàn ba.",
+            "vi": "Hãy cùng nhau tập thể dục."
+          }
+        },
+        {
+          "id": "h3-64",
+          "hanzi": "多么",
+          "pinyin": "duō me",
+          "tones": [
+            1,
+            5
+          ],
+          "meaning": "thế nào, cái gì",
+          "radicals": "多: bộ 夕 | 么: bộ 丿",
+          "etymology": "Cấu tạo chữ: 多 gồm [夕夕]; 么 gồm [丿厶].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“多么”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"duō me\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng “how”."
+          }
+        },
+        {
+          "id": "h3-65",
+          "hanzi": "饿",
+          "pinyin": "è",
+          "tones": [
+            4
+          ],
+          "meaning": "đói, đói",
+          "radicals": "饣 (thực (ăn uống))",
+          "etymology": "Cấu tạo chữ: 饿 gồm [饣我].",
+          "example": {
+            "zh": "我们一起饿吧。",
+            "py": "Wǒmen yìqǐ è ba.",
+            "vi": "Chúng ta hãy cùng nhau đói."
+          }
+        },
+        {
+          "id": "h3-66",
+          "hanzi": "而且",
+          "pinyin": "ér qiě",
+          "tones": [
+            2,
+            3
+          ],
+          "meaning": "nhưng ngoài ra, hơn nữa",
+          "radicals": "而: bộ 而 | 且: bộ 一 (nhất (một))",
+          "etymology": "Cấu tạo chữ: 且 gồm [月一].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“而且”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"ér qiě\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “và”."
+          }
+        },
+        {
+          "id": "h3-67",
+          "hanzi": "耳朵",
+          "pinyin": "ěr duo",
+          "tones": [
+            3,
+            5
+          ],
+          "meaning": "tai, 個|个",
+          "radicals": "耳: bộ 耳 (nhĩ (tai)) | 朵: bộ 木 (mộc (cây gỗ))",
+          "etymology": "Cấu tạo chữ: 耳 gồm [？二]; 朵 gồm [几木].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“耳朵”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"ěr duo\".",
+            "vi": "Trong cuộc sống chúng ta thường sử dụng “tai”."
+          }
+        },
+        {
+          "id": "h3-68",
+          "hanzi": "发烧",
+          "pinyin": "fā shāo",
+          "tones": [
+            1,
+            1
+          ],
+          "meaning": "có nhiệt độ cao, bị sốt",
+          "radicals": "发: bộ 又 (hựu (bàn tay)) | 烧: bộ 火 (hỏa (lửa))",
+          "etymology": "Cấu tạo chữ: 发 gồm [？又]; 烧 gồm [火尧].",
+          "example": {
+            "zh": "我们一起发烧吧。",
+            "py": "Wǒmen yìqǐ fā shāo ba.",
+            "vi": "Hãy cùng nhau hạ sốt nhé."
+          }
+        },
+        {
+          "id": "h3-69",
+          "hanzi": "发现",
+          "pinyin": "fāxiàn",
+          "tones": [
+            1,
+            4
+          ],
+          "meaning": "phát hiện, nhận ra",
+          "radicals": "癶 + 又 / 王 + 见",
+          "etymology": "Mở ra và nhìn thấy (见) điều mới.",
+          "example": {
+            "zh": "我发现了一个秘密。",
+            "py": "Wǒ fāxiàn le yí gè mìmì.",
+            "vi": "Tôi đã phát hiện ra một bí mật."
+          }
+        },
+        {
+          "id": "h3-70",
+          "hanzi": "方便",
+          "pinyin": "fāngbiàn",
+          "tones": [
+            1,
+            4
+          ],
+          "meaning": "thuận tiện, tiện lợi",
+          "radicals": "方 / 亻 + 更",
+          "etymology": "Dễ dàng thực hiện, không trở ngại.",
+          "example": {
+            "zh": "这里买东西很方便。",
+            "py": "Zhèlǐ mǎi dōngxi hěn fāngbiàn.",
+            "vi": "Mua đồ ở đây rất tiện."
+          }
+        },
+        {
+          "id": "h3-71",
+          "hanzi": "放",
+          "pinyin": "fàng",
+          "tones": [
+            4
+          ],
+          "meaning": "giải phóng, giải phóng",
+          "radicals": "攵 (phộc (đánh khẽ))",
+          "etymology": "Cấu tạo chữ: 放 gồm [方攵].",
+          "example": {
+            "zh": "我们一起放吧。",
+            "py": "Wǒmen yìqǐ fàng ba.",
+            "vi": "Hãy đặt nó lại với nhau."
+          }
+        },
+        {
+          "id": "h3-72",
+          "hanzi": "放心",
+          "pinyin": "fàng xīn",
+          "tones": [
+            4,
+            1
+          ],
+          "meaning": "cảm thấy nhẹ nhõm, cảm thấy yên tâm",
+          "radicals": "放: bộ 攵 (phộc (đánh khẽ)) | 心: bộ 心 (tâm (lòng))",
+          "etymology": "Cấu tạo chữ: 放 gồm [方攵].",
+          "example": {
+            "zh": "我们一起放心吧。",
+            "py": "Wǒmen yìqǐ fàng xīn ba.",
+            "vi": "Chúng ta hãy cùng nhau thư giãn nhé."
+          }
+        },
+        {
+          "id": "h3-73",
+          "hanzi": "分",
+          "pinyin": "fēn",
+          "tones": [
+            1
+          ],
+          "meaning": "chia, tách",
+          "radicals": "刀 (đao (dao))",
+          "etymology": "Cấu tạo chữ: 分 gồm [八刀].",
+          "example": {
+            "zh": "我们一起分吧。",
+            "py": "Wǒmen yìqǐ fēn ba.",
+            "vi": "Hãy cùng nhau chia sẻ nó."
+          }
+        },
+        {
+          "id": "h3-74",
+          "hanzi": "附近",
+          "pinyin": "fù jìn",
+          "tones": [
+            4,
+            4
+          ],
+          "meaning": "lân cận, lân cận",
+          "radicals": "附: bộ 阝 (phụ/ấp) | 近: bộ 辶 (sước (bước đi))",
+          "etymology": "Cấu tạo chữ: 附 gồm [阝付]; 近 gồm [辶斤].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“附近”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"fù jìn\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “gần đó”."
+          }
+        },
+        {
+          "id": "h3-75",
+          "hanzi": "复习",
+          "pinyin": "fùxí",
+          "tones": [
+            4,
+            2
+          ],
+          "meaning": "ôn tập",
+          "radicals": "彳 + 复 / 羽",
+          "etymology": "Học lại (复) những điều đã học (习).",
+          "example": {
+            "zh": "考试前要好好复习。",
+            "py": "Kǎoshì qián yào hǎohao fùxí.",
+            "vi": "Trước kỳ thi phải ôn tập thật tốt."
+          }
+        },
+        {
+          "id": "h3-76",
+          "hanzi": "干净",
+          "pinyin": "gān jìng",
+          "tones": [
+            1,
+            4
+          ],
+          "meaning": "sạch sẽ, gọn gàng",
+          "radicals": "干: bộ 十 (thập (mười)) | 净: bộ 冫",
+          "etymology": "Cấu tạo chữ: 干 gồm [一十]; 净 gồm [冫争].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“干净”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"gān jìng\".",
+            "vi": "Trong cuộc sống chúng ta thường dùng từ “sạch”."
+          }
+        },
+        {
+          "id": "h3-77",
+          "hanzi": "敢",
+          "pinyin": "gǎn",
+          "tones": [
+            3
+          ],
+          "meaning": "dám, táo bạo",
+          "radicals": "攵 (phộc (đánh khẽ))",
+          "etymology": "Cấu tạo chữ: 敢 gồm [？耳攵].",
+          "example": {
+            "zh": "我们一起敢吧。",
+            "py": "Wǒmen yìqǐ gǎn ba.",
+            "vi": "Hãy cùng nhau dám."
+          }
+        },
+        {
+          "id": "h3-78",
+          "hanzi": "感冒",
+          "pinyin": "gǎn mào",
+          "tones": [
+            3,
+            4
+          ],
+          "meaning": "bị cảm lạnh, cảm lạnh",
+          "radicals": "感: bộ 心 (tâm (lòng)) | 冒: bộ 冂",
+          "etymology": "Cấu tạo chữ: 感 gồm [咸心]; 冒 gồm [日目].",
+          "example": {
+            "zh": "我们一起感冒吧。",
+            "py": "Wǒmen yìqǐ gǎn mào ba.",
+            "vi": "Hãy cùng nhau chống cảm lạnh nhé."
+          }
+        },
+        {
+          "id": "h3-79",
+          "hanzi": "刚才",
+          "pinyin": "gāngcái",
+          "tones": [
+            1,
+            2
+          ],
+          "meaning": "vừa nãy, lúc nãy",
+          "radicals": "冈 + 刂 / 才",
+          "etymology": "Khoảng thời gian mới trôi qua ngay trước hiện tại.",
+          "example": {
+            "zh": "刚才谁给你打电话？",
+            "py": "Gāngcái shéi gěi nǐ dǎ diànhuà?",
+            "vi": "Lúc nãy ai gọi điện cho bạn thế?"
+          }
+        },
+        {
+          "id": "h3-80",
+          "hanzi": "根据",
+          "pinyin": "gēn jù",
+          "tones": [
+            1,
+            4
+          ],
+          "meaning": "theo, dựa trên",
+          "radicals": "根: bộ 木 (mộc (cây gỗ)) | 据: bộ 扌 (tài gẩy (tay))",
+          "etymology": "Cấu tạo chữ: 根 gồm [木艮]; 据 gồm [扌居].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“根据”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"gēn jù\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “cơ sở”."
+          }
+        }
+      ]
+    },
+    {
+      "id": "hsk3-u5",
+      "unitNumber": 5,
+      "title": "Mua sắm & Dịch vụ",
+      "description": "Chủ đề Mua sắm & Dịch vụ (20 từ vựng trọng tâm HSK3).",
+      "grammarIds": [
+        "g-hsk3-u1-1",
+        "g-hsk3-u1-2"
+      ],
+      "sentenceExercises": [
+        {
+          "tokens": [
+            "我们",
+            "学习",
+            "跟",
+            "。"
+          ],
+          "pinyin": "Wǒmen xuéxí gēn.",
+          "meaning": "Chúng ta học từ \"跟\" (gót chân, theo sát)."
+        },
+        {
+          "tokens": [
+            "我们",
+            "学习",
+            "更",
+            "。"
+          ],
+          "pinyin": "Wǒmen xuéxí gèng.",
+          "meaning": "Chúng ta học từ \"更\" (hơn nữa, thậm chí nhiều hơn nữa)."
+        },
+        {
+          "tokens": [
+            "我们",
+            "学习",
+            "公园",
+            "。"
+          ],
+          "pinyin": "Wǒmen xuéxí gōng yuán.",
+          "meaning": "Chúng ta học từ \"公园\" (công viên công cộng)."
+        }
+      ],
+      "words": [
+        {
+          "id": "h3-81",
+          "hanzi": "跟",
+          "pinyin": "gēn",
+          "tones": [
+            1
+          ],
+          "meaning": "gót chân, theo sát",
+          "radicals": "足 (túc (chân))",
+          "etymology": "Cấu tạo chữ: 跟 gồm [足艮].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“跟”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"gēn\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng “he”."
+          }
+        },
+        {
+          "id": "h3-82",
+          "hanzi": "更",
+          "pinyin": "gèng",
+          "tones": [
+            4
+          ],
+          "meaning": "hơn nữa, thậm chí nhiều hơn nữa",
+          "radicals": "曰",
+          "etymology": "Cấu tạo chữ: 更 gồm [一 + 曰乂].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“更”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"gèng\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng từ “thay đổi”."
+          }
+        },
+        {
+          "id": "h3-83",
+          "hanzi": "公园",
+          "pinyin": "gōng yuán",
+          "tones": [
+            1,
+            2
+          ],
+          "meaning": "công viên công cộng",
+          "radicals": "公: bộ 八 | 园: bộ 囗 (vi (bao quanh))",
+          "etymology": "Cấu tạo chữ: 公 gồm [八厶]; 园 gồm [囗元].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“公园”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"gōng yuán\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng từ “park”."
+          }
+        },
+        {
+          "id": "h3-84",
+          "hanzi": "故事",
+          "pinyin": "gù shi",
+          "tones": [
+            4,
+            5
+          ],
+          "meaning": "tường thuật, câu chuyện",
+          "radicals": "故: bộ 攵 (phộc (đánh khẽ)) | 事: bộ 亅",
+          "etymology": "Cấu tạo chữ: 故 gồm [古攵]; 事 gồm [一口彐亅].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“故事”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"gù shi\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “những câu chuyện”."
+          }
+        },
+        {
+          "id": "h3-85",
+          "hanzi": "刮",
+          "pinyin": "guā",
+          "tones": [
+            1
+          ],
+          "meaning": "thổi",
+          "radicals": "刂 (đao đứng (dao))",
+          "etymology": "Cấu tạo chữ: 刮 gồm [舌刂].",
+          "example": {
+            "zh": "我们一起刮吧。",
+            "py": "Wǒmen yìqǐ guā ba.",
+            "vi": "Hãy cùng nhau cạo râu nhé."
+          }
+        },
+        {
+          "id": "h3-86",
+          "hanzi": "关",
+          "pinyin": "guān",
+          "tones": [
+            1
+          ],
+          "meaning": "vượt núi, đóng cửa",
+          "radicals": "丷",
+          "etymology": "Cấu tạo chữ: 关 gồm [丷天].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“关”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"guān\".",
+            "vi": "Trong cuộc sống chúng ta thường dùng “Quan”."
+          }
+        },
+        {
+          "id": "h3-87",
+          "hanzi": "关系",
+          "pinyin": "guān xì",
+          "tones": [
+            1,
+            4
+          ],
+          "meaning": "biến thể của 關係|关系[guān xì]",
+          "radicals": "关: bộ 丷 | 系: bộ 糸 (mịch (sợi tơ))",
+          "etymology": "Cấu tạo chữ: 关 gồm [丷天]; 系 gồm [丿糸].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“关系”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"guān xì\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng từ “mối quan hệ”."
+          }
+        },
+        {
+          "id": "h3-88",
+          "hanzi": "关心",
+          "pinyin": "guān xīn",
+          "tones": [
+            1,
+            1
+          ],
+          "meaning": "chăm sóc cái gì, chăm sóc",
+          "radicals": "关: bộ 丷 | 心: bộ 心 (tâm (lòng))",
+          "etymology": "Cấu tạo chữ: 关 gồm [丷天].",
+          "example": {
+            "zh": "我们一起关心吧。",
+            "py": "Wǒmen yìqǐ guān xīn ba.",
+            "vi": "Hãy cùng nhau quan tâm."
+          }
+        },
+        {
+          "id": "h3-89",
+          "hanzi": "关于",
+          "pinyin": "guān yú",
+          "tones": [
+            1,
+            2
+          ],
+          "meaning": "liên quan đến, liên quan đến",
+          "radicals": "关: bộ 丷 | 于: bộ 二",
+          "etymology": "Cấu tạo chữ: 关 gồm [丷天]; 于 gồm [二亅].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“关于”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"guān yú\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “about”."
+          }
+        },
+        {
+          "id": "h3-90",
+          "hanzi": "国家",
+          "pinyin": "guó jiā",
+          "tones": [
+            2,
+            1
+          ],
+          "meaning": "đất nước, dân tộc",
+          "radicals": "国: bộ 囗 (vi (bao quanh)) | 家: bộ 宀 (miên (mái nhà))",
+          "etymology": "Cấu tạo chữ: 国 gồm [囗玉]; 家 gồm [宀豕].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“国家”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"guó jiā\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng “đất nước”."
+          }
+        },
+        {
+          "id": "h3-91",
+          "hanzi": "果汁",
+          "pinyin": "guǒ zhī",
+          "tones": [
+            3,
+            1
+          ],
+          "meaning": "nước ép trái cây",
+          "radicals": "果: bộ 木 (mộc (cây gỗ)) | 汁: bộ 氵 (chấm thủy (nước))",
+          "etymology": "Cấu tạo chữ: 果 gồm [田木]; 汁 gồm [氵十].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“果汁”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"guǒ zhī\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “nước trái cây”."
+          }
+        },
+        {
+          "id": "h3-92",
+          "hanzi": "过去",
+          "pinyin": "guò qu",
+          "tones": [
+            4,
+            5
+          ],
+          "meaning": "quá khứ, trước đây",
+          "radicals": "过: bộ 辶 (sước (bước đi)) | 去: bộ 厶",
+          "etymology": "Cấu tạo chữ: 过 gồm [辶寸]; 去 gồm [土厶].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“过去”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"guò qu\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “quá khứ”."
+          }
+        },
+        {
+          "id": "h3-93",
+          "hanzi": "还是",
+          "pinyin": "hái shi",
+          "tones": [
+            2,
+            5
+          ],
+          "meaning": "hoặc, vẫn còn",
+          "radicals": "还: bộ 辶 (sước (bước đi)) | 是: bộ 日 (nhật (mặt trời/ngày))",
+          "etymology": "Cấu tạo chữ: 还 gồm [辶不]; 是 gồm [日疋].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“还是”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"hái shi\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “or”."
+          }
+        },
+        {
+          "id": "h3-94",
+          "hanzi": "害怕",
+          "pinyin": "hài pà",
+          "tones": [
+            4,
+            4
+          ],
+          "meaning": "sợ hãi, sợ hãi",
+          "radicals": "害: bộ 宀 (miên (mái nhà)) | 怕: bộ 忄 (tâm đứng (tình cảm))",
+          "etymology": "Cấu tạo chữ: 害 gồm [宀 + 丰口]; 怕 gồm [忄白].",
+          "example": {
+            "zh": "我们一起害怕吧。",
+            "py": "Wǒmen yìqǐ hài pà ba.",
+            "vi": "Chúng ta hãy cùng nhau sợ hãi."
+          }
+        },
+        {
+          "id": "h3-95",
+          "hanzi": "河",
+          "pinyin": "hé",
+          "tones": [
+            2
+          ],
+          "meaning": "sông, 道[dào]",
+          "radicals": "氵 (chấm thủy (nước))",
+          "etymology": "Cấu tạo chữ: 河 gồm [氵可].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“河”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"hé\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng “sông”."
+          }
+        },
+        {
+          "id": "h3-96",
+          "hanzi": "黑板",
+          "pinyin": "hēi bǎn",
+          "tones": [
+            1,
+            3
+          ],
+          "meaning": "bảng đen, 個|个[gè]",
+          "radicals": "黑: bộ 黑 (hắc (đen)) | 板: bộ 木 (mộc (cây gỗ))",
+          "etymology": "Cấu tạo chữ: 黑 gồm [？灬]; 板 gồm [木反].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“黑板”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"hēi bǎn\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “bảng đen”."
+          }
+        },
+        {
+          "id": "h3-97",
+          "hanzi": "护照",
+          "pinyin": "hùzhào",
+          "tones": [
+            4,
+            4
+          ],
+          "meaning": "hộ chiếu",
+          "radicals": "扌 + 户 / 日 + 召 + 灬",
+          "etymology": "Giấy chứng nhận bảo hộ công dân.",
+          "example": {
+            "zh": "出国旅游必须带护照。",
+            "py": "Chūguó lǚyóu bìxū dài hùzhào.",
+            "vi": "Đi du lịch nước ngoài bắt buộc phải mang hộ chiếu."
+          }
+        },
+        {
+          "id": "h3-98",
+          "hanzi": "花",
+          "pinyin": "huā",
+          "tones": [
+            1
+          ],
+          "meaning": "hoa, nở hoa",
+          "radicals": "艹 (thảo (cỏ cây))",
+          "etymology": "Cấu tạo chữ: 花 gồm [艹化].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“花”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"huā\".",
+            "vi": "Trong cuộc sống chúng ta thường dùng từ “hoa”."
+          }
+        },
+        {
+          "id": "h3-99",
+          "hanzi": "花园",
+          "pinyin": "huā yuán",
+          "tones": [
+            1,
+            2
+          ],
+          "meaning": "vườn, 個|个[gè]",
+          "radicals": "花: bộ 艹 (thảo (cỏ cây)) | 园: bộ 囗 (vi (bao quanh))",
+          "etymology": "Cấu tạo chữ: 花 gồm [艹化]; 园 gồm [囗元].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“花园”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"huā yuán\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng “vườn”."
+          }
+        },
+        {
+          "id": "h3-100",
+          "hanzi": "画",
+          "pinyin": "huà",
+          "tones": [
+            4
+          ],
+          "meaning": "để vẽ, hình ảnh",
+          "radicals": "田 (điền (ruộng))",
+          "etymology": "Cấu tạo chữ: 画 gồm [一 + 凵田].",
+          "example": {
+            "zh": "我们一起画吧。",
+            "py": "Wǒmen yìqǐ huà ba.",
+            "vi": "Hãy cùng nhau vẽ nhé."
+          }
+        }
+      ]
+    },
+    {
+      "id": "hsk3-u6",
+      "unitNumber": 6,
+      "title": "Môi trường & Đời sống đô thị",
+      "description": "Chủ đề Môi trường & Đời sống đô thị (20 từ vựng trọng tâm HSK3).",
+      "grammarIds": [
+        "g-hsk3-u2-1",
+        "g-hsk3-u2-2"
+      ],
+      "sentenceExercises": [
+        {
+          "tokens": [
+            "我们",
+            "学习",
+            "坏",
+            "。"
+          ],
+          "pinyin": "Wǒmen xuéxí huài.",
+          "meaning": "Chúng ta học từ \"坏\" (xấu, hư hỏng)."
+        },
+        {
+          "tokens": [
+            "我们",
+            "学习",
+            "环境",
+            "。"
+          ],
+          "pinyin": "Wǒmen xuéxí huánjìng.",
+          "meaning": "Chúng ta học từ \"环境\" (môi trường, hoàn cảnh)."
+        },
+        {
+          "tokens": [
+            "我们",
+            "学习",
+            "换",
+            "。"
+          ],
+          "pinyin": "Wǒmen xuéxí huàn.",
+          "meaning": "Chúng ta học từ \"换\" (thay đổi, trao đổi)."
+        }
+      ],
+      "words": [
+        {
+          "id": "h3-101",
+          "hanzi": "坏",
+          "pinyin": "huài",
+          "tones": [
+            4
+          ],
+          "meaning": "xấu, hư hỏng",
+          "radicals": "土 (thổ (đất))",
+          "etymology": "Cấu tạo chữ: 坏 gồm [土不].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“坏”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"huài\".",
+            "vi": "Trong cuộc sống chúng ta thường dùng từ “xấu”."
+          }
+        },
+        {
+          "id": "h3-102",
+          "hanzi": "环境",
+          "pinyin": "huánjìng",
+          "tones": [
+            2,
+            4
+          ],
+          "meaning": "môi trường, hoàn cảnh",
+          "radicals": "王 + 不 / 土 + 竟",
+          "etymology": "Không gian bao quanh (环) một vùng đất (境).",
+          "example": {
+            "zh": "这里的环境非常安静。",
+            "py": "Zhèlǐ de huánjìng fēicháng ānjìng.",
+            "vi": "Môi trường ở đây vô cùng yên tĩnh."
+          }
+        },
+        {
+          "id": "h3-103",
+          "hanzi": "换",
+          "pinyin": "huàn",
+          "tones": [
+            4
+          ],
+          "meaning": "thay đổi, trao đổi",
+          "radicals": "扌 (tài gẩy (tay))",
+          "etymology": "Cấu tạo chữ: 换 gồm [扌奂].",
+          "example": {
+            "zh": "我们一起换吧。",
+            "py": "Wǒmen yìqǐ huàn ba.",
+            "vi": "Chúng ta hãy cùng nhau thay đổi nó."
+          }
+        },
+        {
+          "id": "h3-104",
+          "hanzi": "黄",
+          "pinyin": "huáng",
+          "tones": [
+            2
+          ],
+          "meaning": "màu vàng, khiêu dâm",
+          "radicals": "黄",
+          "etymology": "Cấu tạo chữ: 黄 gồm [？ + 由八].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“黄”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"huáng\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “màu vàng”."
+          }
+        },
+        {
+          "id": "h3-105",
+          "hanzi": "会议",
+          "pinyin": "huì yì",
+          "tones": [
+            4,
+            4
+          ],
+          "meaning": "cuộc họp, hội nghị",
+          "radicals": "会: bộ 人 (nhân (người)) | 议: bộ 讠 (ngôn (lời nói))",
+          "etymology": "Cấu tạo chữ: 会 gồm [人云]; 议 gồm [讠义].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“会议”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"huì yì\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng từ “hội họp”."
+          }
+        },
+        {
+          "id": "h3-106",
+          "hanzi": "或者",
+          "pinyin": "huò zhě",
+          "tones": [
+            4,
+            3
+          ],
+          "meaning": "hoặc, có thể",
+          "radicals": "或: bộ 戈 (qua (vũ khí)) | 者: bộ 耂",
+          "etymology": "Cấu tạo chữ: 或 gồm [戈 + 口一]; 者 gồm [耂日].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“或者”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"huò zhě\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “or”."
+          }
+        },
+        {
+          "id": "h3-107",
+          "hanzi": "机会",
+          "pinyin": "jī huì",
+          "tones": [
+            1,
+            4
+          ],
+          "meaning": "cơ hội, cơ hội",
+          "radicals": "机: bộ 木 (mộc (cây gỗ)) | 会: bộ 人 (nhân (người))",
+          "etymology": "Cấu tạo chữ: 机 gồm [木几]; 会 gồm [人云].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“机会”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"jī huì\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng từ “cơ hội”."
+          }
+        },
+        {
+          "id": "h3-108",
+          "hanzi": "几乎",
+          "pinyin": "jī hū",
+          "tones": [
+            1,
+            1
+          ],
+          "meaning": "gần như, gần như",
+          "radicals": "几: bộ 几 | 乎: bộ 丿",
+          "etymology": "Cấu tạo chữ: 几 gồm [丿乙]; 乎 gồm [丿 + ？丷].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“几乎”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"jī hū\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “gần như”."
+          }
+        },
+        {
+          "id": "h3-109",
+          "hanzi": "极",
+          "pinyin": "jí",
+          "tones": [
+            2
+          ],
+          "meaning": "cực kỳ, cực (địa lý",
+          "radicals": "木 (mộc (cây gỗ))",
+          "etymology": "Cấu tạo chữ: 极 gồm [木及].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“极”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"jí\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng từ “cực đoan”."
+          }
+        },
+        {
+          "id": "h3-110",
+          "hanzi": "记得",
+          "pinyin": "jì de",
+          "tones": [
+            4,
+            5
+          ],
+          "meaning": "để nhớ",
+          "radicals": "记: bộ 讠 (ngôn (lời nói)) | 得: bộ 彳 (xích (bước chân))",
+          "etymology": "Cấu tạo chữ: 记 gồm [讠己]; 得 gồm [彳 + 旦寸].",
+          "example": {
+            "zh": "我们一起记得吧。",
+            "py": "Wǒmen yìqǐ jì de ba.",
+            "vi": "Chúng ta hãy cùng nhau ghi nhớ nó."
+          }
+        },
+        {
+          "id": "h3-111",
+          "hanzi": "季节",
+          "pinyin": "jì jié",
+          "tones": [
+            4,
+            2
+          ],
+          "meaning": "thời gian, mùa",
+          "radicals": "季: bộ 子 (tử (con)) | 节: bộ 艹 (thảo (cỏ cây))",
+          "etymology": "Cấu tạo chữ: 季 gồm [禾子]; 节 gồm [艹？].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“季节”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"jì jié\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng “mùa”."
+          }
+        },
+        {
+          "id": "h3-112",
+          "hanzi": "检查",
+          "pinyin": "jiǎn chá",
+          "tones": [
+            3,
+            2
+          ],
+          "meaning": "sự kiểm tra, để kiểm tra",
+          "radicals": "检: bộ 木 (mộc (cây gỗ)) | 查: bộ 木 (mộc (cây gỗ))",
+          "etymology": "Cấu tạo chữ: 检 gồm [木佥]; 查 gồm [木旦].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“检查”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"jiǎn chá\".",
+            "vi": "Trong cuộc sống chúng ta thường dùng từ \"kiểm tra\"."
+          }
+        },
+        {
+          "id": "h3-113",
+          "hanzi": "简单",
+          "pinyin": "jiǎn dān",
+          "tones": [
+            3,
+            1
+          ],
+          "meaning": "đơn giản, không phức tạp",
+          "radicals": "简: bộ ⺮ (trúc (tre)) | 单: bộ 丷",
+          "etymology": "Cấu tạo chữ: 简 gồm [⺮间]; 单 gồm [丷？].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“简单”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"jiǎn dān\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “đơn giản”."
+          }
+        },
+        {
+          "id": "h3-114",
+          "hanzi": "见面",
+          "pinyin": "jiàn miàn",
+          "tones": [
+            4,
+            4
+          ],
+          "meaning": "gặp, gặp ai đó",
+          "radicals": "见: bộ 见 (kiến (nhìn thấy)) | 面: bộ 面",
+          "etymology": "Cấu tạo chữ: 见 gồm [冂儿]; 面 gồm [？？].",
+          "example": {
+            "zh": "我们一起见面吧。",
+            "py": "Wǒmen yìqǐ jiàn miàn ba.",
+            "vi": "Chúng ta hãy gặp nhau nhé."
+          }
+        },
+        {
+          "id": "h3-115",
+          "hanzi": "健康",
+          "pinyin": "jiàn kāng",
+          "tones": [
+            4,
+            1
+          ],
+          "meaning": "sức khỏe, khỏe mạnh",
+          "radicals": "健: bộ 亻 (nhân đứng (người)) | 康: bộ 广 (nghiễm (mái nhà))",
+          "etymology": "Cấu tạo chữ: 健 gồm [亻建]; 康 gồm [广隶].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“健康”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"jiàn kāng\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng từ “sức khỏe”."
+          }
+        },
+        {
+          "id": "h3-116",
+          "hanzi": "讲",
+          "pinyin": "jiǎng",
+          "tones": [
+            3
+          ],
+          "meaning": "để nói, để giải thích",
+          "radicals": "讠 (ngôn (lời nói))",
+          "etymology": "Cấu tạo chữ: 讲 gồm [讠井].",
+          "example": {
+            "zh": "我们一起讲吧。",
+            "py": "Wǒmen yìqǐ jiǎng ba.",
+            "vi": "Hãy cùng nhau nói về nó."
+          }
+        },
+        {
+          "id": "h3-117",
+          "hanzi": "教",
+          "pinyin": "jiāo",
+          "tones": [
+            1
+          ],
+          "meaning": "dạy",
+          "radicals": "攵 (phộc (đánh khẽ))",
+          "etymology": "Cấu tạo chữ: 教 gồm [孝攵].",
+          "example": {
+            "zh": "我们一起教吧。",
+            "py": "Wǒmen yìqǐ jiāo ba.",
+            "vi": "Chúng ta hãy cùng nhau giảng dạy."
+          }
+        },
+        {
+          "id": "h3-118",
+          "hanzi": "脚",
+          "pinyin": "jiǎo",
+          "tones": [
+            3
+          ],
+          "meaning": "chân, chân",
+          "radicals": "⺼",
+          "etymology": "Cấu tạo chữ: 脚 gồm [⺼却].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“脚”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"jiǎo\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “chân”."
+          }
+        },
+        {
+          "id": "h3-119",
+          "hanzi": "角",
+          "pinyin": "jiǎo",
+          "tones": [
+            3
+          ],
+          "meaning": "góc, góc",
+          "radicals": "角",
+          "etymology": "Cấu tạo chữ: 角 gồm [⺈用].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“角”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"jiǎo\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “sừng”."
+          }
+        },
+        {
+          "id": "h3-120",
+          "hanzi": "接",
+          "pinyin": "jiē",
+          "tones": [
+            1
+          ],
+          "meaning": "nhận, trả lời",
+          "radicals": "扌 (tài gẩy (tay))",
+          "etymology": "Cấu tạo chữ: 接 gồm [扌妾].",
+          "example": {
+            "zh": "我们一起接吧。",
+            "py": "Wǒmen yìqǐ jiē ba.",
+            "vi": "Chúng ta hãy cùng nhau thực hiện nó."
+          }
+        }
+      ]
+    },
+    {
+      "id": "hsk3-u7",
+      "unitNumber": 7,
+      "title": "Văn hóa & Giải trí",
+      "description": "Chủ đề Văn hóa & Giải trí (20 từ vựng trọng tâm HSK3).",
+      "grammarIds": [
+        "g-hsk3-u1-1",
+        "g-hsk3-u1-2"
+      ],
+      "sentenceExercises": [
+        {
+          "tokens": [
+            "我们",
+            "学习",
+            "街道",
+            "。"
+          ],
+          "pinyin": "Wǒmen xuéxí jiē dào.",
+          "meaning": "Chúng ta học từ \"街道\" (đường phố, tiểu khu)."
+        },
+        {
+          "tokens": [
+            "我们",
+            "学习",
+            "节目",
+            "。"
+          ],
+          "pinyin": "Wǒmen xuéxí jié mù.",
+          "meaning": "Chúng ta học từ \"节目\" (chương trình, mục)."
+        },
+        {
+          "tokens": [
+            "我们",
+            "学习",
+            "节日",
+            "。"
+          ],
+          "pinyin": "Wǒmen xuéxí jié rì.",
+          "meaning": "Chúng ta học từ \"节日\" (kỳ nghỉ, lễ hội)."
+        }
+      ],
+      "words": [
+        {
+          "id": "h3-121",
+          "hanzi": "街道",
+          "pinyin": "jiē dào",
+          "tones": [
+            1,
+            4
+          ],
+          "meaning": "đường phố, tiểu khu",
+          "radicals": "街: bộ 行 | 道: bộ 辶 (sước (bước đi))",
+          "etymology": "Cấu tạo chữ: 街 gồm [行圭]; 道 gồm [辶首].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“街道”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"jiē dào\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng “đường phố”."
+          }
+        },
+        {
+          "id": "h3-122",
+          "hanzi": "节目",
+          "pinyin": "jié mù",
+          "tones": [
+            2,
+            4
+          ],
+          "meaning": "chương trình, mục",
+          "radicals": "节: bộ 艹 (thảo (cỏ cây)) | 目: bộ 目 (mục (mắt))",
+          "etymology": "Cấu tạo chữ: 节 gồm [艹？]; 目 gồm [口二].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“节目”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"jié mù\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “chương trình”."
+          }
+        },
+        {
+          "id": "h3-123",
+          "hanzi": "节日",
+          "pinyin": "jié rì",
+          "tones": [
+            2,
+            4
+          ],
+          "meaning": "kỳ nghỉ, lễ hội",
+          "radicals": "节: bộ 艹 (thảo (cỏ cây)) | 日: bộ 日 (nhật (mặt trời/ngày))",
+          "etymology": "Cấu tạo chữ: 节 gồm [艹？]; 日 gồm [口一].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“节日”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"jié rì\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng từ “lễ hội”."
+          }
+        },
+        {
+          "id": "h3-124",
+          "hanzi": "结婚",
+          "pinyin": "jié hūn",
+          "tones": [
+            2,
+            1
+          ],
+          "meaning": "kết hôn, kết hôn",
+          "radicals": "结: bộ 纟 (mịch (sợi tơ)) | 婚: bộ 女 (nữ (phụ nữ))",
+          "etymology": "Cấu tạo chữ: 结 gồm [纟吉]; 婚 gồm [女昏].",
+          "example": {
+            "zh": "我们一起结婚吧。",
+            "py": "Wǒmen yìqǐ jié hūn ba.",
+            "vi": "Chúng ta hãy kết hôn cùng nhau."
+          }
+        },
+        {
+          "id": "h3-125",
+          "hanzi": "结束",
+          "pinyin": "jié shù",
+          "tones": [
+            2,
+            4
+          ],
+          "meaning": "chấm dứt, kết thúc",
+          "radicals": "结: bộ 纟 (mịch (sợi tơ)) | 束: bộ 木 (mộc (cây gỗ))",
+          "etymology": "Cấu tạo chữ: 结 gồm [纟吉]; 束 gồm [木口].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“结束”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"jié shù\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng “kết thúc”."
+          }
+        },
+        {
+          "id": "h3-126",
+          "hanzi": "解决",
+          "pinyin": "jiějué",
+          "tones": [
+            3,
+            2
+          ],
+          "meaning": "giải quyết",
+          "radicals": "角 + 刀 + 牛 / 冫 + 夬",
+          "etymology": "Dùng dao (刀) tách sừng bò (角), tức tháo gỡ khó khăn.",
+          "example": {
+            "zh": "这个问题很容易解决。",
+            "py": "Zhège wèntí hěn róngyì jiějué.",
+            "vi": "Vấn đề này rất dễ giải quyết."
+          }
+        },
+        {
+          "id": "h3-127",
+          "hanzi": "借",
+          "pinyin": "jiè",
+          "tones": [
+            4
+          ],
+          "meaning": "cho vay, mượn",
+          "radicals": "亻 (nhân đứng (người))",
+          "etymology": "Cấu tạo chữ: 借 gồm [亻昔].",
+          "example": {
+            "zh": "我们一起借吧。",
+            "py": "Wǒmen yìqǐ jiè ba.",
+            "vi": "Chúng ta hãy cùng nhau mượn nó."
+          }
+        },
+        {
+          "id": "h3-128",
+          "hanzi": "经常",
+          "pinyin": "jīng cháng",
+          "tones": [
+            1,
+            2
+          ],
+          "meaning": "ngày này qua ngày khác",
+          "radicals": "经: bộ 纟 (mịch (sợi tơ)) | 常: bộ 巾",
+          "etymology": "Cấu tạo chữ: 经 gồm [纟 + ？工]; 常 gồm [尚巾].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“经常”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"jīng cháng\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “thường xuyên”."
+          }
+        },
+        {
+          "id": "h3-129",
+          "hanzi": "经过",
+          "pinyin": "jīng guò",
+          "tones": [
+            1,
+            4
+          ],
+          "meaning": "đi qua, đi qua",
+          "radicals": "经: bộ 纟 (mịch (sợi tơ)) | 过: bộ 辶 (sước (bước đi))",
+          "etymology": "Cấu tạo chữ: 经 gồm [纟 + ？工]; 过 gồm [辶寸].",
+          "example": {
+            "zh": "我们一起经过吧。",
+            "py": "Wǒmen yìqǐ jīng guò ba.",
+            "vi": "Chúng ta hãy cùng nhau vượt qua nó."
+          }
+        },
+        {
+          "id": "h3-130",
+          "hanzi": "经理",
+          "pinyin": "jīnglǐ",
+          "tones": [
+            1,
+            3
+          ],
+          "meaning": "giám đốc, quản lý",
+          "radicals": "纟 + 圣 / 王 + 里",
+          "etymology": "Người điều hành và quản lý công việc.",
+          "example": {
+            "zh": "张经理正在开会。",
+            "py": "Zhāng jīnglǐ zhèngzài kāihuì.",
+            "vi": "Giám đốc Trương đang họp."
+          }
+        },
+        {
+          "id": "h3-131",
+          "hanzi": "久",
+          "pinyin": "jiǔ",
+          "tones": [
+            3
+          ],
+          "meaning": "thời gian, khoảng thời gian",
+          "radicals": "丿",
+          "etymology": "Cấu tạo chữ: 久 gồm [勹？].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“久”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"jiǔ\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng “jiu”."
+          }
+        },
+        {
+          "id": "h3-132",
+          "hanzi": "旧",
+          "pinyin": "jiù",
+          "tones": [
+            4
+          ],
+          "meaning": "cũ, ngược lại: mới 新",
+          "radicals": "日 (nhật (mặt trời/ngày))",
+          "etymology": "Cấu tạo chữ: 旧 gồm [丨日].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“旧”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"jiù\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng “cũ”."
+          }
+        },
+        {
+          "id": "h3-133",
+          "hanzi": "举行",
+          "pinyin": "jǔ xíng",
+          "tones": [
+            3,
+            2
+          ],
+          "meaning": "tổ chức (một cuộc họp, buổi lễ...)",
+          "radicals": "举: bộ 丶 | 行: bộ 行",
+          "etymology": "Cấu tạo chữ: 举 gồm [兴扌]; 行 gồm [彳亍].",
+          "example": {
+            "zh": "我们一起举行吧。",
+            "py": "Wǒmen yìqǐ jǔ xíng ba.",
+            "vi": "Chúng ta hãy giữ nó cùng nhau."
+          }
+        },
+        {
+          "id": "h3-134",
+          "hanzi": "句子",
+          "pinyin": "jù zi",
+          "tones": [
+            4,
+            5
+          ],
+          "meaning": "câu",
+          "radicals": "句: bộ 口 (khẩu (miệng)) | 子: bộ 子 (tử (con))",
+          "etymology": "Cấu tạo chữ: 句 gồm [勹口]; 子 gồm [了一].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“句子”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"jù zi\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “câu”."
+          }
+        },
+        {
+          "id": "h3-135",
+          "hanzi": "决定",
+          "pinyin": "juédìng",
+          "tones": [
+            2,
+            4
+          ],
+          "meaning": "quyết định",
+          "radicals": "冫 + 夬 / 宀 + 正",
+          "etymology": "Chốt lại phương án cố định (定).",
+          "example": {
+            "zh": "我已经决定去中国留学了。",
+            "py": "Wǒ yǐjīng juédìng qù Zhōngguó liúxué le.",
+            "vi": "Tôi đã quyết định đi du học Trung Quốc rồi."
+          }
+        },
+        {
+          "id": "h3-136",
+          "hanzi": "渴",
+          "pinyin": "kě",
+          "tones": [
+            3
+          ],
+          "meaning": "khát nước",
+          "radicals": "氵 (chấm thủy (nước))",
+          "etymology": "Cấu tạo chữ: 渴 gồm [氵曷].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“渴”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"kě\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng từ “khát”."
+          }
+        },
+        {
+          "id": "h3-137",
+          "hanzi": "可爱",
+          "pinyin": "kě ài",
+          "tones": [
+            3,
+            4
+          ],
+          "meaning": "đáng yêu, dễ thương",
+          "radicals": "可: bộ 口 (khẩu (miệng)) | 爱: bộ 爫",
+          "etymology": "Cấu tạo chữ: 可 gồm [丁口]; 爱 gồm [爫冖友].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“可爱”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"kě ài\".",
+            "vi": "Trong cuộc sống chúng ta thường dùng từ “dễ thương”."
+          }
+        },
+        {
+          "id": "h3-138",
+          "hanzi": "刻",
+          "pinyin": "kè",
+          "tones": [
+            4
+          ],
+          "meaning": "một phần tư, khoảnh khắc",
+          "radicals": "刂 (đao đứng (dao))",
+          "etymology": "Cấu tạo chữ: 刻 gồm [亥刂].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“刻”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"kè\".",
+            "vi": "Trong cuộc sống chúng ta thường dùng “eng”."
+          }
+        },
+        {
+          "id": "h3-139",
+          "hanzi": "客人",
+          "pinyin": "kè rén",
+          "tones": [
+            4,
+            2
+          ],
+          "meaning": "khách, khách",
+          "radicals": "客: bộ 宀 (miên (mái nhà)) | 人: bộ 人 (nhân (người))",
+          "etymology": "Cấu tạo chữ: 客 gồm [宀各].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“客人”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"kè rén\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng “khách”."
+          }
+        },
+        {
+          "id": "h3-140",
+          "hanzi": "空调",
+          "pinyin": "kōng tiáo",
+          "tones": [
+            1,
+            2
+          ],
+          "meaning": "điều hòa không khí",
+          "radicals": "空: bộ 穴 (huyệt (hang)) | 调: bộ 讠 (ngôn (lời nói))",
+          "etymology": "Cấu tạo chữ: 空 gồm [穴工]; 调 gồm [讠周].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“空调”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"kōng tiáo\".",
+            "vi": "Trong cuộc sống, chúng ta thường xuyên sử dụng “máy điều hòa”."
+          }
+        }
+      ]
+    },
+    {
+      "id": "hsk3-u8",
+      "unitNumber": 8,
+      "title": "Tính cách & Cảm xúc",
+      "description": "Chủ đề Tính cách & Cảm xúc (20 từ vựng trọng tâm HSK3).",
+      "grammarIds": [
+        "g-hsk3-u2-1",
+        "g-hsk3-u2-2"
+      ],
+      "sentenceExercises": [
+        {
+          "tokens": [
+            "我们",
+            "学习",
+            "口",
+            "。"
+          ],
+          "pinyin": "Wǒmen xuéxí kǒu.",
+          "meaning": "Chúng ta học từ \"口\" (miệng, bộ phân loại những vật có miệng (người)."
+        },
+        {
+          "tokens": [
+            "我们",
+            "学习",
+            "哭",
+            "。"
+          ],
+          "pinyin": "Wǒmen xuéxí kū.",
+          "meaning": "Chúng ta học từ \"哭\" (khóc, khóc)."
+        },
+        {
+          "tokens": [
+            "我们",
+            "学习",
+            "裤子",
+            "。"
+          ],
+          "pinyin": "Wǒmen xuéxí kù zi.",
+          "meaning": "Chúng ta học từ \"裤子\" (quần, quần)."
+        }
+      ],
+      "words": [
+        {
+          "id": "h3-141",
+          "hanzi": "口",
+          "pinyin": "kǒu",
+          "tones": [
+            3
+          ],
+          "meaning": "miệng, bộ phân loại những vật có miệng (người",
+          "radicals": "口 (khẩu (miệng))",
+          "etymology": "Cấu tạo chữ: 口 gồm [冂一].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“口”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"kǒu\".",
+            "vi": "Trong cuộc sống chúng ta thường dùng “miệng”."
+          }
+        },
+        {
+          "id": "h3-142",
+          "hanzi": "哭",
+          "pinyin": "kū",
+          "tones": [
+            1
+          ],
+          "meaning": "khóc, khóc",
+          "radicals": "口 (khẩu (miệng))",
+          "etymology": "Cấu tạo chữ: 哭 gồm [口口犬].",
+          "example": {
+            "zh": "我们一起哭吧。",
+            "py": "Wǒmen yìqǐ kū ba.",
+            "vi": "Hãy cùng nhau khóc."
+          }
+        },
+        {
+          "id": "h3-143",
+          "hanzi": "裤子",
+          "pinyin": "kù zi",
+          "tones": [
+            4,
+            5
+          ],
+          "meaning": "quần, quần",
+          "radicals": "裤: bộ 衤 (y (áo)) | 子: bộ 子 (tử (con))",
+          "etymology": "Cấu tạo chữ: 裤 gồm [衤库]; 子 gồm [了一].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“裤子”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"kù zi\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “quần”."
+          }
+        },
+        {
+          "id": "h3-144",
+          "hanzi": "筷子",
+          "pinyin": "kuài zi",
+          "tones": [
+            4,
+            5
+          ],
+          "meaning": "đũa, 根",
+          "radicals": "筷: bộ ⺮ (trúc (tre)) | 子: bộ 子 (tử (con))",
+          "etymology": "Cấu tạo chữ: 筷 gồm [⺮快]; 子 gồm [了一].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“筷子”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"kuài zi\".",
+            "vi": "Trong cuộc sống, chúng ta thường xuyên sử dụng “đôi đũa”."
+          }
+        },
+        {
+          "id": "h3-145",
+          "hanzi": "蓝",
+          "pinyin": "lán",
+          "tones": [
+            2
+          ],
+          "meaning": "cây chàm xanh",
+          "radicals": "艹 (thảo (cỏ cây))",
+          "etymology": "Cấu tạo chữ: 蓝 gồm [艹监].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“蓝”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"lán\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “màu xanh”."
+          }
+        },
+        {
+          "id": "h3-146",
+          "hanzi": "老",
+          "pinyin": "lǎo",
+          "tones": [
+            3
+          ],
+          "meaning": "tiền tố dùng trước họ của một người hoặc một chữ số chỉ thứ tự ngày sinh của những đứa trẻ trong một gia đình hoặc để biểu thị tình cảm hoặc sự quen thuộc, tuổi tác",
+          "radicals": "老",
+          "etymology": "Cấu tạo chữ: 老 gồm [耂匕].",
+          "example": {
+            "zh": "我很喜欢老。",
+            "py": "Wǒ hěn xǐhuan lǎo.",
+            "vi": "Tôi thích được già đi."
+          }
+        },
+        {
+          "id": "h3-147",
+          "hanzi": "离开",
+          "pinyin": "líkāi",
+          "tones": [
+            2,
+            1
+          ],
+          "meaning": "rời khỏi, chia tay",
+          "radicals": "亠 + 凶 / 开",
+          "etymology": "Tách ra và đi khỏi nơi nào đó.",
+          "example": {
+            "zh": "他明天要离开北京了。",
+            "py": "Tā míngtiān yào líkāi Běijīng le.",
+            "vi": "Ngày mai anh ấy sẽ rời khỏi Bắc Kinh."
+          }
+        },
+        {
+          "id": "h3-148",
+          "hanzi": "礼物",
+          "pinyin": "lǐ wù",
+          "tones": [
+            3,
+            4
+          ],
+          "meaning": "món quà, món quà",
+          "radicals": "礼: bộ 礻 (thị (lễ nghi)) | 物: bộ 牛 (ngưu (trâu bò))",
+          "etymology": "Cấu tạo chữ: 礼 gồm [礻乚]; 物 gồm [牛勿].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“礼物”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"lǐ wù\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “quà tặng”."
+          }
+        },
+        {
+          "id": "h3-149",
+          "hanzi": "历史",
+          "pinyin": "lì shǐ",
+          "tones": [
+            4,
+            3
+          ],
+          "meaning": "lịch sử, 段[duàn]",
+          "radicals": "历: bộ 厂 | 史: bộ 口 (khẩu (miệng))",
+          "etymology": "Cấu tạo chữ: 历 gồm [厂力]; 史 gồm [口乂].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“历史”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"lì shǐ\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng “lịch sử”."
+          }
+        },
+        {
+          "id": "h3-150",
+          "hanzi": "脸",
+          "pinyin": "liǎn",
+          "tones": [
+            3
+          ],
+          "meaning": "khuôn mặt, 個|个[gè]",
+          "radicals": "⺼",
+          "etymology": "Cấu tạo chữ: 脸 gồm [⺼佥].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“脸”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"liǎn\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng “mặt”."
+          }
+        },
+        {
+          "id": "h3-151",
+          "hanzi": "练习",
+          "pinyin": "liànxí",
+          "tones": [
+            4,
+            2
+          ],
+          "meaning": "luyện tập, bài tập",
+          "radicals": "纟 + 东 / 羽 + 白",
+          "etymology": "Chim non (羽) tập bay nhiều lần (习).",
+          "example": {
+            "zh": "每天都要练习写汉字。",
+            "py": "Měitiān dōu yào liànxí xiě Hànzì.",
+            "vi": "Mỗi ngày đều phải luyện viết chữ Hán."
+          }
+        },
+        {
+          "id": "h3-152",
+          "hanzi": "辆",
+          "pinyin": "liàng",
+          "tones": [
+            4
+          ],
+          "meaning": "phân loại xe cộ",
+          "radicals": "车 (xa (xe))",
+          "etymology": "Cấu tạo chữ: 辆 gồm [车两].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“辆”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"liàng\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng “xe cộ”."
+          }
+        },
+        {
+          "id": "h3-153",
+          "hanzi": "了解",
+          "pinyin": "liǎo jiě",
+          "tones": [
+            3,
+            3
+          ],
+          "meaning": "hiểu, nhận ra",
+          "radicals": "了: bộ 亅 | 解: bộ 角",
+          "etymology": "Cấu tạo chữ: 了 gồm [乛亅]; 解 gồm [角 + 刀牛].",
+          "example": {
+            "zh": "我们一起了解吧。",
+            "py": "Wǒmen yìqǐ liǎo jiě ba.",
+            "vi": "Hãy cùng nhau tìm hiểu."
+          }
+        },
+        {
+          "id": "h3-154",
+          "hanzi": "邻居",
+          "pinyin": "lín jū",
+          "tones": [
+            2,
+            1
+          ],
+          "meaning": "hàng xóm, bên cạnh",
+          "radicals": "邻: bộ 阝 (phụ/ấp) | 居: bộ 户",
+          "etymology": "Cấu tạo chữ: 邻 gồm [令阝]; 居 gồm [户古].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“邻居”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"lín jū\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng từ “hàng xóm”."
+          }
+        },
+        {
+          "id": "h3-155",
+          "hanzi": "楼",
+          "pinyin": "lóu",
+          "tones": [
+            2
+          ],
+          "meaning": "nhà nhiều tầng, nhà nhiều tầng",
+          "radicals": "木 (mộc (cây gỗ))",
+          "etymology": "Cấu tạo chữ: 楼 gồm [木娄].",
+          "example": {
+            "zh": "这里有楼个。",
+            "py": "Zhèlǐ yǒu lóu gè.",
+            "vi": "Có một tòa nhà ở đây."
+          }
+        },
+        {
+          "id": "h3-156",
+          "hanzi": "绿",
+          "pinyin": "lǜ",
+          "tones": [
+            4
+          ],
+          "meaning": "màu xanh lá cây",
+          "radicals": "纟 (mịch (sợi tơ))",
+          "etymology": "Cấu tạo chữ: 绿 gồm [纟录].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“绿”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"lǜ\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “xanh”."
+          }
+        },
+        {
+          "id": "h3-157",
+          "hanzi": "马",
+          "pinyin": "mǎ",
+          "tones": [
+            3
+          ],
+          "meaning": "quân ngựa, ngựa hay kỵ binh trong cờ tướng",
+          "radicals": "马 (mã (ngựa))",
+          "etymology": "Cấu tạo chữ: 马 gồm [？一].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“马”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"mǎ\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng từ “ngựa”."
+          }
+        },
+        {
+          "id": "h3-158",
+          "hanzi": "马上",
+          "pinyin": "mǎ shàng",
+          "tones": [
+            3,
+            4
+          ],
+          "meaning": "ngay lập tức, ngay lập tức",
+          "radicals": "马: bộ 马 (mã (ngựa)) | 上: bộ 一 (nhất (một))",
+          "etymology": "Cấu tạo chữ: 马 gồm [？一]; 上 gồm [⺊一].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“马上”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"mǎ shàng\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng “ngay lập tức”."
+          }
+        },
+        {
+          "id": "h3-159",
+          "hanzi": "满意",
+          "pinyin": "mǎn yì",
+          "tones": [
+            3,
+            4
+          ],
+          "meaning": "hài lòng, hài lòng",
+          "radicals": "满: bộ 氵 (chấm thủy (nước)) | 意: bộ 心 (tâm (lòng))",
+          "etymology": "Cấu tạo chữ: 满 gồm [氵 + 艹两]; 意 gồm [音心].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“满意”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"mǎn yì\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng từ “sự hài lòng”."
+          }
+        },
+        {
+          "id": "h3-160",
+          "hanzi": "帽子",
+          "pinyin": "mào zi",
+          "tones": [
+            4,
+            5
+          ],
+          "meaning": "mũ, mũ",
+          "radicals": "帽: bộ 巾 | 子: bộ 子 (tử (con))",
+          "etymology": "Cấu tạo chữ: 帽 gồm [巾冒]; 子 gồm [了一].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“帽子”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"mào zi\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “mũ”."
+          }
+        }
+      ]
+    },
+    {
+      "id": "hsk3-u9",
+      "unitNumber": 9,
+      "title": "Kế hoạch & Mục tiêu",
+      "description": "Chủ đề Kế hoạch & Mục tiêu (20 từ vựng trọng tâm HSK3).",
+      "grammarIds": [
+        "g-hsk3-u1-1",
+        "g-hsk3-u1-2"
+      ],
+      "sentenceExercises": [
+        {
+          "tokens": [
+            "我们",
+            "学习",
+            "米",
+            "。"
+          ],
+          "pinyin": "Wǒmen xuéxí mǐ.",
+          "meaning": "Chúng ta học từ \"米\" (gạo, mét)."
+        },
+        {
+          "tokens": [
+            "我们",
+            "学习",
+            "面包",
+            "。"
+          ],
+          "pinyin": "Wǒmen xuéxí miàn bāo.",
+          "meaning": "Chúng ta học từ \"面包\" (bánh mì, 袋)."
+        },
+        {
+          "tokens": [
+            "我们",
+            "学习",
+            "面条",
+            "。"
+          ],
+          "pinyin": "Wǒmen xuéxí miàn tiáo.",
+          "meaning": "Chúng ta học từ \"面条\" (mì sợi)."
+        }
+      ],
+      "words": [
+        {
+          "id": "h3-161",
+          "hanzi": "米",
+          "pinyin": "mǐ",
+          "tones": [
+            3
+          ],
+          "meaning": "gạo, mét",
+          "radicals": "米 (mễ (gạo))",
+          "etymology": "Cấu tạo chữ: 米 gồm [丷木].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“米”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"mǐ\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “đồng hồ đo”."
+          }
+        },
+        {
+          "id": "h3-162",
+          "hanzi": "面包",
+          "pinyin": "miàn bāo",
+          "tones": [
+            4,
+            1
+          ],
+          "meaning": "bánh mì, 袋",
+          "radicals": "面: bộ 面 | 包: bộ 勹",
+          "etymology": "Cấu tạo chữ: 面 gồm [？？]; 包 gồm [勹巳].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“面包”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"miàn bāo\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng “bánh mì”."
+          }
+        },
+        {
+          "id": "h3-163",
+          "hanzi": "面条",
+          "pinyin": "miàn tiáo",
+          "tones": [
+            4,
+            2
+          ],
+          "meaning": "mì sợi",
+          "radicals": "面: bộ 面 | 条: bộ 木 (mộc (cây gỗ))",
+          "etymology": "Cấu tạo chữ: 面 gồm [？？]; 条 gồm [夂木].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“面条”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"miàn tiáo\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng “mì”."
+          }
+        },
+        {
+          "id": "h3-164",
+          "hanzi": "明白",
+          "pinyin": "míng bai",
+          "tones": [
+            2,
+            5
+          ],
+          "meaning": "rõ ràng, hiển nhiên",
+          "radicals": "明: bộ 日 (nhật (mặt trời/ngày)) | 白: bộ 白 (bạch (trắng))",
+          "etymology": "Cấu tạo chữ: 明 gồm [日月]; 白 gồm [？日].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“明白”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"míng bai\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng từ “hiểu”."
+          }
+        },
+        {
+          "id": "h3-165",
+          "hanzi": "拿",
+          "pinyin": "ná",
+          "tones": [
+            2
+          ],
+          "meaning": "giữ, nắm bắt",
+          "radicals": "手 (thủ (tay))",
+          "etymology": "Cấu tạo chữ: 拿 gồm [合手].",
+          "example": {
+            "zh": "我们一起拿吧。",
+            "py": "Wǒmen yìqǐ ná ba.",
+            "vi": "Chúng ta hãy cùng nhau thực hiện nó."
+          }
+        },
+        {
+          "id": "h3-166",
+          "hanzi": "奶奶",
+          "pinyin": "nǎi nai",
+          "tones": [
+            3,
+            5
+          ],
+          "meaning": "bà nội, bà chủ nhà",
+          "radicals": "奶: bộ 女 (nữ (phụ nữ)) | 奶: bộ 女 (nữ (phụ nữ))",
+          "etymology": "Cấu tạo chữ: 奶 gồm [女乃]; 奶 gồm [女乃].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“奶奶”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"nǎi nai\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng “bà”."
+          }
+        },
+        {
+          "id": "h3-167",
+          "hanzi": "南",
+          "pinyin": "nán",
+          "tones": [
+            2
+          ],
+          "meaning": "miền nam",
+          "radicals": "十 (thập (mười))",
+          "etymology": "Cấu tạo chữ: 南 gồm [十 + 冂 + 丷干].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“南”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"nán\".",
+            "vi": "Trong cuộc sống chúng ta thường dùng “Miền Nam”."
+          }
+        },
+        {
+          "id": "h3-168",
+          "hanzi": "难",
+          "pinyin": "nán",
+          "tones": [
+            2
+          ],
+          "meaning": "khó khăn, vấn đề",
+          "radicals": "又 (hựu (bàn tay))",
+          "etymology": "Cấu tạo chữ: 难 gồm [又隹].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“难”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"nán\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng từ “khó khăn”."
+          }
+        },
+        {
+          "id": "h3-169",
+          "hanzi": "难过",
+          "pinyin": "nán guò",
+          "tones": [
+            2,
+            4
+          ],
+          "meaning": "cảm thấy buồn, cảm thấy không khỏe",
+          "radicals": "难: bộ 又 (hựu (bàn tay)) | 过: bộ 辶 (sước (bước đi))",
+          "etymology": "Cấu tạo chữ: 难 gồm [又隹]; 过 gồm [辶寸].",
+          "example": {
+            "zh": "我们一起难过吧。",
+            "py": "Wǒmen yìqǐ nán guò ba.",
+            "vi": "Hãy cùng nhau buồn nhé."
+          }
+        },
+        {
+          "id": "h3-170",
+          "hanzi": "年级",
+          "pinyin": "nián jí",
+          "tones": [
+            2,
+            2
+          ],
+          "meaning": "lớp",
+          "radicals": "年: bộ 干 | 级: bộ 纟 (mịch (sợi tơ))",
+          "etymology": "Cấu tạo chữ: 年 gồm [干？]; 级 gồm [纟及].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“年级”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"nián jí\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng “grade”."
+          }
+        },
+        {
+          "id": "h3-171",
+          "hanzi": "年轻",
+          "pinyin": "nián qīng",
+          "tones": [
+            2,
+            1
+          ],
+          "meaning": "trẻ",
+          "radicals": "年: bộ 干 | 轻: bộ 车 (xa (xe))",
+          "etymology": "Cấu tạo chữ: 年 gồm [干？]; 轻 gồm [车 + 又工].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“年轻”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"nián qīng\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng “young”."
+          }
+        },
+        {
+          "id": "h3-172",
+          "hanzi": "鸟",
+          "pinyin": "niǎo",
+          "tones": [
+            3
+          ],
+          "meaning": "chim, 群[quún]",
+          "radicals": "鸟 (điểu (chim))",
+          "etymology": "Chữ Hán thông dụng \"鸟\".",
+          "example": {
+            "zh": "在生活中，我们常常会用到“鸟”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"niǎo\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng từ “chim”."
+          }
+        },
+        {
+          "id": "h3-173",
+          "hanzi": "努力",
+          "pinyin": "nǔ lì",
+          "tones": [
+            3,
+            4
+          ],
+          "meaning": "nỗ lực rất lớn, phấn đấu",
+          "radicals": "努: bộ 力 (lực (sức lực)) | 力: bộ 力 (lực (sức lực))",
+          "etymology": "Cấu tạo chữ: 努 gồm [奴力]; 力 gồm [丿？].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“努力”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"nǔ lì\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “nỗ lực”."
+          }
+        },
+        {
+          "id": "h3-174",
+          "hanzi": "爬山",
+          "pinyin": "pá shān",
+          "tones": [
+            2,
+            1
+          ],
+          "meaning": "leo núi, leo núi",
+          "radicals": "爬: bộ 爪 | 山: bộ 山 (sơn (núi))",
+          "etymology": "Cấu tạo chữ: 爬 gồm [爪巴]; 山 gồm [凵丨].",
+          "example": {
+            "zh": "我们一起爬山吧。",
+            "py": "Wǒmen yìqǐ pá shān ba.",
+            "vi": "Hãy cùng nhau leo ​​núi nhé."
+          }
+        },
+        {
+          "id": "h3-175",
+          "hanzi": "盘子",
+          "pinyin": "pán zi",
+          "tones": [
+            2,
+            5
+          ],
+          "meaning": "khay, đĩa",
+          "radicals": "盘: bộ 皿 | 子: bộ 子 (tử (con))",
+          "etymology": "Cấu tạo chữ: 盘 gồm [舟皿]; 子 gồm [了一].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“盘子”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"pán zi\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “đĩa”."
+          }
+        },
+        {
+          "id": "h3-176",
+          "hanzi": "胖",
+          "pinyin": "pàng",
+          "tones": [
+            4
+          ],
+          "meaning": "béo, đầy đặn",
+          "radicals": "⺼",
+          "etymology": "Cấu tạo chữ: 胖 gồm [⺼半].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“胖”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"pàng\".",
+            "vi": "Trong cuộc sống chúng ta thường dùng từ “béo”."
+          }
+        },
+        {
+          "id": "h3-177",
+          "hanzi": "啤酒",
+          "pinyin": "pí jiǔ",
+          "tones": [
+            2,
+            3
+          ],
+          "meaning": "bia, bia",
+          "radicals": "啤: bộ 口 (khẩu (miệng)) | 酒: bộ 酉",
+          "etymology": "Cấu tạo chữ: 啤 gồm [口卑]; 酒 gồm [氵酉].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“啤酒”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"pí jiǔ\".",
+            "vi": "Trong cuộc sống chúng ta thường dùng “bia”."
+          }
+        },
+        {
+          "id": "h3-178",
+          "hanzi": "葡萄",
+          "pinyin": "pú tao",
+          "tones": [
+            2,
+            5
+          ],
+          "meaning": "nho",
+          "radicals": "葡: bộ 艹 (thảo (cỏ cây)) | 萄: bộ 艹 (thảo (cỏ cây))",
+          "etymology": "Cấu tạo chữ: 葡 gồm [艹匍]; 萄 gồm [艹匋].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“葡萄”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"pú tao\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng từ “nho”."
+          }
+        },
+        {
+          "id": "h3-179",
+          "hanzi": "普通话",
+          "pinyin": "pǔ tōng huà",
+          "tones": [
+            3,
+            1,
+            4
+          ],
+          "meaning": "Quan Thoại, Phổ Thông",
+          "radicals": "普: bộ 日 (nhật (mặt trời/ngày)) | 通: bộ 辶 (sước (bước đi)) | 话: bộ 讠 (ngôn (lời nói))",
+          "etymology": "Cấu tạo chữ: 普 gồm [並日]; 通 gồm [辶甬]; 话 gồm [讠舌].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“普通话”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"pǔ tōng huà\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “Quan Thoại”."
+          }
+        },
+        {
+          "id": "h3-180",
+          "hanzi": "骑",
+          "pinyin": "qí",
+          "tones": [
+            2
+          ],
+          "meaning": "cưỡi ngựa, ngồi trên lưng",
+          "radicals": "马 (mã (ngựa))",
+          "etymology": "Cấu tạo chữ: 骑 gồm [马奇].",
+          "example": {
+            "zh": "我们一起骑吧。",
+            "py": "Wǒmen yìqǐ qí ba.",
+            "vi": "Hãy cùng nhau đi xe."
+          }
+        }
+      ]
+    },
+    {
+      "id": "hsk3-u10",
+      "unitNumber": 10,
+      "title": "Giao thông & Địa điểm",
+      "description": "Chủ đề Giao thông & Địa điểm (20 từ vựng trọng tâm HSK3).",
+      "grammarIds": [
+        "g-hsk3-u2-1",
+        "g-hsk3-u2-2"
+      ],
+      "sentenceExercises": [
+        {
+          "tokens": [
+            "我们",
+            "学习",
+            "其实",
+            "。"
+          ],
+          "pinyin": "Wǒmen xuéxí qí shí.",
+          "meaning": "Chúng ta học từ \"其实\" (thực ra, trên thực tế)."
+        },
+        {
+          "tokens": [
+            "我们",
+            "学习",
+            "其他",
+            "。"
+          ],
+          "pinyin": "Wǒmen xuéxí qí tā.",
+          "meaning": "Chúng ta học từ \"其他\" (cái khác, những cái khác)."
+        },
+        {
+          "tokens": [
+            "我们",
+            "学习",
+            "奇怪",
+            "。"
+          ],
+          "pinyin": "Wǒmen xuéxí qí guài.",
+          "meaning": "Chúng ta học từ \"奇怪\" (kỳ lạ, kỳ quặc)."
+        }
+      ],
+      "words": [
+        {
+          "id": "h3-181",
+          "hanzi": "其实",
+          "pinyin": "qí shí",
+          "tones": [
+            2,
+            2
+          ],
+          "meaning": "thực ra, trên thực tế",
+          "radicals": "其: bộ 八 | 实: bộ 宀 (miên (mái nhà))",
+          "etymology": "Cấu tạo chữ: 其 gồm [甘 + 一八]; 实 gồm [宀头].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“其实”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"qí shí\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “Actually”."
+          }
+        },
+        {
+          "id": "h3-182",
+          "hanzi": "其他",
+          "pinyin": "qí tā",
+          "tones": [
+            2,
+            1
+          ],
+          "meaning": "cái khác, những cái khác",
+          "radicals": "其: bộ 八 | 他: bộ 亻 (nhân đứng (người))",
+          "etymology": "Cấu tạo chữ: 其 gồm [甘 + 一八]; 他 gồm [亻也].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“其他”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"qí tā\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng “other”."
+          }
+        },
+        {
+          "id": "h3-183",
+          "hanzi": "奇怪",
+          "pinyin": "qí guài",
+          "tones": [
+            2,
+            4
+          ],
+          "meaning": "kỳ lạ, kỳ quặc",
+          "radicals": "奇: bộ 大 (đại (to lớn)) | 怪: bộ 忄 (tâm đứng (tình cảm))",
+          "etymology": "Cấu tạo chữ: 奇 gồm [大可]; 怪 gồm [忄圣].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“奇怪”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"qí guài\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng từ “lạ”."
+          }
+        },
+        {
+          "id": "h3-184",
+          "hanzi": "铅笔",
+          "pinyin": "qiān bǐ",
+          "tones": [
+            1,
+            3
+          ],
+          "meaning": "bút chì, 枝",
+          "radicals": "铅: bộ 钅 (kim (kim loại)) | 笔: bộ ⺮ (trúc (tre))",
+          "etymology": "Cấu tạo chữ: 铅 gồm [钅 + 几口]; 笔 gồm [⺮毛].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“铅笔”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"qiān bǐ\".",
+            "vi": "Trong cuộc sống, chúng ta thường xuyên sử dụng “bút chì”."
+          }
+        },
+        {
+          "id": "h3-185",
+          "hanzi": "清楚",
+          "pinyin": "qīngchu",
+          "tones": [
+            1,
+            5
+          ],
+          "meaning": "rõ ràng",
+          "radicals": "氵 + 青 / 木 + 足",
+          "etymology": "Nước (氵) trong xanh (青) nhìn thấu đáy.",
+          "example": {
+            "zh": "黑板上的字我看得很清楚。",
+            "py": "Hēibǎn shàng de zì wǒ kàn de hěn qīngchu.",
+            "vi": "Chữ trên bảng tôi nhìn rất rõ."
+          }
+        },
+        {
+          "id": "h3-186",
+          "hanzi": "秋",
+          "pinyin": "qiū",
+          "tones": [
+            1
+          ],
+          "meaning": "một chiếc xích đu",
+          "radicals": "禾 (hòa (lúa))",
+          "etymology": "Cấu tạo chữ: 秋 gồm [禾火].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“秋”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"qiū\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng “mùa thu”."
+          }
+        },
+        {
+          "id": "h3-187",
+          "hanzi": "裙子",
+          "pinyin": "qún zi",
+          "tones": [
+            2,
+            5
+          ],
+          "meaning": "váy",
+          "radicals": "裙: bộ 衤 (y (áo)) | 子: bộ 子 (tử (con))",
+          "etymology": "Cấu tạo chữ: 裙 gồm [衤君]; 子 gồm [了一].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“裙子”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"qún zi\".",
+            "vi": "Trong cuộc sống chúng ta thường sử dụng “váy”."
+          }
+        },
+        {
+          "id": "h3-188",
+          "hanzi": "然后",
+          "pinyin": "rán hòu",
+          "tones": [
+            2,
+            4
+          ],
+          "meaning": "sau đó thì",
+          "radicals": "然: bộ 灬 (hỏa (lửa)) | 后: bộ 口 (khẩu (miệng))",
+          "etymology": "Cấu tạo chữ: 然 gồm [肰灬]; 后 gồm [？口].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“然后”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"rán hòu\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “then”."
+          }
+        },
+        {
+          "id": "h3-189",
+          "hanzi": "热情",
+          "pinyin": "rè qíng",
+          "tones": [
+            4,
+            2
+          ],
+          "meaning": "nhiệt tình, vui tính",
+          "radicals": "热: bộ 灬 (hỏa (lửa)) | 情: bộ 忄 (tâm đứng (tình cảm))",
+          "etymology": "Cấu tạo chữ: 热 gồm [执灬]; 情 gồm [忄青].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“热情”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"rè qíng\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng từ “nhiệt tình”."
+          }
+        },
+        {
+          "id": "h3-190",
+          "hanzi": "认为",
+          "pinyin": "rèn wéi",
+          "tones": [
+            4,
+            2
+          ],
+          "meaning": "tin tưởng, suy nghĩ",
+          "radicals": "认: bộ 讠 (ngôn (lời nói)) | 为: bộ 丶",
+          "etymology": "Cấu tạo chữ: 认 gồm [讠人]; 为 gồm [丶 + 力丶].",
+          "example": {
+            "zh": "我们一起认为吧。",
+            "py": "Wǒmen yìqǐ rèn wéi ba.",
+            "vi": "Chúng ta hãy cùng nhau suy nghĩ về nó."
+          }
+        },
+        {
+          "id": "h3-191",
+          "hanzi": "认真",
+          "pinyin": "rènzhēn",
+          "tones": [
+            4,
+            1
+          ],
+          "meaning": "nghiêm túc, chăm chỉ",
+          "radicals": "讠 + 人 / 直 + 八",
+          "etymology": "Nhìn nhận sự việc một cách chân thực.",
+          "example": {
+            "zh": "她学习非常认真。",
+            "py": "Tā xuéxí fēicháng rènzhēn.",
+            "vi": "Cô ấy học tập vô cùng chăm chỉ."
+          }
+        },
+        {
+          "id": "h3-192",
+          "hanzi": "容易",
+          "pinyin": "róng yì",
+          "tones": [
+            2,
+            4
+          ],
+          "meaning": "dễ dàng, có thể",
+          "radicals": "容: bộ 宀 (miên (mái nhà)) | 易: bộ 日 (nhật (mặt trời/ngày))",
+          "etymology": "Cấu tạo chữ: 容 gồm [宀谷]; 易 gồm [日勿].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“容易”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"róng yì\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng từ “dễ dàng”."
+          }
+        },
+        {
+          "id": "h3-193",
+          "hanzi": "如果",
+          "pinyin": "rú guǒ",
+          "tones": [
+            2,
+            3
+          ],
+          "meaning": "nếu, trong trường hợp",
+          "radicals": "如: bộ 女 (nữ (phụ nữ)) | 果: bộ 木 (mộc (cây gỗ))",
+          "etymology": "Cấu tạo chữ: 如 gồm [女口]; 果 gồm [田木].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“如果”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"rú guǒ\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “nếu”."
+          }
+        },
+        {
+          "id": "h3-194",
+          "hanzi": "伞",
+          "pinyin": "sǎn",
+          "tones": [
+            3
+          ],
+          "meaning": "ô, dù che nắng",
+          "radicals": "人 (nhân (người))",
+          "etymology": "Cấu tạo chữ: 伞 gồm [人？].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“伞”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"sǎn\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “ô”."
+          }
+        },
+        {
+          "id": "h3-195",
+          "hanzi": "上网",
+          "pinyin": "shàng wǎng",
+          "tones": [
+            4,
+            3
+          ],
+          "meaning": "truy cập internet, mở rộng mạng lưới",
+          "radicals": "上: bộ 一 (nhất (một)) | 网: bộ 网",
+          "etymology": "Cấu tạo chữ: 上 gồm [⺊一]; 网 gồm [冂 + 乂乂].",
+          "example": {
+            "zh": "我们一起上网吧。",
+            "py": "Wǒmen yìqǐ shàng wǎng ba.",
+            "vi": "Chúng ta hãy cùng nhau lên mạng."
+          }
+        },
+        {
+          "id": "h3-196",
+          "hanzi": "生气",
+          "pinyin": "shēng qì",
+          "tones": [
+            1,
+            4
+          ],
+          "meaning": "tức giận, điên cuồng",
+          "radicals": "生: bộ 生 | 气: bộ 气",
+          "etymology": "Cấu tạo chữ: 生 gồm [一土]; 气 gồm [亻？].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“生气”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"shēng qì\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng từ “tức giận”."
+          }
+        },
+        {
+          "id": "h3-197",
+          "hanzi": "声音",
+          "pinyin": "shēng yīn",
+          "tones": [
+            1,
+            1
+          ],
+          "meaning": "giọng nói, âm thanh",
+          "radicals": "声: bộ 士 | 音: bộ 音",
+          "etymology": "Cấu tạo chữ: 声 gồm [士？]; 音 gồm [立日].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“声音”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"shēng yīn\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “âm thanh”."
+          }
+        },
+        {
+          "id": "h3-198",
+          "hanzi": "使",
+          "pinyin": "shǐ",
+          "tones": [
+            3
+          ],
+          "meaning": "làm, gây ra",
+          "radicals": "亻 (nhân đứng (người))",
+          "etymology": "Cấu tạo chữ: 使 gồm [亻吏].",
+          "example": {
+            "zh": "我们一起使吧。",
+            "py": "Wǒmen yìqǐ shǐ ba.",
+            "vi": "Hãy cùng nhau làm điều đó."
+          }
+        },
+        {
+          "id": "h3-199",
+          "hanzi": "世界",
+          "pinyin": "shì jiè",
+          "tones": [
+            4,
+            4
+          ],
+          "meaning": "thế giới",
+          "radicals": "世: bộ 一 (nhất (một)) | 界: bộ 田 (điền (ruộng))",
+          "etymology": "Cấu tạo chữ: 世 gồm [廿？]; 界 gồm [田介].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“世界”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"shì jiè\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng “the world”."
+          }
+        },
+        {
+          "id": "h3-200",
+          "hanzi": "瘦",
+          "pinyin": "shòu",
+          "tones": [
+            4
+          ],
+          "meaning": "gầy, để giảm cân",
+          "radicals": "疒 (nạch (bệnh tật))",
+          "etymology": "Cấu tạo chữ: 瘦 gồm [疒叟].",
+          "example": {
+            "zh": "这里有瘦个。",
+            "py": "Zhèlǐ yǒu shòu gè.",
+            "vi": "Có những cái mỏng ở đây."
+          }
+        }
+      ]
+    },
+    {
+      "id": "hsk3-u11",
+      "unitNumber": 11,
+      "title": "Ẩm thực & Sức khỏe",
+      "description": "Chủ đề Ẩm thực & Sức khỏe (20 từ vựng trọng tâm HSK3).",
+      "grammarIds": [
+        "g-hsk3-u1-1",
+        "g-hsk3-u1-2"
+      ],
+      "sentenceExercises": [
+        {
+          "tokens": [
+            "我们",
+            "学习",
+            "舒服",
+            "。"
+          ],
+          "pinyin": "Wǒmen xuéxí shū fu.",
+          "meaning": "Chúng ta học từ \"舒服\" (thoải mái, cảm thấy tốt)."
+        },
+        {
+          "tokens": [
+            "我们",
+            "学习",
+            "叔叔",
+            "。"
+          ],
+          "pinyin": "Wǒmen xuéxí shū shu.",
+          "meaning": "Chúng ta học từ \"叔叔\" (em trai, chú của bố)."
+        },
+        {
+          "tokens": [
+            "我们",
+            "学习",
+            "树",
+            "。"
+          ],
+          "pinyin": "Wǒmen xuéxí shù.",
+          "meaning": "Chúng ta học từ \"树\" (cây, trồng trọt)."
+        }
+      ],
+      "words": [
+        {
+          "id": "h3-201",
+          "hanzi": "舒服",
+          "pinyin": "shū fu",
+          "tones": [
+            1,
+            5
+          ],
+          "meaning": "thoải mái, cảm thấy tốt",
+          "radicals": "舒: bộ 舌 | 服: bộ 月 (nguyệt (trăng/tháng))",
+          "etymology": "Cấu tạo chữ: 舒 gồm [舍予]; 服 gồm [月 + 卩又].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“舒服”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"shū fu\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng từ “thoải mái”."
+          }
+        },
+        {
+          "id": "h3-202",
+          "hanzi": "叔叔",
+          "pinyin": "shū shu",
+          "tones": [
+            1,
+            5
+          ],
+          "meaning": "em trai, chú của bố",
+          "radicals": "叔: bộ 又 (hựu (bàn tay)) | 叔: bộ 又 (hựu (bàn tay))",
+          "etymology": "Cấu tạo chữ: 叔 gồm [上小又]; 叔 gồm [上小又].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“叔叔”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"shū shu\".",
+            "vi": "Trong cuộc sống chúng ta thường dùng “chú”."
+          }
+        },
+        {
+          "id": "h3-203",
+          "hanzi": "树",
+          "pinyin": "shù",
+          "tones": [
+            4
+          ],
+          "meaning": "cây, trồng trọt",
+          "radicals": "木 (mộc (cây gỗ))",
+          "etymology": "Cấu tạo chữ: 树 gồm [木对].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“树”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"shù\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng “cây”."
+          }
+        },
+        {
+          "id": "h3-204",
+          "hanzi": "数学",
+          "pinyin": "shù xué",
+          "tones": [
+            4,
+            2
+          ],
+          "meaning": "toán học, toán học",
+          "radicals": "数: bộ 攵 (phộc (đánh khẽ)) | 学: bộ 子 (tử (con))",
+          "etymology": "Cấu tạo chữ: 数 gồm [娄攵]; 学 gồm [⺍冖子].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“数学”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"shù xué\".",
+            "vi": "Trong cuộc sống, chúng ta thường xuyên sử dụng “toán học”."
+          }
+        },
+        {
+          "id": "h3-205",
+          "hanzi": "刷",
+          "pinyin": "shuā",
+          "tones": [
+            1
+          ],
+          "meaning": "để chải, để sơn",
+          "radicals": "刂 (đao đứng (dao))",
+          "etymology": "Cấu tạo chữ: 刷 gồm [尸巾刂].",
+          "example": {
+            "zh": "我们一起刷吧。",
+            "py": "Wǒmen yìqǐ shuā ba.",
+            "vi": "Hãy cùng nhau chải nhé."
+          }
+        },
+        {
+          "id": "h3-206",
+          "hanzi": "双",
+          "pinyin": "shuāng",
+          "tones": [
+            1
+          ],
+          "meaning": "hai, gấp đôi",
+          "radicals": "又 (hựu (bàn tay))",
+          "etymology": "Cấu tạo chữ: 双 gồm [又又].",
+          "example": {
+            "zh": "这里有双个。",
+            "py": "Zhèlǐ yǒu shuāng gè.",
+            "vi": "Có hai ở đây."
+          }
+        },
+        {
+          "id": "h3-207",
+          "hanzi": "水平",
+          "pinyin": "shuǐpíng",
+          "tones": [
+            3,
+            2
+          ],
+          "meaning": "trình độ, mức độ",
+          "radicals": "水 / 干 + 丷",
+          "etymology": "Mặt nước (水) phẳng lặng (平) làm chuẩn đo.",
+          "example": {
+            "zh": "他的汉语水平很高。",
+            "py": "Tā de Hànyǔ shuǐpíng hěn gāo.",
+            "vi": "Trình độ tiếng Hán của anh ấy rất cao."
+          }
+        },
+        {
+          "id": "h3-208",
+          "hanzi": "司机",
+          "pinyin": "sī jī",
+          "tones": [
+            1,
+            1
+          ],
+          "meaning": "tài xế, tài xế",
+          "radicals": "司: bộ 口 (khẩu (miệng)) | 机: bộ 木 (mộc (cây gỗ))",
+          "etymology": "Cấu tạo chữ: 司 gồm [？口]; 机 gồm [木几].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“司机”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"sī jī\".",
+            "vi": "Trong cuộc sống chúng ta thường xuyên sử dụng “driver”."
+          }
+        },
+        {
+          "id": "h3-209",
+          "hanzi": "虽然",
+          "pinyin": "suī rán",
+          "tones": [
+            1,
+            2
+          ],
+          "meaning": "mặc dù, mặc dù",
+          "radicals": "虽: bộ 虫 (trùng (côn trùng)) | 然: bộ 灬 (hỏa (lửa))",
+          "etymology": "Cấu tạo chữ: 虽 gồm [口虫]; 然 gồm [肰灬].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“虽然”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"suī rán\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “mặc dù”."
+          }
+        },
+        {
+          "id": "h3-210",
+          "hanzi": "太阳",
+          "pinyin": "tài yáng",
+          "tones": [
+            4,
+            2
+          ],
+          "meaning": "mặt trời",
+          "radicals": "太: bộ 大 (đại (to lớn)) | 阳: bộ 阝 (phụ/ấp)",
+          "etymology": "Cấu tạo chữ: 太 gồm [大丶]; 阳 gồm [阝日].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“太阳”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"tài yáng\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng “mặt trời”."
+          }
+        },
+        {
+          "id": "h3-211",
+          "hanzi": "糖",
+          "pinyin": "táng",
+          "tones": [
+            2
+          ],
+          "meaning": "đường, kẹo",
+          "radicals": "米 (mễ (gạo))",
+          "etymology": "Cấu tạo chữ: 糖 gồm [米唐].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“糖”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"táng\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “đường”."
+          }
+        },
+        {
+          "id": "h3-212",
+          "hanzi": "特别",
+          "pinyin": "tè bié",
+          "tones": [
+            4,
+            2
+          ],
+          "meaning": "đặc biệt, đặc biệt",
+          "radicals": "特: bộ 牛 (ngưu (trâu bò)) | 别: bộ 刂 (đao đứng (dao))",
+          "etymology": "Cấu tạo chữ: 特 gồm [牛寺]; 别 gồm [另刂].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“特别”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"tè bié\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng từ “đặc biệt”."
+          }
+        },
+        {
+          "id": "h3-213",
+          "hanzi": "疼",
+          "pinyin": "téng",
+          "tones": [
+            2
+          ],
+          "meaning": "đau, đau",
+          "radicals": "疒 (nạch (bệnh tật))",
+          "etymology": "Cấu tạo chữ: 疼 gồm [疒冬].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“疼”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"téng\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng từ “đau”."
+          }
+        },
+        {
+          "id": "h3-214",
+          "hanzi": "提高",
+          "pinyin": "tígāo",
+          "tones": [
+            2,
+            1
+          ],
+          "meaning": "nâng cao, cải thiện",
+          "radicals": "扌 + 是 / 高",
+          "etymology": "Nhấc (提) lên cao (高).",
+          "example": {
+            "zh": "多听多说能提高口语水平。",
+            "py": "Duō tīng duō shuō néng tígāo kǒuyǔ shuǐpíng.",
+            "vi": "Nghe nhiều nói nhiều có thể nâng cao trình độ khẩu ngữ."
+          }
+        },
+        {
+          "id": "h3-215",
+          "hanzi": "体育",
+          "pinyin": "tǐ yù",
+          "tones": [
+            3,
+            4
+          ],
+          "meaning": "thể thao, giáo dục thể chất",
+          "radicals": "体: bộ 亻 (nhân đứng (người)) | 育: bộ ⺼",
+          "etymology": "Cấu tạo chữ: 体 gồm [亻本]; 育 gồm [亠厶⺼].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“体育”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"tǐ yù\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng từ “thể thao”."
+          }
+        },
+        {
+          "id": "h3-216",
+          "hanzi": "甜",
+          "pinyin": "tián",
+          "tones": [
+            2
+          ],
+          "meaning": "ngọt ngào",
+          "radicals": "甘",
+          "etymology": "Cấu tạo chữ: 甜 gồm [舌甘].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“甜”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"tián\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng từ “ngọt ngào”."
+          }
+        },
+        {
+          "id": "h3-217",
+          "hanzi": "条",
+          "pinyin": "tiáo",
+          "tones": [
+            2
+          ],
+          "meaning": "dải, mục",
+          "radicals": "木 (mộc (cây gỗ))",
+          "etymology": "Cấu tạo chữ: 条 gồm [夂木].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“条”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"tiáo\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng “tiao”."
+          }
+        },
+        {
+          "id": "h3-218",
+          "hanzi": "同事",
+          "pinyin": "tóngshì",
+          "tones": [
+            2,
+            4
+          ],
+          "meaning": "đồng nghiệp",
+          "radicals": "冂 + 口 / 一 + 口",
+          "etymology": "Người cùng (同) làm chung một việc (事).",
+          "example": {
+            "zh": "我的同事们都很热情。",
+            "py": "Wǒ de tóngshìmen dōu hěn rèqíng.",
+            "vi": "Đồng nghiệp của tôi đều rất nhiệt tình."
+          }
+        },
+        {
+          "id": "h3-219",
+          "hanzi": "同意",
+          "pinyin": "tóng yì",
+          "tones": [
+            2,
+            4
+          ],
+          "meaning": "đồng ý, đồng ý",
+          "radicals": "同: bộ 口 (khẩu (miệng)) | 意: bộ 心 (tâm (lòng))",
+          "etymology": "Cấu tạo chữ: 同 gồm [凡口]; 意 gồm [音心].",
+          "example": {
+            "zh": "我们一起同意吧。",
+            "py": "Wǒmen yìqǐ tóng yì ba.",
+            "vi": "Chúng ta hãy cùng nhau đồng ý."
+          }
+        },
+        {
+          "id": "h3-220",
+          "hanzi": "头发",
+          "pinyin": "tóu fa",
+          "tones": [
+            2,
+            5
+          ],
+          "meaning": "tóc",
+          "radicals": "头: bộ 大 (đại (to lớn)) | 发: bộ 又 (hựu (bàn tay))",
+          "etymology": "Cấu tạo chữ: 头 gồm [⺀大]; 发 gồm [？又].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“头发”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"tóu fa\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “tóc”."
+          }
+        }
+      ]
+    },
+    {
+      "id": "hsk3-u12",
+      "unitNumber": 12,
+      "title": "Công nghệ & Truyền thông",
+      "description": "Chủ đề Công nghệ & Truyền thông (20 từ vựng trọng tâm HSK3).",
+      "grammarIds": [
+        "g-hsk3-u2-1",
+        "g-hsk3-u2-2"
+      ],
+      "sentenceExercises": [
+        {
+          "tokens": [
+            "我们",
+            "学习",
+            "突然",
+            "。"
+          ],
+          "pinyin": "Wǒmen xuéxí tū rán.",
+          "meaning": "Chúng ta học từ \"突然\" (đột ngột, đột ngột)."
+        },
+        {
+          "tokens": [
+            "我们",
+            "学习",
+            "图书馆",
+            "。"
+          ],
+          "pinyin": "Wǒmen xuéxí tú shū guǎn.",
+          "meaning": "Chúng ta học từ \"图书馆\" (thư viện, 個|个[gè])."
+        },
+        {
+          "tokens": [
+            "我们",
+            "学习",
+            "腿",
+            "。"
+          ],
+          "pinyin": "Wǒmen xuéxí tuǐ.",
+          "meaning": "Chúng ta học từ \"腿\" (chân)."
+        }
+      ],
+      "words": [
+        {
+          "id": "h3-221",
+          "hanzi": "突然",
+          "pinyin": "tū rán",
+          "tones": [
+            1,
+            2
+          ],
+          "meaning": "đột ngột, đột ngột",
+          "radicals": "突: bộ 穴 (huyệt (hang)) | 然: bộ 灬 (hỏa (lửa))",
+          "etymology": "Cấu tạo chữ: 突 gồm [穴犬]; 然 gồm [肰灬].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“突然”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"tū rán\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng từ “đột ngột”."
+          }
+        },
+        {
+          "id": "h3-222",
+          "hanzi": "图书馆",
+          "pinyin": "tú shū guǎn",
+          "tones": [
+            2,
+            1,
+            3
+          ],
+          "meaning": "thư viện, 個|个[gè]",
+          "radicals": "图: bộ 囗 (vi (bao quanh)) | 书: bộ 丨 | 馆: bộ 饣 (thực (ăn uống))",
+          "etymology": "Cấu tạo chữ: 图 gồm [囗冬]; 书 gồm [？丨]; 馆 gồm [饣官].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“图书馆”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"tú shū guǎn\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “thư viện”."
+          }
+        },
+        {
+          "id": "h3-223",
+          "hanzi": "腿",
+          "pinyin": "tuǐ",
+          "tones": [
+            3
+          ],
+          "meaning": "chân",
+          "radicals": "⺼",
+          "etymology": "Cấu tạo chữ: 腿 gồm [⺼退].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“腿”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"tuǐ\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “chân”."
+          }
+        },
+        {
+          "id": "h3-224",
+          "hanzi": "完成",
+          "pinyin": "wánchéng",
+          "tones": [
+            2,
+            2
+          ],
+          "meaning": "hoàn thành",
+          "radicals": "宀 + 元 / 成",
+          "etymology": "Làm cho trọn vẹn và thành công.",
+          "example": {
+            "zh": "我们按时完成了任务。",
+            "py": "Wǒmen ànshí wánchéng le rènwu.",
+            "vi": "Chúng tôi đã hoàn thành nhiệm vụ đúng hạn."
+          }
+        },
+        {
+          "id": "h3-225",
+          "hanzi": "碗",
+          "pinyin": "wǎn",
+          "tones": [
+            3
+          ],
+          "meaning": "bát, cốc",
+          "radicals": "石 (thạch (đá))",
+          "etymology": "Cấu tạo chữ: 碗 gồm [石宛].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“碗”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"wǎn\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “bát”."
+          }
+        },
+        {
+          "id": "h3-226",
+          "hanzi": "万",
+          "pinyin": "wàn",
+          "tones": [
+            4
+          ],
+          "meaning": "mười nghìn, một con số lớn",
+          "radicals": "一 (nhất (một))",
+          "etymology": "Cấu tạo chữ: 万 gồm [一？].",
+          "example": {
+            "zh": "这里有万个。",
+            "py": "Zhèlǐ yǒu wàn gè.",
+            "vi": "Có hàng ngàn người trong số họ ở đây."
+          }
+        },
+        {
+          "id": "h3-227",
+          "hanzi": "忘记",
+          "pinyin": "wàng jì",
+          "tones": [
+            4,
+            4
+          ],
+          "meaning": "quên",
+          "radicals": "忘: bộ 心 (tâm (lòng)) | 记: bộ 讠 (ngôn (lời nói))",
+          "etymology": "Cấu tạo chữ: 忘 gồm [亡心]; 记 gồm [讠己].",
+          "example": {
+            "zh": "我们一起忘记吧。",
+            "py": "Wǒmen yìqǐ wàng jì ba.",
+            "vi": "Chúng ta hãy cùng nhau quên nó đi."
+          }
+        },
+        {
+          "id": "h3-228",
+          "hanzi": "为了",
+          "pinyin": "wèi le",
+          "tones": [
+            4,
+            5
+          ],
+          "meaning": "để, nhằm mục đích",
+          "radicals": "为: bộ 丶 | 了: bộ 亅",
+          "etymology": "Cấu tạo chữ: 为 gồm [丶 + 力丶]; 了 gồm [乛亅].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“为了”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"wèi le\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “for”."
+          }
+        },
+        {
+          "id": "h3-229",
+          "hanzi": "为什么",
+          "pinyin": "wèi shén me",
+          "tones": [
+            4,
+            2,
+            5
+          ],
+          "meaning": "tại sao?, vì lý do gì?",
+          "radicals": "为: bộ 丶 | 什: bộ 亻 (nhân đứng (người)) | 么: bộ 丿",
+          "etymology": "Cấu tạo chữ: 为 gồm [丶 + 力丶]; 什 gồm [亻十]; 么 gồm [丿厶].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“为什么”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"wèi shén me\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “why”."
+          }
+        },
+        {
+          "id": "h3-230",
+          "hanzi": "位",
+          "pinyin": "wèi",
+          "tones": [
+            4
+          ],
+          "meaning": "vị trí, vị trí",
+          "radicals": "亻 (nhân đứng (người))",
+          "etymology": "Cấu tạo chữ: 位 gồm [亻立].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“位”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"wèi\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “bit”."
+          }
+        },
+        {
+          "id": "h3-231",
+          "hanzi": "文化",
+          "pinyin": "wén huà",
+          "tones": [
+            2,
+            4
+          ],
+          "meaning": "văn hóa, văn minh",
+          "radicals": "文: bộ 文 | 化: bộ 匕",
+          "etymology": "Cấu tạo chữ: 文 gồm [亠乂]; 化 gồm [亻匕].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“文化”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"wén huà\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng “văn hóa”."
+          }
+        },
+        {
+          "id": "h3-232",
+          "hanzi": "西",
+          "pinyin": "xī",
+          "tones": [
+            1
+          ],
+          "meaning": "hướng Tây",
+          "radicals": "西",
+          "etymology": "Cấu tạo chữ: 西 gồm [兀囗].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“西”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"xī\".",
+            "vi": "Trong cuộc sống chúng ta thường dùng “西”."
+          }
+        },
+        {
+          "id": "h3-233",
+          "hanzi": "习惯",
+          "pinyin": "xí guàn",
+          "tones": [
+            2,
+            4
+          ],
+          "meaning": "thói quen, phong tục",
+          "radicals": "习: bộ 冫 | 惯: bộ 忄 (tâm đứng (tình cảm))",
+          "etymology": "Cấu tạo chữ: 习 gồm [？冫]; 惯 gồm [忄贯].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“习惯”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"xí guàn\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “thói quen”."
+          }
+        },
+        {
+          "id": "h3-234",
+          "hanzi": "洗手间",
+          "pinyin": "xǐ shǒu jiān",
+          "tones": [
+            3,
+            3,
+            1
+          ],
+          "meaning": "nhà vệ sinh, nhà vệ sinh",
+          "radicals": "洗: bộ 氵 (chấm thủy (nước)) | 手: bộ 手 (thủ (tay)) | 间: bộ 门 (môn (cửa))",
+          "etymology": "Cấu tạo chữ: 洗 gồm [氵先]; 间 gồm [门日].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“洗手间”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"xǐ shǒu jiān\".",
+            "vi": "Trong cuộc sống, chúng ta thường xuyên sử dụng “phòng tắm”."
+          }
+        },
+        {
+          "id": "h3-235",
+          "hanzi": "洗澡",
+          "pinyin": "xǐ zǎo",
+          "tones": [
+            3,
+            3
+          ],
+          "meaning": "đi tắm, đi tắm",
+          "radicals": "洗: bộ 氵 (chấm thủy (nước)) | 澡: bộ 氵 (chấm thủy (nước))",
+          "etymology": "Cấu tạo chữ: 洗 gồm [氵先]; 澡 gồm [氵喿].",
+          "example": {
+            "zh": "我们一起洗澡吧。",
+            "py": "Wǒmen yìqǐ xǐ zǎo ba.",
+            "vi": "Chúng ta cùng tắm nhé."
+          }
+        },
+        {
+          "id": "h3-236",
+          "hanzi": "夏",
+          "pinyin": "xià",
+          "tones": [
+            4
+          ],
+          "meaning": "mùa hè",
+          "radicals": "夊",
+          "etymology": "Cấu tạo chữ: 夏 gồm [一自夂].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“夏”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"xià\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “mùa hè”."
+          }
+        },
+        {
+          "id": "h3-237",
+          "hanzi": "先",
+          "pinyin": "xiān",
+          "tones": [
+            1
+          ],
+          "meaning": "sớm, trước",
+          "radicals": "儿",
+          "etymology": "Cấu tạo chữ: 先 gồm [？土儿].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“先”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"xiān\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “first”."
+          }
+        },
+        {
+          "id": "h3-238",
+          "hanzi": "香蕉",
+          "pinyin": "xiāng jiāo",
+          "tones": [
+            1,
+            1
+          ],
+          "meaning": "chuối, 根",
+          "radicals": "香: bộ 香 | 蕉: bộ 艹 (thảo (cỏ cây))",
+          "etymology": "Cấu tạo chữ: 香 gồm [禾日]; 蕉 gồm [艹焦].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“香蕉”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"xiāng jiāo\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng từ “chuối”."
+          }
+        },
+        {
+          "id": "h3-239",
+          "hanzi": "相同",
+          "pinyin": "xiāng tóng",
+          "tones": [
+            1,
+            2
+          ],
+          "meaning": "giống hệt nhau, giống nhau",
+          "radicals": "相: bộ 目 (mục (mắt)) | 同: bộ 口 (khẩu (miệng))",
+          "etymology": "Cấu tạo chữ: 相 gồm [木目]; 同 gồm [凡口].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“相同”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"xiāng tóng\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “giống nhau”."
+          }
+        },
+        {
+          "id": "h3-240",
+          "hanzi": "相信",
+          "pinyin": "xiāng xìn",
+          "tones": [
+            1,
+            4
+          ],
+          "meaning": "bị thuyết phục, tin tưởng",
+          "radicals": "相: bộ 目 (mục (mắt)) | 信: bộ 亻 (nhân đứng (người))",
+          "etymology": "Cấu tạo chữ: 相 gồm [木目]; 信 gồm [亻言].",
+          "example": {
+            "zh": "我们一起相信吧。",
+            "py": "Wǒmen yìqǐ xiāng xìn ba.",
+            "vi": "Chúng ta hãy cùng nhau tin vào điều đó."
+          }
+        }
+      ]
+    },
+    {
+      "id": "hsk3-u13",
+      "unitNumber": 13,
+      "title": "Thiên nhiên & Thời tiết",
+      "description": "Chủ đề Thiên nhiên & Thời tiết (20 từ vựng trọng tâm HSK3).",
+      "grammarIds": [
+        "g-hsk3-u1-1",
+        "g-hsk3-u1-2"
+      ],
+      "sentenceExercises": [
+        {
+          "tokens": [
+            "我们",
+            "学习",
+            "像",
+            "。"
+          ],
+          "pinyin": "Wǒmen xuéxí xiàng.",
+          "meaning": "Chúng ta học từ \"像\" (giống, giống như)."
+        },
+        {
+          "tokens": [
+            "我们",
+            "学习",
+            "小心",
+            "。"
+          ],
+          "pinyin": "Wǒmen xuéxí xiǎo xīn.",
+          "meaning": "Chúng ta học từ \"小心\" (phải cẩn thận, để ý tới)."
+        },
+        {
+          "tokens": [
+            "我们",
+            "学习",
+            "校长",
+            "。"
+          ],
+          "pinyin": "Wǒmen xuéxí xiào zhǎng.",
+          "meaning": "Chúng ta học từ \"校长\" ((cao đẳng, đại học) hiệu trưởng)."
+        }
+      ],
+      "words": [
+        {
+          "id": "h3-241",
+          "hanzi": "像",
+          "pinyin": "xiàng",
+          "tones": [
+            4
+          ],
+          "meaning": "giống, giống như",
+          "radicals": "亻 (nhân đứng (người))",
+          "etymology": "Cấu tạo chữ: 像 gồm [亻象].",
+          "example": {
+            "zh": "我们一起像吧。",
+            "py": "Wǒmen yìqǐ xiàng ba.",
+            "vi": "Hãy cùng nhau làm điều đó."
+          }
+        },
+        {
+          "id": "h3-242",
+          "hanzi": "小心",
+          "pinyin": "xiǎo xīn",
+          "tones": [
+            3,
+            1
+          ],
+          "meaning": "phải cẩn thận, để ý tới",
+          "radicals": "小: bộ 小 (tiểu (nhỏ)) | 心: bộ 心 (tâm (lòng))",
+          "etymology": "Cấu tạo chữ: 小 gồm [亅八].",
+          "example": {
+            "zh": "我们一起小心吧。",
+            "py": "Wǒmen yìqǐ xiǎo xīn ba.",
+            "vi": "Chúng ta hãy cùng nhau cẩn thận."
+          }
+        },
+        {
+          "id": "h3-243",
+          "hanzi": "校长",
+          "pinyin": "xiào zhǎng",
+          "tones": [
+            4,
+            3
+          ],
+          "meaning": "(cao đẳng, đại học) hiệu trưởng",
+          "radicals": "校: bộ 木 (mộc (cây gỗ)) | 长: bộ 长",
+          "etymology": "Cấu tạo chữ: 校 gồm [木交]; 长 gồm [？一].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“校长”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"xiào zhǎng\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng “chính”."
+          }
+        },
+        {
+          "id": "h3-244",
+          "hanzi": "鞋",
+          "pinyin": "xié",
+          "tones": [
+            2
+          ],
+          "meaning": "giày, 隻|只[zhī]",
+          "radicals": "革",
+          "etymology": "Cấu tạo chữ: 鞋 gồm [革圭].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“鞋”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"xié\".",
+            "vi": "Trong cuộc sống, chúng ta thường xuyên sử dụng “giày”."
+          }
+        },
+        {
+          "id": "h3-245",
+          "hanzi": "新闻",
+          "pinyin": "xīn wén",
+          "tones": [
+            1,
+            2
+          ],
+          "meaning": "tin tức, 個|个[gè]",
+          "radicals": "新: bộ 斤 | 闻: bộ 门 (môn (cửa))",
+          "etymology": "Cấu tạo chữ: 新 gồm [亲斤]; 闻 gồm [门耳].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“新闻”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"xīn wén\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “tin tức”."
+          }
+        },
+        {
+          "id": "h3-246",
+          "hanzi": "新鲜",
+          "pinyin": "xīn xiān",
+          "tones": [
+            1,
+            1
+          ],
+          "meaning": "tươi (kinh nghiệm, thực phẩm, vv)",
+          "radicals": "新: bộ 斤 | 鲜: bộ 鱼 (ngư (cá))",
+          "etymology": "Cấu tạo chữ: 新 gồm [亲斤]; 鲜 gồm [鱼羊].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“新鲜”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"xīn xiān\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng từ “tươi mát”."
+          }
+        },
+        {
+          "id": "h3-247",
+          "hanzi": "信",
+          "pinyin": "xìn",
+          "tones": [
+            4
+          ],
+          "meaning": "thư, thư",
+          "radicals": "亻 (nhân đứng (người))",
+          "etymology": "Cấu tạo chữ: 信 gồm [亻言].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“信”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"xìn\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “niềm tin”."
+          }
+        },
+        {
+          "id": "h3-248",
+          "hanzi": "行李箱",
+          "pinyin": "xínglixiāng",
+          "tones": [
+            2,
+            5,
+            1
+          ],
+          "meaning": "vali hành lý",
+          "radicals": "彳 + 亍 / 木 + 子 / ⺮ + 相",
+          "etymology": "Chiếc hòm (箱) đựng đồ mang đi xa (行李).",
+          "example": {
+            "zh": "我的行李箱太重了。",
+            "py": "Wǒ de xínglixiāng tài zhòng le.",
+            "vi": "Vali của tôi nặng quá."
+          }
+        },
+        {
+          "id": "h3-249",
+          "hanzi": "兴趣",
+          "pinyin": "xìng qù",
+          "tones": [
+            4,
+            4
+          ],
+          "meaning": "lãi suất, lãi suất",
+          "radicals": "兴: bộ 八 | 趣: bộ 走 (tẩu (đi/chạy))",
+          "etymology": "Cấu tạo chữ: 兴 gồm [⺍一八]; 趣 gồm [走取].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“兴趣”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"xìng qù\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “lãi”."
+          }
+        },
+        {
+          "id": "h3-250",
+          "hanzi": "熊猫",
+          "pinyin": "xióng māo",
+          "tones": [
+            2,
+            1
+          ],
+          "meaning": "gấu trúc",
+          "radicals": "熊: bộ 灬 (hỏa (lửa)) | 猫: bộ 犭 (khuyển (thú))",
+          "etymology": "Cấu tạo chữ: 熊 gồm [能灬]; 猫 gồm [犭苗].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“熊猫”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"xióng māo\".",
+            "vi": "Trong cuộc sống, chúng ta thường xuyên sử dụng “gấu trúc”."
+          }
+        },
+        {
+          "id": "h3-251",
+          "hanzi": "需要",
+          "pinyin": "xū yào",
+          "tones": [
+            1,
+            4
+          ],
+          "meaning": "cần, muốn",
+          "radicals": "需: bộ 雨 (vũ (mưa)) | 要: bộ 覀",
+          "etymology": "Cấu tạo chữ: 需 gồm [雨而]; 要 gồm [覀女].",
+          "example": {
+            "zh": "我们一起需要吧。",
+            "py": "Wǒmen yìqǐ xū yào ba.",
+            "vi": "Chúng ta cần nó cùng nhau."
+          }
+        },
+        {
+          "id": "h3-252",
+          "hanzi": "选择",
+          "pinyin": "xuǎn zé",
+          "tones": [
+            3,
+            2
+          ],
+          "meaning": "để chọn, để chọn",
+          "radicals": "选: bộ 辶 (sước (bước đi)) | 择: bộ 扌 (tài gẩy (tay))",
+          "etymology": "Cấu tạo chữ: 选 gồm [辶先]; 择 gồm [扌？].",
+          "example": {
+            "zh": "我们一起选择吧。",
+            "py": "Wǒmen yìqǐ xuǎn zé ba.",
+            "vi": "Chúng ta hãy cùng nhau lựa chọn."
+          }
+        },
+        {
+          "id": "h3-253",
+          "hanzi": "眼镜",
+          "pinyin": "yǎn jìng",
+          "tones": [
+            3,
+            4
+          ],
+          "meaning": "kính đeo mắt, kính đeo mắt",
+          "radicals": "眼: bộ 目 (mục (mắt)) | 镜: bộ 钅 (kim (kim loại))",
+          "etymology": "Cấu tạo chữ: 眼 gồm [目艮]; 镜 gồm [钅竟].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“眼镜”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"yǎn jìng\".",
+            "vi": "Trong cuộc sống, chúng ta thường xuyên sử dụng “kính”."
+          }
+        },
+        {
+          "id": "h3-254",
+          "hanzi": "要求",
+          "pinyin": "yāo qiú",
+          "tones": [
+            1,
+            2
+          ],
+          "meaning": "yêu cầu, yêu cầu",
+          "radicals": "要: bộ 覀 | 求: bộ 氺",
+          "etymology": "Cấu tạo chữ: 要 gồm [覀女]; 求 gồm [一氺].",
+          "example": {
+            "zh": "我们一起要求吧。",
+            "py": "Wǒmen yìqǐ yāo qiú ba.",
+            "vi": "Chúng ta hãy cùng nhau yêu cầu nó."
+          }
+        },
+        {
+          "id": "h3-255",
+          "hanzi": "爷爷",
+          "pinyin": "yé ye",
+          "tones": [
+            2,
+            5
+          ],
+          "meaning": "bố của bố, ông nội",
+          "radicals": "爷: bộ 父 (phụ (cha)) | 爷: bộ 父 (phụ (cha))",
+          "etymology": "Cấu tạo chữ: 爷 gồm [父卩]; 爷 gồm [父卩].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“爷爷”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"yé ye\".",
+            "vi": "Trong cuộc sống chúng ta thường dùng “ông nội”."
+          }
+        },
+        {
+          "id": "h3-256",
+          "hanzi": "一定",
+          "pinyin": "yī dìng",
+          "tones": [
+            1,
+            4
+          ],
+          "meaning": "chắc chắn, chắc chắn",
+          "radicals": "一: bộ 一 (nhất (một)) | 定: bộ 宀 (miên (mái nhà))",
+          "etymology": "Cấu tạo chữ: 定 gồm [宀疋].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“一定”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"yī dìng\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng “chắc chắn”."
+          }
+        },
+        {
+          "id": "h3-257",
+          "hanzi": "一共",
+          "pinyin": "yī gòng",
+          "tones": [
+            1,
+            4
+          ],
+          "meaning": "hoàn toàn",
+          "radicals": "一: bộ 一 (nhất (một)) | 共: bộ 八",
+          "etymology": "Cấu tạo chữ: 共 gồm [廾一八].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“一共”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"yī gòng\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “total”."
+          }
+        },
+        {
+          "id": "h3-258",
+          "hanzi": "一会儿",
+          "pinyin": "yī huì r",
+          "tones": [
+            1,
+            4,
+            5
+          ],
+          "meaning": "một thời gian, cũng pr. [yī huǐ r]",
+          "radicals": "一: bộ 一 (nhất (một)) | 会: bộ 人 (nhân (người)) | 儿: bộ 儿",
+          "etymology": "Cấu tạo chữ: 会 gồm [人云]; 儿 gồm [丿乚].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“一会儿”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"yī huì r\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “for a time”."
+          }
+        },
+        {
+          "id": "h3-259",
+          "hanzi": "一样",
+          "pinyin": "yī yàng",
+          "tones": [
+            1,
+            4
+          ],
+          "meaning": "giống nhau, giống như",
+          "radicals": "一: bộ 一 (nhất (một)) | 样: bộ 木 (mộc (cây gỗ))",
+          "etymology": "Cấu tạo chữ: 样 gồm [木羊].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“一样”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"yī yàng\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “giống nhau”."
+          }
+        },
+        {
+          "id": "h3-260",
+          "hanzi": "以后",
+          "pinyin": "yǐ hòu",
+          "tones": [
+            3,
+            4
+          ],
+          "meaning": "sau, sau này",
+          "radicals": "以: bộ 人 (nhân (người)) | 后: bộ 口 (khẩu (miệng))",
+          "etymology": "Cấu tạo chữ: 以 gồm [？人]; 后 gồm [？口].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“以后”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"yǐ hòu\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “sau”."
+          }
+        }
+      ]
+    },
+    {
+      "id": "hsk3-u14",
+      "unitNumber": 14,
+      "title": "Hành động & Trạng thái",
+      "description": "Chủ đề Hành động & Trạng thái (20 từ vựng trọng tâm HSK3).",
+      "grammarIds": [
+        "g-hsk3-u2-1",
+        "g-hsk3-u2-2"
+      ],
+      "sentenceExercises": [
+        {
+          "tokens": [
+            "我们",
+            "学习",
+            "以前",
+            "。"
+          ],
+          "pinyin": "Wǒmen xuéxí yǐ qián.",
+          "meaning": "Chúng ta học từ \"以前\" (trước đây, trước đây)."
+        },
+        {
+          "tokens": [
+            "我们",
+            "学习",
+            "以为",
+            "。"
+          ],
+          "pinyin": "Wǒmen xuéxí yǐ wéi.",
+          "meaning": "Chúng ta học từ \"以为\" (tin tưởng, suy nghĩ)."
+        },
+        {
+          "tokens": [
+            "我们",
+            "学习",
+            "一般",
+            "。"
+          ],
+          "pinyin": "Wǒmen xuéxí yī bān.",
+          "meaning": "Chúng ta học từ \"一般\" (giống nhau, bình thường)."
+        }
+      ],
+      "words": [
+        {
+          "id": "h3-261",
+          "hanzi": "以前",
+          "pinyin": "yǐ qián",
+          "tones": [
+            3,
+            2
+          ],
+          "meaning": "trước đây, trước đây",
+          "radicals": "以: bộ 人 (nhân (người)) | 前: bộ 刂 (đao đứng (dao))",
+          "etymology": "Cấu tạo chữ: 以 gồm [？人]; 前 gồm [丷一刖].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“以前”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"yǐ qián\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “trước”."
+          }
+        },
+        {
+          "id": "h3-262",
+          "hanzi": "以为",
+          "pinyin": "yǐ wéi",
+          "tones": [
+            3,
+            2
+          ],
+          "meaning": "tin tưởng, suy nghĩ",
+          "radicals": "以: bộ 人 (nhân (người)) | 为: bộ 丶",
+          "etymology": "Cấu tạo chữ: 以 gồm [？人]; 为 gồm [丶 + 力丶].",
+          "example": {
+            "zh": "我们一起以为吧。",
+            "py": "Wǒmen yìqǐ yǐ wéi ba.",
+            "vi": "Chúng ta hãy cùng nhau suy nghĩ về nó."
+          }
+        },
+        {
+          "id": "h3-263",
+          "hanzi": "一般",
+          "pinyin": "yī bān",
+          "tones": [
+            1,
+            1
+          ],
+          "meaning": "giống nhau, bình thường",
+          "radicals": "一: bộ 一 (nhất (một)) | 般: bộ 舟",
+          "etymology": "Cấu tạo chữ: 般 gồm [舟殳].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“一般”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"yī bān\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng từ “chung”."
+          }
+        },
+        {
+          "id": "h3-264",
+          "hanzi": "一边",
+          "pinyin": "yī biān",
+          "tones": [
+            1,
+            1
+          ],
+          "meaning": "một bên, hai bên",
+          "radicals": "一: bộ 一 (nhất (một)) | 边: bộ 辶 (sước (bước đi))",
+          "etymology": "Cấu tạo chữ: 边 gồm [辶力].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“一边”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"yī biān\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng “side”."
+          }
+        },
+        {
+          "id": "h3-265",
+          "hanzi": "一直",
+          "pinyin": "yī zhí",
+          "tones": [
+            1,
+            2
+          ],
+          "meaning": "thẳng, liên tục",
+          "radicals": "一: bộ 一 (nhất (một)) | 直: bộ 目 (mục (mắt))",
+          "etymology": "Cấu tạo chữ: 直 gồm [十目一].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“一直”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"yī zhí\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “always”."
+          }
+        },
+        {
+          "id": "h3-266",
+          "hanzi": "音乐",
+          "pinyin": "yīn yuè",
+          "tones": [
+            1,
+            4
+          ],
+          "meaning": "âm nhạc, 曲",
+          "radicals": "音: bộ 音 | 乐: bộ 丿",
+          "etymology": "Cấu tạo chữ: 音 gồm [立日]; 乐 gồm [丿？小].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“音乐”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"yīn yuè\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “âm nhạc”."
+          }
+        },
+        {
+          "id": "h3-267",
+          "hanzi": "银行",
+          "pinyin": "yín háng",
+          "tones": [
+            2,
+            2
+          ],
+          "meaning": "ngân hàng, 個|个[gè]",
+          "radicals": "银: bộ 钅 (kim (kim loại)) | 行: bộ 行",
+          "etymology": "Cấu tạo chữ: 银 gồm [钅艮]; 行 gồm [彳亍].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“银行”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"yín háng\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “ngân hàng”."
+          }
+        },
+        {
+          "id": "h3-268",
+          "hanzi": "应该",
+          "pinyin": "yīng gāi",
+          "tones": [
+            1,
+            1
+          ],
+          "meaning": "nên, nên",
+          "radicals": "应: bộ 广 (nghiễm (mái nhà)) | 该: bộ 讠 (ngôn (lời nói))",
+          "etymology": "Cấu tạo chữ: 应 gồm [广 + ⺍一]; 该 gồm [讠亥].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“应该”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"yīng gāi\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “nên”."
+          }
+        },
+        {
+          "id": "h3-269",
+          "hanzi": "影响",
+          "pinyin": "yǐng xiǎng",
+          "tones": [
+            3,
+            3
+          ],
+          "meaning": "một ảnh hưởng, một hiệu ứng",
+          "radicals": "影: bộ 彡 | 响: bộ 口 (khẩu (miệng))",
+          "etymology": "Cấu tạo chữ: 影 gồm [景彡]; 响 gồm [口向].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“影响”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"yǐng xiǎng\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng từ “sự ảnh hưởng”."
+          }
+        },
+        {
+          "id": "h3-270",
+          "hanzi": "用",
+          "pinyin": "yòng",
+          "tones": [
+            4
+          ],
+          "meaning": "sử dụng, tuyển dụng",
+          "radicals": "用",
+          "etymology": "Cấu tạo chữ: 用 gồm [冂？].",
+          "example": {
+            "zh": "我们一起用吧。",
+            "py": "Wǒmen yìqǐ yòng ba.",
+            "vi": "Chúng ta hãy sử dụng nó cùng nhau."
+          }
+        },
+        {
+          "id": "h3-271",
+          "hanzi": "游戏",
+          "pinyin": "yóu xì",
+          "tones": [
+            2,
+            4
+          ],
+          "meaning": "trò chơi, để chơi",
+          "radicals": "游: bộ 氵 (chấm thủy (nước)) | 戏: bộ 戈 (qua (vũ khí))",
+          "etymology": "Cấu tạo chữ: 游 gồm [氵斿]; 戏 gồm [又戈].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“游戏”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"yóu xì\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “game”."
+          }
+        },
+        {
+          "id": "h3-272",
+          "hanzi": "有名",
+          "pinyin": "yǒu míng",
+          "tones": [
+            3,
+            2
+          ],
+          "meaning": "nổi tiếng, nổi tiếng",
+          "radicals": "有: bộ 月 (nguyệt (trăng/tháng)) | 名: bộ 口 (khẩu (miệng))",
+          "etymology": "Cấu tạo chữ: 有 gồm [？月]; 名 gồm [夕口].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“有名”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"yǒu míng\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng từ “nổi tiếng”."
+          }
+        },
+        {
+          "id": "h3-273",
+          "hanzi": "又",
+          "pinyin": "yòu",
+          "tones": [
+            4
+          ],
+          "meaning": "một lần nữa, cũng",
+          "radicals": "又 (hựu (bàn tay))",
+          "etymology": "Chữ Hán thông dụng \"又\".",
+          "example": {
+            "zh": "在生活中，我们常常会用到“又”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"yòu\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “và”."
+          }
+        },
+        {
+          "id": "h3-274",
+          "hanzi": "遇到",
+          "pinyin": "yù dào",
+          "tones": [
+            4,
+            4
+          ],
+          "meaning": "gặp gỡ, lao vào",
+          "radicals": "遇: bộ 辶 (sước (bước đi)) | 到: bộ 刂 (đao đứng (dao))",
+          "etymology": "Cấu tạo chữ: 遇 gồm [辶禺]; 到 gồm [至刂].",
+          "example": {
+            "zh": "我们一起遇到吧。",
+            "py": "Wǒmen yìqǐ yù dào ba.",
+            "vi": "Chúng ta hãy gặp nó cùng nhau."
+          }
+        },
+        {
+          "id": "h3-275",
+          "hanzi": "愿意",
+          "pinyin": "yuàn yì",
+          "tones": [
+            4,
+            4
+          ],
+          "meaning": "ước muốn, muốn",
+          "radicals": "愿: bộ 心 (tâm (lòng)) | 意: bộ 心 (tâm (lòng))",
+          "etymology": "Cấu tạo chữ: 愿 gồm [原心]; 意 gồm [音心].",
+          "example": {
+            "zh": "我们一起愿意吧。",
+            "py": "Wǒmen yìqǐ yuàn yì ba.",
+            "vi": "Hãy cùng nhau làm điều đó."
+          }
+        },
+        {
+          "id": "h3-276",
+          "hanzi": "越",
+          "pinyin": "yuè",
+          "tones": [
+            4
+          ],
+          "meaning": "càng (trong 越…越…)",
+          "radicals": "走 + 戉",
+          "etymology": "Vượt qua giới hạn, tăng tiến dần.",
+          "example": {
+            "zh": "雨越下越大。",
+            "py": "Yǔ yuè xià yuè dà.",
+            "vi": "Trời mưa càng lúc càng to."
+          }
+        },
+        {
+          "id": "h3-277",
+          "hanzi": "月亮",
+          "pinyin": "yuè liang",
+          "tones": [
+            4,
+            5
+          ],
+          "meaning": "mặt trăng",
+          "radicals": "月: bộ 月 (nguyệt (trăng/tháng)) | 亮: bộ 亠",
+          "etymology": "Cấu tạo chữ: 月 gồm [冂二]; 亮 gồm [亠口 + 冖几].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“月亮”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"yuè liang\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng “mặt trăng”."
+          }
+        },
+        {
+          "id": "h3-278",
+          "hanzi": "云",
+          "pinyin": "yún",
+          "tones": [
+            2
+          ],
+          "meaning": "đám mây",
+          "radicals": "二",
+          "etymology": "Cấu tạo chữ: 云 gồm [二厶].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“云”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"yún\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng “mây”."
+          }
+        },
+        {
+          "id": "h3-279",
+          "hanzi": "站",
+          "pinyin": "zhàn",
+          "tones": [
+            4
+          ],
+          "meaning": "trạm, đứng",
+          "radicals": "立",
+          "etymology": "Cấu tạo chữ: 站 gồm [立占].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“站”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"zhàn\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng “trạm”."
+          }
+        },
+        {
+          "id": "h3-280",
+          "hanzi": "着急",
+          "pinyin": "zháo jí",
+          "tones": [
+            2,
+            2
+          ],
+          "meaning": "lo lắng, cảm thấy lo lắng",
+          "radicals": "着: bộ 目 (mục (mắt)) | 急: bộ 心 (tâm (lòng))",
+          "etymology": "Cấu tạo chữ: 着 gồm [羊目]; 急 gồm [刍心].",
+          "example": {
+            "zh": "我们一起着急吧。",
+            "py": "Wǒmen yìqǐ zháo jí ba.",
+            "vi": "Hãy cùng nhau lo lắng."
+          }
+        }
+      ]
+    },
+    {
+      "id": "hsk3-u15",
+      "unitNumber": 15,
+      "title": "Liên từ & Phó từ trung cấp",
+      "description": "Chủ đề Liên từ & Phó từ trung cấp (19 từ vựng trọng tâm HSK3).",
+      "grammarIds": [
+        "g-hsk3-u1-1",
+        "g-hsk3-u1-2"
+      ],
+      "sentenceExercises": [
+        {
+          "tokens": [
+            "我们",
+            "学习",
+            "照顾",
+            "。"
+          ],
+          "pinyin": "Wǒmen xuéxí zhào gu.",
+          "meaning": "Chúng ta học từ \"照顾\" (chăm sóc, thể hiện sự quan tâm)."
+        },
+        {
+          "tokens": [
+            "我们",
+            "学习",
+            "照片",
+            "。"
+          ],
+          "pinyin": "Wǒmen xuéxí zhào piàn.",
+          "meaning": "Chúng ta học từ \"照片\" (bức ảnh, hình ảnh)."
+        },
+        {
+          "tokens": [
+            "我们",
+            "学习",
+            "照相机",
+            "。"
+          ],
+          "pinyin": "Wǒmen xuéxí zhàoxiàngjī.",
+          "meaning": "Chúng ta học từ \"照相机\" (máy ảnh)."
+        }
+      ],
+      "words": [
+        {
+          "id": "h3-281",
+          "hanzi": "照顾",
+          "pinyin": "zhào gu",
+          "tones": [
+            4,
+            5
+          ],
+          "meaning": "chăm sóc, thể hiện sự quan tâm",
+          "radicals": "照: bộ 灬 (hỏa (lửa)) | 顾: bộ 页 (hiệt (đầu/trang))",
+          "etymology": "Cấu tạo chữ: 照 gồm [昭灬]; 顾 gồm [厄页].",
+          "example": {
+            "zh": "我们一起照顾吧。",
+            "py": "Wǒmen yìqǐ zhào gu ba.",
+            "vi": "Chúng ta hãy cùng nhau chăm sóc nó."
+          }
+        },
+        {
+          "id": "h3-282",
+          "hanzi": "照片",
+          "pinyin": "zhào piàn",
+          "tones": [
+            4,
+            4
+          ],
+          "meaning": "bức ảnh, hình ảnh",
+          "radicals": "照: bộ 灬 (hỏa (lửa)) | 片: bộ 片",
+          "etymology": "Cấu tạo chữ: 照 gồm [昭灬]; 片 gồm [？？].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“照片”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"zhào piàn\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “ảnh”."
+          }
+        },
+        {
+          "id": "h3-283",
+          "hanzi": "照相机",
+          "pinyin": "zhàoxiàngjī",
+          "tones": [
+            4,
+            4,
+            1
+          ],
+          "meaning": "máy ảnh",
+          "radicals": "日 + 召 + 灬 / 木 + 目 / 木 + 几",
+          "etymology": "Máy (机) chụp lại hình ảnh (相) bằng ánh sáng.",
+          "example": {
+            "zh": "我用照相机拍了很多照片。",
+            "py": "Wǒ yòng zhàoxiàngjī pāi le hěn duō zhàopiàn.",
+            "vi": "Tôi dùng máy ảnh chụp rất nhiều bức ảnh."
+          }
+        },
+        {
+          "id": "h3-284",
+          "hanzi": "只",
+          "pinyin": "zhī",
+          "tones": [
+            1
+          ],
+          "meaning": "phân loại cho các loài chim và động vật nhất định, một trong một cặp",
+          "radicals": "口 (khẩu (miệng))",
+          "etymology": "Cấu tạo chữ: 只 gồm [口八].",
+          "example": {
+            "zh": "这里有只个。",
+            "py": "Zhèlǐ yǒu zhī gè.",
+            "vi": "Chỉ có một ở đây."
+          }
+        },
+        {
+          "id": "h3-285",
+          "hanzi": "只",
+          "pinyin": "zhǐ",
+          "tones": [
+            3
+          ],
+          "meaning": "nhưng, chỉ",
+          "radicals": "口 (khẩu (miệng))",
+          "etymology": "Cấu tạo chữ: 只 gồm [口八].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“只”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"zhǐ\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “only”."
+          }
+        },
+        {
+          "id": "h3-286",
+          "hanzi": "终于",
+          "pinyin": "zhōngyú",
+          "tones": [
+            1,
+            2
+          ],
+          "meaning": "cuối cùng, rốt cuộc",
+          "radicals": "纟 + 冬 / 方",
+          "etymology": "Sau thời gian dài chờ đợi đã đạt kết quả.",
+          "example": {
+            "zh": "火车终于到了。",
+            "py": "Huǒchē zhōngyú dào le.",
+            "vi": "Tàu hỏa cuối cùng cũng đã đến."
+          }
+        },
+        {
+          "id": "h3-287",
+          "hanzi": "中间",
+          "pinyin": "zhōng jiān",
+          "tones": [
+            1,
+            1
+          ],
+          "meaning": "ở giữa, trung gian",
+          "radicals": "中: bộ 丨 | 间: bộ 门 (môn (cửa))",
+          "etymology": "Cấu tạo chữ: 中 gồm [口丨]; 间 gồm [门日].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“中间”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"zhōng jiān\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng “giữa”."
+          }
+        },
+        {
+          "id": "h3-288",
+          "hanzi": "种",
+          "pinyin": "zhǒng",
+          "tones": [
+            3
+          ],
+          "meaning": "abbr. cho 物種|物种, chi",
+          "radicals": "禾 (hòa (lúa))",
+          "etymology": "Cấu tạo chữ: 种 gồm [禾中].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“种”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"zhǒng\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “hạt giống”."
+          }
+        },
+        {
+          "id": "h3-289",
+          "hanzi": "重要",
+          "pinyin": "zhòng yào",
+          "tones": [
+            4,
+            4
+          ],
+          "meaning": "quan trọng, đáng kể",
+          "radicals": "重: bộ 里 | 要: bộ 覀",
+          "etymology": "Cấu tạo chữ: 重 gồm [千里]; 要 gồm [覀女].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“重要”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"zhòng yào\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng \"quan trọng\"."
+          }
+        },
+        {
+          "id": "h3-290",
+          "hanzi": "周末",
+          "pinyin": "zhōu mò",
+          "tones": [
+            1,
+            4
+          ],
+          "meaning": "cuối tuần",
+          "radicals": "周: bộ 口 (khẩu (miệng)) | 末: bộ 木 (mộc (cây gỗ))",
+          "etymology": "Cấu tạo chữ: 周 gồm [冂 + 土口]; 末 gồm [木一].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“周末”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"zhōu mò\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng “cuối tuần”."
+          }
+        },
+        {
+          "id": "h3-291",
+          "hanzi": "主要",
+          "pinyin": "zhǔ yào",
+          "tones": [
+            3,
+            4
+          ],
+          "meaning": "chính, hiệu trưởng",
+          "radicals": "主: bộ 丶 | 要: bộ 覀",
+          "etymology": "Cấu tạo chữ: 主 gồm [丶王]; 要 gồm [覀女].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“主要”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"zhǔ yào\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng “main”."
+          }
+        },
+        {
+          "id": "h3-292",
+          "hanzi": "祝",
+          "pinyin": "zhù",
+          "tones": [
+            4
+          ],
+          "meaning": "chúc, bày tỏ những lời chúc tốt đẹp",
+          "radicals": "礻 (thị (lễ nghi))",
+          "etymology": "Cấu tạo chữ: 祝 gồm [礻兄].",
+          "example": {
+            "zh": "我们一起祝吧。",
+            "py": "Wǒmen yìqǐ zhù ba.",
+            "vi": "Hãy cùng nhau ước điều đó."
+          }
+        },
+        {
+          "id": "h3-293",
+          "hanzi": "注意",
+          "pinyin": "zhù yì",
+          "tones": [
+            4,
+            4
+          ],
+          "meaning": "để ý đến, chú ý đến",
+          "radicals": "注: bộ 氵 (chấm thủy (nước)) | 意: bộ 心 (tâm (lòng))",
+          "etymology": "Cấu tạo chữ: 注 gồm [氵主]; 意 gồm [音心].",
+          "example": {
+            "zh": "我们一起注意吧。",
+            "py": "Wǒmen yìqǐ zhù yì ba.",
+            "vi": "Chúng ta hãy cùng nhau chú ý."
+          }
+        },
+        {
+          "id": "h3-294",
+          "hanzi": "字典",
+          "pinyin": "zì diǎn",
+          "tones": [
+            4,
+            3
+          ],
+          "meaning": "từ điển, từ điển ký tự",
+          "radicals": "字: bộ 子 (tử (con)) | 典: bộ 八",
+          "etymology": "Cấu tạo chữ: 字 gồm [宀子]; 典 gồm [曲八].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“字典”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"zì diǎn\".",
+            "vi": "Trong cuộc sống, chúng ta thường xuyên sử dụng “từ điển”."
+          }
+        },
+        {
+          "id": "h3-295",
+          "hanzi": "自己",
+          "pinyin": "zì jǐ",
+          "tones": [
+            4,
+            3
+          ],
+          "meaning": "chính mình, của riêng mình",
+          "radicals": "自: bộ 自 | 己: bộ 己",
+          "etymology": "Cấu tạo chữ: 自 gồm [目？]; 己 gồm [？乚].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“自己”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"zì jǐ\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng “self”."
+          }
+        },
+        {
+          "id": "h3-296",
+          "hanzi": "总是",
+          "pinyin": "zǒng shì",
+          "tones": [
+            3,
+            4
+          ],
+          "meaning": "luôn luôn",
+          "radicals": "总: bộ 心 (tâm (lòng)) | 是: bộ 日 (nhật (mặt trời/ngày))",
+          "etymology": "Cấu tạo chữ: 总 gồm [丷口心]; 是 gồm [日疋].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“总是”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"zǒng shì\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “always”."
+          }
+        },
+        {
+          "id": "h3-297",
+          "hanzi": "最近",
+          "pinyin": "zuì jìn",
+          "tones": [
+            4,
+            4
+          ],
+          "meaning": "gần đây, gần đây",
+          "radicals": "最: bộ 曰 | 近: bộ 辶 (sước (bước đi))",
+          "etymology": "Cấu tạo chữ: 最 gồm [日取]; 近 gồm [辶斤].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“最近”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"zuì jìn\".",
+            "vi": "Trong cuộc sống, chúng ta thường sử dụng “recent” (gần đây)."
+          }
+        },
+        {
+          "id": "h3-298",
+          "hanzi": "作业",
+          "pinyin": "zuò yè",
+          "tones": [
+            4,
+            4
+          ],
+          "meaning": "bài tập ở trường, bài tập về nhà",
+          "radicals": "作: bộ 亻 (nhân đứng (người)) | 业: bộ 一 (nhất (một))",
+          "etymology": "Cấu tạo chữ: 作 gồm [亻乍]; 业 gồm [？一].",
+          "example": {
+            "zh": "在生活中，我们常常会用到“作业”。",
+            "py": "Zài shēnghuó zhōng, wǒmen chángcháng huì yòngdào \"zuò yè\".",
+            "vi": "Trong cuộc sống, chúng ta thường dùng “bài tập về nhà”."
+          }
+        },
+        {
+          "id": "h3-299",
+          "hanzi": "作用",
+          "pinyin": "zuò yòng",
+          "tones": [
+            4,
+            4
+          ],
+          "meaning": "hành động, tác động lên",
+          "radicals": "作: bộ 亻 (nhân đứng (người)) | 用: bộ 用",
+          "etymology": "Cấu tạo chữ: 作 gồm [亻乍]; 用 gồm [冂？].",
+          "example": {
+            "zh": "我们一起作用吧。",
+            "py": "Wǒmen yìqǐ zuò yòng ba.",
+            "vi": "Hãy làm việc cùng nhau."
+          }
+        }
+      ]
+    }
+  ]
+}

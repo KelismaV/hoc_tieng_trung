@@ -1,0 +1,290 @@
+{
+  "exams": [
+    {
+      "id": "mock-hsk1",
+      "level": "hsk1",
+      "title": "Đề thi thử HSK 1",
+      "durationMinutes": 15,
+      "description": "Mô phỏng cấu trúc HSK 1 chuẩn: Nghe hiểu & Đọc hiểu cơ bản.",
+      "questions": [
+        {
+          "id": "m1-1",
+          "section": "Nghe hiểu",
+          "type": "mcq",
+          "speechText": "我是越南人，他是我的中国老师。",
+          "prompt": "Nghe đoạn âm thanh và chọn thông tin ĐÚNG:",
+          "options": [
+            { "label": "Tôi là người Trung Quốc", "value": "a" },
+            { "label": "Thầy giáo của tôi là người Trung Quốc", "value": "b" },
+            { "label": "Tôi không có thầy giáo", "value": "c" },
+            { "label": "Thầy giáo là người Việt Nam", "value": "d" }
+          ],
+          "answer": "b",
+          "explanation": "Câu đọc là: 我是越南人，他是我的中国老师 (Tôi là người Việt Nam, anh ấy là thầy giáo Trung Quốc của tôi)."
+        },
+        {
+          "id": "m1-2",
+          "section": "Nghe hiểu",
+          "type": "mcq",
+          "speechText": "我家有三口人：爸爸、妈妈和我。",
+          "prompt": "Nghe và cho biết nhà người nói có mấy người?",
+          "options": [
+            { "label": "2 người", "value": "2" },
+            { "label": "3 người", "value": "3" },
+            { "label": "4 người", "value": "4" },
+            { "label": "5 người", "value": "5" }
+          ],
+          "answer": "3",
+          "explanation": "我家有三口人 (Nhà tôi có 3 người: bố, mẹ và tôi)."
+        },
+        {
+          "id": "m1-3",
+          "section": "Đọc hiểu",
+          "type": "mcq",
+          "prompt": "Chọn câu trả lời phù hợp cho câu hỏi: “你叫什么名字？”",
+          "options": [
+            { "label": "我很好，谢谢。", "value": "a" },
+            { "label": "我叫李明。", "value": "b" },
+            { "label": "我是医生。", "value": "c" },
+            { "label": "不客气。", "value": "d" }
+          ],
+          "answer": "b",
+          "explanation": "“你叫什么名字？” (Bạn tên gì?) → Trả lời bằng “我叫...” (Tôi tên là...)."
+        },
+        {
+          "id": "m1-4",
+          "section": "Đọc hiểu",
+          "type": "mcq",
+          "prompt": "Chọn từ điền vào chỗ trống: “我_____两本书。”",
+          "options": [
+            { "label": "是 (shì)", "value": "a" },
+            { "label": "有 (yǒu)", "value": "b" },
+            { "label": "叫 (jiào)", "value": "c" },
+            { "label": "不 (bù)", "value": "d" }
+          ],
+          "answer": "b",
+          "explanation": "有 (yǒu - có) dùng để chỉ sở hữu: 我有两本书 (Tôi có hai quyển sách)."
+        }
+      ]
+    },
+    {
+      "id": "mock-hsk2",
+      "level": "hsk2",
+      "title": "Đề thi thử HSK 2",
+      "durationMinutes": 20,
+      "description": "Mô phỏng cấu trúc HSK 2: Nghe hiểu giao tiếp & Đọc hiểu so sánh/nhân quả.",
+      "questions": [
+        {
+          "id": "m2-1",
+          "section": "Nghe hiểu",
+          "type": "mcq",
+          "speechText": "这件红衣服两百块，那件白衣服一百五十块。",
+          "prompt": "Nghe và cho biết bộ quần áo màu nào RẺ hơn?",
+          "options": [
+            { "label": "Bộ màu đỏ (红)", "value": "red" },
+            { "label": "Bộ màu trắng (白)", "value": "white" },
+            { "label": "Hai bộ bằng giá nhau", "value": "same" },
+            { "label": "Không nhắc đến giá", "value": "none" }
+          ],
+          "answer": "white",
+          "explanation": "Áo đỏ 200 đồng, áo trắng 150 đồng → Áo trắng rẻ hơn."
+        },
+        {
+          "id": "m2-2",
+          "section": "Nghe hiểu",
+          "type": "mcq",
+          "speechText": "因为今天下雨，所以我没有去公园跑步。",
+          "prompt": "Tại sao người nói không đi chạy bộ?",
+          "options": [
+            { "label": "Vì bị ốm", "value": "sick" },
+            { "label": "Vì bận làm việc", "value": "busy" },
+            { "label": "Vì trời mưa", "value": "rain" },
+            { "label": "Vì mệt", "value": "tired" }
+          ],
+          "answer": "rain",
+          "explanation": "因为今天下雨 (Bởi vì hôm nay trời mưa) → nên không đi công viên chạy bộ."
+        },
+        {
+          "id": "m2-3",
+          "section": "Đọc hiểu",
+          "type": "mcq",
+          "prompt": "Chọn câu ĐÚNG ngữ pháp so sánh với 比:",
+          "options": [
+            { "label": "今天比昨天很冷。", "value": "a" },
+            { "label": "今天比昨天冷一点儿。", "value": "b" },
+            { "label": "今天很比昨天冷。", "value": "c" },
+            { "label": "比今天昨天冷。", "value": "d" }
+          ],
+          "answer": "b",
+          "explanation": "Trong câu chữ 比 KHÔNG dùng phó từ chỉ mức độ 很 trước tính từ; có thể dùng 一点儿 ở cuối."
+        },
+        {
+          "id": "m2-4",
+          "section": "Đọc hiểu",
+          "type": "mcq",
+          "prompt": "Hoàn thành cặp liên từ: “虽然这双鞋很贵，_____非常好看。”",
+          "options": [
+            { "label": "所以", "value": "a" },
+            { "label": "因为", "value": "b" },
+            { "label": "但是", "value": "c" },
+            { "label": "而且", "value": "d" }
+          ],
+          "answer": "c",
+          "explanation": "Cặp liên từ chuyển ngoặt chuẩn là 虽然…但是… (Tuy… nhưng…)."
+        }
+      ]
+    },
+    {
+      "id": "mock-hsk3",
+      "level": "hsk3",
+      "title": "Đề thi thử HSK 3",
+      "durationMinutes": 25,
+      "description": "Đề chuẩn HSK 3 gồm 3 phần: Nghe hiểu, Đọc hiểu và Sắp xếp câu (Viết).",
+      "questions": [
+        {
+          "id": "m3-1",
+          "section": "Nghe hiểu",
+          "type": "mcq",
+          "speechText": "前面十字路口向右拐，走五分钟就到地铁站了。",
+          "prompt": "Nghe chỉ đường và cho biết phải rẽ hướng nào?",
+          "options": [
+            { "label": "Rẽ trái ở ngã tư phía trước", "value": "left" },
+            { "label": "Rẽ phải ở ngã tư phía trước", "value": "right" },
+            { "label": "Đi thẳng không rẽ", "value": "straight" },
+            { "label": "Quay lại phía sau", "value": "back" }
+          ],
+          "answer": "right",
+          "explanation": "向右拐 = rẽ phải (右 = phải, 拐 = rẽ)."
+        },
+        {
+          "id": "m3-2",
+          "section": "Nghe hiểu",
+          "type": "mcq",
+          "speechText": "我终于把今天的作业做完了，现在可以休息一下。",
+          "prompt": "Người nói hiện tại ở trạng thái nào?",
+          "options": [
+            { "label": "Vẫn chưa làm xong bài tập", "value": "a" },
+            { "label": "Đã làm xong bài tập rồi", "value": "b" },
+            { "label": "Đang chuẩn bị đi ngủ", "value": "c" },
+            { "label": "Không muốn làm bài tập", "value": "d" }
+          ],
+          "answer": "b",
+          "explanation": "把今天的作业做完了 = đã làm xong bài tập hôm nay rồi (bổ ngữ kết quả 完)."
+        },
+        {
+          "id": "m3-3",
+          "section": "Đọc hiểu",
+          "type": "mcq",
+          "prompt": "Đọc đoạn ngắn: “汉语越学越有意思，虽然汉字有点儿难，但是多练习就能写清楚。”\nNhận định nào ĐÚNG?",
+          "options": [
+            { "label": "Chữ Hán rất dễ, không cần luyện tập", "value": "a" },
+            { "label": "Càng học tiếng Hán càng thấy chán", "value": "b" },
+            { "label": "Chữ Hán hơi khó nhưng luyện nhiều sẽ viết rõ", "value": "c" },
+            { "label": "Tác giả không thích viết chữ Hán", "value": "d" }
+          ],
+          "answer": "c",
+          "explanation": "虽然汉字有点儿难，但是多练习就能写清楚 = Tuy chữ Hán hơi khó nhưng luyện nhiều sẽ viết rõ ràng."
+        },
+        {
+          "id": "m3-4",
+          "section": "Đọc hiểu",
+          "type": "mcq",
+          "prompt": "Chọn từ thích hợp điền vào chỗ trống: “请把_____拿出来，我们要检查。”",
+          "options": [
+            { "label": "护照 (hộ chiếu)", "value": "a" },
+            { "label": "环境 (môi trường)", "value": "b" },
+            { "label": "水平 (trình độ)", "value": "c" },
+            { "label": "刚才 (vừa nãy)", "value": "d" }
+          ],
+          "answer": "a",
+          "explanation": "把护照拿出来 = Lấy hộ chiếu ra (hợp ngữ cảnh kiểm tra)."
+        },
+        {
+          "id": "m3-5",
+          "section": "Sắp xếp câu (Viết)",
+          "type": "order",
+          "prompt": "Sắp xếp các từ thành câu chữ 把 đúng ngữ pháp:",
+          "tokens": ["他", "把", "地图", "放", "在", "桌子上", "了", "。"],
+          "shuffledTokens": ["在", "把", "桌子上", "他", "了", "地图", "放", "。"],
+          "explanation": "Cấu trúc câu chữ 把: Chủ ngữ (他) + 把 + Tân ngữ (地图) + Động từ (放) + 在桌子上 + 了。"
+        }
+      ]
+    },
+    {
+      "id": "mock-hsk4",
+      "level": "hsk4",
+      "title": "Đề thi thử HSK 4",
+      "durationMinutes": 30,
+      "description": "Đề chuẩn HSK 4 gồm Nghe hiểu, Đọc hiểu luận điểm & Sắp xếp câu phức.",
+      "questions": [
+        {
+          "id": "m4-1",
+          "section": "Nghe hiểu",
+          "type": "mcq",
+          "speechText": "不管遇到什么困难，只要我们坚持下去，就一定能找到解决的办法。",
+          "prompt": "Nghe và cho biết thông điệp chính của câu nói là gì?",
+          "options": [
+            { "label": "Gặp khó khăn thì nên từ bỏ sớm", "value": "a" },
+            { "label": "Chỉ cần kiên trì thì nhất định tìm được cách giải quyết", "value": "b" },
+            { "label": "Không phải việc gì cũng có cách giải quyết", "value": "c" },
+            { "label": "Nên nhờ người khác giải quyết giúp", "value": "d" }
+          ],
+          "answer": "b",
+          "explanation": "只要我们坚持下去，就一定能找到解决的办法 (Chỉ cần chúng ta kiên trì thì nhất định sẽ tìm ra cách giải quyết)."
+        },
+        {
+          "id": "m4-2",
+          "section": "Nghe hiểu",
+          "type": "mcq",
+          "speechText": "我的手机昨天被弟弟不小心弄坏了，今天得去修一下。",
+          "prompt": "Chiếc điện thoại bị làm sao?",
+          "options": [
+            { "label": "Bị mất ở công ty", "value": "a" },
+            { "label": "Bị em trai vô tình làm hỏng", "value": "b" },
+            { "label": "Hết pin không bật lên được", "value": "c" },
+            { "label": "Đã bán cho bạn rồi", "value": "d" }
+          ],
+          "answer": "b",
+          "explanation": "Câu bị động 被: 我的手机被弟弟弄坏了 (Điện thoại của tôi bị em trai làm hỏng)."
+        },
+        {
+          "id": "m4-3",
+          "section": "Đọc hiểu",
+          "type": "mcq",
+          "prompt": "Đọc đoạn văn: “朋友之间最重要的是信任和沟通。很多误会其实都是因为没有及时交流才产生的。”\nTheo đoạn văn, nguyên nhân sinh ra nhiều hiểu lầm là gì?",
+          "options": [
+            { "label": "Do tính cách khác nhau", "value": "a" },
+            { "label": "Do không trao đổi, giao tiếp kịp thời", "value": "b" },
+            { "label": "Do áp lực công việc quá lớn", "value": "c" },
+            { "label": "Do cạnh tranh lợi ích", "value": "d" }
+          ],
+          "answer": "b",
+          "explanation": "因为没有及时交流才产生的 = chính là vì không giao lưu/trao đổi kịp thời mới nảy sinh."
+        },
+        {
+          "id": "m4-4",
+          "section": "Đọc hiểu",
+          "type": "mcq",
+          "prompt": "Chọn liên từ phù hợp: “_____下再大的雨，我也要按时去参加面试。”",
+          "options": [
+            { "label": "即使 (cho dù)", "value": "a" },
+            { "label": "因为 (bởi vì)", "value": "b" },
+            { "label": "所以 (cho nên)", "value": "c" },
+            { "label": "只要 (chỉ cần)", "value": "d" }
+          ],
+          "answer": "a",
+          "explanation": "Cấu trúc giả định nhượng bộ 即使…也… (Cho dù… vẫn/cũng…)."
+        },
+        {
+          "id": "m4-5",
+          "section": "Sắp xếp câu (Viết)",
+          "type": "order",
+          "prompt": "Sắp xếp các từ thành câu hoàn chỉnh chuẩn HSK 4:",
+          "tokens": ["只要", "每天", "坚持", "积累", "，", "就", "能", "提高", "效率", "。"],
+          "shuffledTokens": ["就", "坚持", "只要", "效率", "，", "每天", "提高", "积累", "能", "。"],
+          "explanation": "Cấu trúc điều kiện đủ 只要…就…: 只要每天坚持积累，就能提高效率。"
+        }
+      ]
+    }
+  ]
+}
