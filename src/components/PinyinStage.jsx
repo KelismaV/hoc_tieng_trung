@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { ArrowLeft, CheckCircle2, XCircle, Sparkles, Music, BookOpen, HelpCircle } from 'lucide-react';
 import { speakChinese } from '../utils/speech';
+import { pinyinAudioMap, PINYIN_COMBINATION_ROWS, getAudioCharForPinyin } from '../data/pinyin';
 import SpeakButton from './SpeakButton';
 import ColoredPinyin from './ColoredPinyin';
 
@@ -22,8 +23,10 @@ const TONE_COLORS = {
 
 export default function PinyinStage({ data, speechRate, onBack, onCompleteStage }) {
   const [tab, setTab] = useState('chart'); // chart | tones | sandhi | quiz
+  const [chartTab, setChartTab] = useState('initials'); // initials | finals | combo
   const [selectedSound, setSelectedSound] = useState(data.initials[0]);
   const [finalFilter, setFinalFilter] = useState('Tất cả');
+  const [selectedCombo, setSelectedCombo] = useState(null); // { syllable, hanzi }
 
   // Quiz state
   const [quizAnswers, setQuizAnswers] = useState({});
@@ -31,7 +34,13 @@ export default function PinyinStage({ data, speechRate, onBack, onCompleteStage 
 
   const handleSelectSound = (item) => {
     setSelectedSound(item);
-    speakChinese(item.sampleChar, speechRate);
+    const audioChar = getAudioCharForPinyin(item.symbol);
+    speakChinese(audioChar, speechRate);
+  };
+
+  const handleSelectCombo = (syllable, hanzi) => {
+    setSelectedCombo({ syllable, hanzi });
+    speakChinese(hanzi, speechRate);
   };
 
   const finalGroups = ['Tất cả', 'Đơn', 'Kép', 'Mũi', 'Đặc biệt'];
@@ -111,11 +120,54 @@ export default function PinyinStage({ data, speechRate, onBack, onCompleteStage 
         })}
       </div>
 
-      {/* TAB 1: PINYIN CHART */}
+      {/* TAB 1: PINYIN CHART (3 independent sub-tabs: Thanh mẫu / Vận mẫu / Bảng ghép vần) */}
       {tab === 'chart' && (
-        <div className="space-y-6">
-          {/* Selected Sound Inspector */}
-          {selectedSound && (
+        <div className="space-y-5">
+          {/* Sub-tabs inside Bảng Pinyin */}
+          <div className="grid grid-cols-3 gap-2 bg-slate-100 p-1.5 rounded-2xl">
+            <button
+              type="button"
+              onClick={() => {
+                setChartTab('initials');
+                setSelectedSound(data.initials[0]);
+              }}
+              className={`py-2 px-3 rounded-xl text-xs sm:text-sm font-bold transition cursor-pointer ${
+                chartTab === 'initials'
+                  ? 'bg-white text-slate-900 shadow-sm'
+                  : 'text-slate-600 hover:text-slate-900'
+              }`}
+            >
+              Thanh mẫu (23)
+            </button>
+            <button
+              type="button"
+              onClick={() => {
+                setChartTab('finals');
+                setSelectedSound(data.finals[0]);
+              }}
+              className={`py-2 px-3 rounded-xl text-xs sm:text-sm font-bold transition cursor-pointer ${
+                chartTab === 'finals'
+                  ? 'bg-white text-slate-900 shadow-sm'
+                  : 'text-slate-600 hover:text-slate-900'
+              }`}
+            >
+              Vận mẫu (24)
+            </button>
+            <button
+              type="button"
+              onClick={() => setChartTab('combo')}
+              className={`py-2 px-3 rounded-xl text-xs sm:text-sm font-bold transition cursor-pointer ${
+                chartTab === 'combo'
+                  ? 'bg-white text-slate-900 shadow-sm'
+                  : 'text-slate-600 hover:text-slate-900'
+              }`}
+            >
+              Bảng ghép vần
+            </button>
+          </div>
+
+          {/* Selected Sound Inspector (for Initials & Finals) */}
+          {chartTab !== 'combo' && selectedSound && (
             <div className="bg-gradient-to-r from-amber-50 to-orange-50 border border-amber-200 rounded-2xl p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
               <div className="flex items-center gap-4">
                 <div className="w-16 h-16 rounded-2xl bg-white border border-amber-200 shadow-sm flex flex-col items-center justify-center shrink-0">
@@ -125,101 +177,157 @@ export default function PinyinStage({ data, speechRate, onBack, onCompleteStage 
                   )}
                 </div>
                 <div>
-                  <div className="flex items-center gap-2">
-                    <span className="font-bold text-slate-900">Ví dụ: {selectedSound.example}</span>
+                  <div className="flex items-center gap-2 flex-wrap">
+                    <span className="font-bold text-slate-900">
+                      Âm đọc chuẩn: {pinyinAudioMap[selectedSound.symbol]?.reading || selectedSound.symbol}
+                    </span>
                     {selectedSound.group && (
                       <span className="text-xs px-2 py-0.5 rounded-full bg-amber-100 text-amber-800 font-semibold">
                         Vận mẫu {selectedSound.group}
                       </span>
                     )}
                   </div>
-                  <p className="text-sm text-slate-700 mt-1">{selectedSound.tip}</p>
+                  <p className="text-sm text-slate-700 mt-1">
+                    {pinyinAudioMap[selectedSound.symbol]?.vietHint || selectedSound.tip}
+                  </p>
+                  <p className="text-xs text-slate-500 mt-0.5">{selectedSound.tip}</p>
                 </div>
               </div>
               <SpeakButton
-                text={selectedSound.sampleChar}
+                text={getAudioCharForPinyin(selectedSound.symbol)}
                 rate={speechRate}
-                label="Nghe mẫu"
+                label="Nghe âm chuẩn"
                 size="lg"
                 className="shrink-0"
               />
             </div>
           )}
 
-          {/* Initials */}
-          <div className="bg-white rounded-2xl border border-slate-200 p-5 space-y-3">
-            <div className="flex items-center justify-between">
-              <h2 className="font-bold text-slate-900">1. Thanh mẫu (21 phụ âm đầu)</h2>
-              <span className="text-xs text-slate-500">Chạm vào từng âm để nghe & xem khẩu hình</span>
+          {/* SUB-TAB 1: 23 INITIALS (No pre-combined final on tiles!) */}
+          {chartTab === 'initials' && (
+            <div className="bg-white rounded-2xl border border-slate-200 p-5 space-y-3">
+              <div className="flex items-center justify-between flex-wrap gap-2">
+                <h2 className="font-bold text-slate-900">Bảng Thanh mẫu (23 phụ âm đầu)</h2>
+                <span className="text-xs text-slate-500">Chạm từng thanh mẫu để nghe phát âm chuẩn & xem khẩu hình</span>
+              </div>
+              <div className="grid grid-cols-4 sm:grid-cols-6 md:grid-cols-8 gap-2.5">
+                {data.initials.map((item) => {
+                  const isSelected = selectedSound?.symbol === item.symbol;
+                  return (
+                    <button
+                      key={item.symbol}
+                      type="button"
+                      onClick={() => handleSelectSound(item)}
+                      className={`py-4 px-2 rounded-xl border text-center transition cursor-pointer ${
+                        isSelected
+                          ? 'bg-amber-500 text-white border-amber-500 shadow-sm'
+                          : 'bg-slate-50 hover:bg-amber-50 border-slate-200 text-slate-900'
+                      }`}
+                    >
+                      <div className="text-xl font-extrabold">{item.symbol}</div>
+                    </button>
+                  );
+                })}
+              </div>
             </div>
-            <div className="grid grid-cols-4 sm:grid-cols-7 gap-2">
-              {data.initials.map((item) => {
-                const isSelected = selectedSound?.symbol === item.symbol;
-                return (
-                  <button
-                    key={item.symbol}
-                    type="button"
-                    onClick={() => handleSelectSound(item)}
-                    className={`p-3 rounded-xl border text-center transition cursor-pointer ${
-                      isSelected
-                        ? 'bg-amber-500 text-white border-amber-500 shadow-sm'
-                        : 'bg-slate-50 hover:bg-amber-50 border-slate-200 text-slate-900'
-                    }`}
-                  >
-                    <div className="text-lg font-extrabold">{item.symbol}</div>
-                    <div className={`text-[11px] ${isSelected ? 'text-amber-100' : 'text-slate-500'}`}>
-                      {item.sampleChar}
-                    </div>
-                  </button>
-                );
-              })}
-            </div>
-          </div>
+          )}
 
-          {/* Finals */}
-          <div className="bg-white rounded-2xl border border-slate-200 p-5 space-y-4">
-            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
-              <h2 className="font-bold text-slate-900">2. Vận mẫu (35 nguyên âm & vần)</h2>
-              <div className="flex flex-wrap gap-1.5">
-                {finalGroups.map((grp) => (
-                  <button
-                    key={grp}
-                    type="button"
-                    onClick={() => setFinalFilter(grp)}
-                    className={`px-2.5 py-1 rounded-lg text-xs font-semibold transition cursor-pointer ${
-                      finalFilter === grp
-                        ? 'bg-slate-900 text-white'
-                        : 'bg-slate-100 text-slate-600 hover:bg-slate-200'
-                    }`}
+          {/* SUB-TAB 2: 24 FINALS (No pre-combined initial on tiles!) */}
+          {chartTab === 'finals' && (
+            <div className="bg-white rounded-2xl border border-slate-200 p-5 space-y-4">
+              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                <h2 className="font-bold text-slate-900">Bảng Vận mẫu (24 nguyên âm & vần)</h2>
+                <div className="flex flex-wrap gap-1.5">
+                  {finalGroups.map((grp) => (
+                    <button
+                      key={grp}
+                      type="button"
+                      onClick={() => setFinalFilter(grp)}
+                      className={`px-2.5 py-1 rounded-lg text-xs font-semibold transition cursor-pointer ${
+                        finalFilter === grp
+                          ? 'bg-slate-900 text-white'
+                          : 'bg-slate-100 text-slate-600 hover:bg-slate-200'
+                      }`}
+                    >
+                      {grp}
+                    </button>
+                  ))}
+                </div>
+              </div>
+              <div className="grid grid-cols-4 sm:grid-cols-6 md:grid-cols-8 gap-2.5">
+                {filteredFinals.map((item) => {
+                  const isSelected = selectedSound?.symbol === item.symbol;
+                  return (
+                    <button
+                      key={item.symbol}
+                      type="button"
+                      onClick={() => handleSelectSound(item)}
+                      className={`py-4 px-2 rounded-xl border text-center transition cursor-pointer ${
+                        isSelected
+                          ? 'bg-amber-500 text-white border-amber-500 shadow-sm'
+                          : 'bg-slate-50 hover:bg-amber-50 border-slate-200 text-slate-900'
+                      }`}
+                    >
+                      <div className="text-xl font-extrabold">{item.symbol}</div>
+                      <div className={`text-[10px] mt-0.5 ${isSelected ? 'text-amber-100' : 'text-slate-400'}`}>
+                        {item.group}
+                      </div>
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+          )}
+
+          {/* SUB-TAB 3: FULL PINYIN COMBINATION CHART */}
+          {chartTab === 'combo' && (
+            <div className="bg-white rounded-2xl border border-slate-200 p-5 space-y-4">
+              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                <div>
+                  <h2 className="font-bold text-slate-900">Bảng ghép vần Pinyin (Tra cứu)</h2>
+                  <p className="text-xs text-slate-500">Chạm vào bất kỳ âm tiết nào để nghe phát âm chuẩn.</p>
+                </div>
+                {selectedCombo && (
+                  <div className="px-3 py-1.5 rounded-xl bg-amber-50 border border-amber-200 text-xs font-bold text-amber-900">
+                    Đang đọc: {selectedCombo.syllable} ({selectedCombo.hanzi})
+                  </div>
+                )}
+              </div>
+
+              <div className="space-y-2.5 max-h-[460px] overflow-y-auto pr-1">
+                {PINYIN_COMBINATION_ROWS.map((row) => (
+                  <div
+                    key={row.initial}
+                    className="p-3 rounded-xl bg-slate-50 border border-slate-200/80 flex flex-col sm:flex-row sm:items-center gap-2.5"
                   >
-                    {grp}
-                  </button>
+                    <div className="w-10 h-10 rounded-lg bg-slate-900 text-white font-extrabold flex items-center justify-center shrink-0 text-sm">
+                      {row.initial}
+                    </div>
+                    <div className="flex flex-wrap gap-1.5">
+                      {Object.entries(row.syllables).map(([fin, hanzi]) => {
+                        const syl = `${row.initial}${fin}`;
+                        const active = selectedCombo?.syllable === syl;
+                        return (
+                          <button
+                            key={syl}
+                            type="button"
+                            onClick={() => handleSelectCombo(syl, hanzi)}
+                            className={`px-2.5 py-1.5 rounded-lg border text-xs font-bold transition cursor-pointer ${
+                              active
+                                ? 'bg-amber-500 text-white border-amber-500'
+                                : 'bg-white hover:bg-amber-50 border-slate-200 text-slate-800'
+                            }`}
+                          >
+                            {syl}
+                          </button>
+                        );
+                      })}
+                    </div>
+                  </div>
                 ))}
               </div>
             </div>
-            <div className="grid grid-cols-4 sm:grid-cols-7 gap-2">
-              {filteredFinals.map((item) => {
-                const isSelected = selectedSound?.symbol === item.symbol;
-                return (
-                  <button
-                    key={item.symbol}
-                    type="button"
-                    onClick={() => handleSelectSound(item)}
-                    className={`p-3 rounded-xl border text-center transition cursor-pointer ${
-                      isSelected
-                        ? 'bg-amber-500 text-white border-amber-500 shadow-sm'
-                        : 'bg-slate-50 hover:bg-amber-50 border-slate-200 text-slate-900'
-                    }`}
-                  >
-                    <div className="text-lg font-extrabold">{item.symbol}</div>
-                    <div className={`text-[11px] ${isSelected ? 'text-amber-100' : 'text-slate-500'}`}>
-                      {item.sampleChar}
-                    </div>
-                  </button>
-                );
-              })}
-            </div>
-          </div>
+          )}
         </div>
       )}
 

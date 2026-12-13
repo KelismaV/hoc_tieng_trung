@@ -1,0 +1,86 @@
+// Ánh xạ chuẩn xác từng Thanh mẫu (23), Vận mẫu (24) và Âm tiết ghép sang chữ Hán đại diện
+// giúp Web Speech API (zh-CN) phát âm chuẩn tiếng Phổ thông thay vì đọc ký tự Latin rời rạc.
+
+export const pinyinAudioMap = {
+  // 23 Thanh mẫu (Initials)
+  b: { char: '玻', reading: 'bō', vietHint: 'p/b môi khép bật nhẹ (không bật hơi)' },
+  p: { char: '坡', reading: 'pō', vietHint: 'p bật hơi mạnh từ hai môi' },
+  m: { char: '摸', reading: 'mō', vietHint: 'm giống tiếng Việt' },
+  f: { char: '佛', reading: 'fó', vietHint: 'ph giống tiếng Việt' },
+  d: { char: '得', reading: 'dé', vietHint: 't không bật hơi (đầu lưỡi chạm lợi)' },
+  t: { char: '特', reading: 'tè', vietHint: 'th bật hơi mạnh' },
+  n: { char: '讷', reading: 'nè', vietHint: 'n giống tiếng Việt' },
+  l: { char: '勒', reading: 'lē', vietHint: 'l giống tiếng Việt' },
+  g: { char: '哥', reading: 'gē', vietHint: 'c/k không bật hơi' },
+  k: { char: '科', reading: 'kē', vietHint: 'kh bật hơi mạnh từ cuống họng' },
+  h: { char: '喝', reading: 'hē', vietHint: 'kh nhẹ, ma sát ở cuống họng' },
+  j: { char: '基', reading: 'jī', vietHint: 'ch nhẹ, mặt lưỡi chạm ngạc cứng' },
+  q: { char: '欺', reading: 'qī', vietHint: 'ch bật hơi mạnh, mặt lưỡi chạm ngạc cứng' },
+  x: { char: '希', reading: 'xī', vietHint: 'x nhẹ, lưỡi phẳng, hơi thoát qua kẽ răng' },
+  zh: { char: '知', reading: 'zhī', vietHint: 'tr uốn lưỡi, không bật hơi' },
+  ch: { char: '蚩', reading: 'chī', vietHint: 'tr uốn lưỡi, bật hơi mạnh' },
+  sh: { char: '诗', reading: 'shī', vietHint: 's uốn lưỡi' },
+  r: { char: '日', reading: 'rì', vietHint: 'r uốn lưỡi, rung nhẹ dây thanh' },
+  z: { char: '资', reading: 'zī', vietHint: 'dz đầu lưỡi thẳng, không bật hơi' },
+  c: { char: '雌', reading: 'cī', vietHint: 'tx đầu lưỡi thẳng, bật hơi mạnh' },
+  s: { char: '思', reading: 'sī', vietHint: 'x đầu lưỡi thẳng' },
+  y: { char: '衣', reading: 'yī', vietHint: 'i/y bán nguyên âm đầu lưỡi cao' },
+  w: { char: '乌', reading: 'wū', vietHint: 'u/w bán nguyên âm tròn môi' },
+
+  // 24 Vận mẫu (Finals)
+  a: { char: '啊', reading: 'ā', vietHint: 'a mở rộng miệng' },
+  o: { char: '喔', reading: 'ō', vietHint: 'ô/o tròn môi' },
+  e: { char: '鹅', reading: 'é', vietHint: 'ơ cuống họng, môi hơi dẹt' },
+  i: { char: '衣', reading: 'yī', vietHint: 'i kéo dài (sau z,c,s,zh,ch,sh,r đọc gần ư)' },
+  u: { char: '乌', reading: 'wū', vietHint: 'u tròn môi nhô ra' },
+  ü: { char: '迂', reading: 'yū', vietHint: 'khẩu hình u, phát âm i (tròn môi)' },
+  ai: { char: '哀', reading: 'āi', vietHint: 'ai giống tiếng Việt' },
+  ei: { char: '诶', reading: 'ēi', vietHint: 'ây giống tiếng Việt' },
+  ui: { char: '威', reading: 'wēi', vietHint: 'uây (viết tắt của uei)' },
+  ao: { char: '熬', reading: 'āo', vietHint: 'ao giống tiếng Việt' },
+  ou: { char: '欧', reading: 'ōu', vietHint: 'âu giống tiếng Việt' },
+  iu: { char: '优', reading: 'yōu', vietHint: 'iêu/iâu (viết tắt của iou)' },
+  ie: { char: '耶', reading: 'yē', vietHint: 'i-ê' },
+  üe: { char: '约', reading: 'yuē', vietHint: 'uê (tròn môi ü + ê)' },
+  er: { char: '儿', reading: 'ér', vietHint: 'ơ đồng thời uốn cong đầu lưỡi lên' },
+  an: { char: '安', reading: 'ān', vietHint: 'an giống tiếng Việt' },
+  en: { char: '恩', reading: 'ēn', vietHint: 'ân giống tiếng Việt' },
+  in: { char: '因', reading: 'yīn', vietHint: 'in giống tiếng Việt' },
+  un: { char: '温', reading: 'wēn', vietHint: 'uân (viết tắt của uen)' },
+  ün: { char: '晕', reading: 'yūn', vietHint: 'uyên (tròn môi ü + n)' },
+  ang: { char: '昂', reading: 'áng', vietHint: 'ang mở rộng cuống họng' },
+  eng: { char: '鞥', reading: 'ēng', vietHint: 'âng tiếng Việt' },
+  ing: { char: '英', reading: 'yīng', vietHint: 'ing giống tiếng Việt' },
+  ong: { char: '轰', reading: 'hōng', vietHint: 'ung tròn môi (âm mũi)' },
+};
+
+// Một số âm tiết ghép vần tiêu biểu (dùng cho tab Bảng ghép vần)
+export const PINYIN_COMBINATION_ROWS = [
+  { initial: 'b', syllables: { a: '八', o: '玻', i: '逼', u: '不', ai: '白', ei: '杯', ao: '包', an: '班', en: '本', ang: '帮', eng: '崩', ing: '冰' } },
+  { initial: 'p', syllables: { a: '趴', o: '坡', i: '批', u: '扑', ai: '拍', ei: '胚', ao: '抛', ou: '剖', an: '潘', en: '喷', ang: '胖', eng: '烹', ing: '平' } },
+  { initial: 'm', syllables: { a: '妈', o: '摸', e: '么', i: '咪', u: '木', ai: '买', ei: '美', ao: '猫', ou: '某', iu: '谬', ie: '灭', an: '满', en: '门', in: '民', ang: '忙', eng: '梦', ing: '明' } },
+  { initial: 'f', syllables: { a: '发', o: '佛', u: '夫', ei: '飞', ou: '否', an: '翻', en: '分', ang: '方', eng: '风' } },
+  { initial: 'd', syllables: { a: '大', e: '得', i: '低', u: '都', ai: '代', ei: '得', ao: '刀', ou: '豆', iu: '丢', ie: '爹', an: '单', un: '蹲', ang: '当', eng: '灯', ing: '丁', ong: '东' } },
+  { initial: 't', syllables: { a: '他', e: '特', i: '梯', u: '土', ai: '太', ao: '涛', ou: '头', ie: '贴', an: '谈', un: '吞', ang: '汤', eng: '疼', ing: '听', ong: '通' } },
+  { initial: 'n', syllables: { a: '那', e: '呢', i: '你', u: '努', ü: '女', ai: '奶', ei: '内', ao: '脑', iu: '牛', ie: '捏', üe: '虐', an: '南', en: '嫩', in: '您', ang: '囊', eng: '能', ing: '宁', ong: '农' } },
+  { initial: 'l', syllables: { a: '拉', e: '乐', i: '里', u: '路', ü: '绿', ai: '来', ei: '累', ao: '老', ou: '楼', iu: '六', ie: '列', üe: '略', an: '蓝', in: '林', un: '轮', ang: '狼', eng: '冷', ing: '零', ong: '龙' } },
+  { initial: 'g', syllables: { a: '嘎', e: '哥', u: '姑', ai: '该', ei: '给', ui: '归', ao: '高', ou: '狗', an: '干', en: '跟', un: '滚', ang: '刚', eng: '更', ong: '工' } },
+  { initial: 'k', syllables: { a: '咖', e: '科', u: '哭', ai: '开', ui: '亏', ao: '考', ou: '口', an: '看', en: '肯', un: '昆', ang: '康', eng: '坑', ong: '空' } },
+  { initial: 'h', syllables: { a: '哈', e: '喝', u: '呼', ai: '海', ei: '黑', ui: '灰', ao: '好', ou: '猴', an: '汉', en: '很', un: '婚', ang: '行', eng: '哼', ong: '红' } },
+  { initial: 'j', syllables: { i: '鸡', ü: '居', iu: '九', ie: '姐', üe: '觉', in: '今', ün: '军', ing: '京' } },
+  { initial: 'q', syllables: { i: '七', ü: '区', iu: '秋', ie: '切', üe: '缺', in: '亲', ün: '群', ing: '清' } },
+  { initial: 'x', syllables: { i: '西', ü: '需', iu: '休', ie: '谢', üe: '学', in: '新', ün: '寻', ing: '星' } },
+  { initial: 'zh', syllables: { a: '扎', e: '这', i: '知', u: '猪', ai: '摘', ui: '追', ao: '招', ou: '周', an: '站', en: '真', un: '准', ang: '张', eng: '正', ong: '中' } },
+  { initial: 'ch', syllables: { a: '茶', e: '车', i: '吃', u: '出', ai: '拆', ui: '吹', ao: '超', ou: '抽', an: '产', en: '陈', un: '春', ang: '长', eng: '成', ong: '冲' } },
+  { initial: 'sh', syllables: { a: '沙', e: '社', i: '诗', u: '书', ai: '晒', ei: '谁', ui: '水', ao: '少', ou: '手', an: '山', en: '身', un: '顺', ang: '上', eng: '生' } },
+  { initial: 'r', syllables: { e: '热', i: '日', u: '如', ui: '瑞', ao: '绕', ou: '肉', an: '然', en: '人', un: '润', ang: '让', eng: '扔', ong: '容' } },
+  { initial: 'z', syllables: { a: '杂', e: '则', i: '资', u: '租', ai: '在', ei: '贼', ui: '嘴', ao: '早', ou: '走', an: '赞', en: '怎', un: '尊', ang: '脏', eng: '增', ong: '宗' } },
+  { initial: 'c', syllables: { a: '擦', e: '测', i: '雌', u: '粗', ai: '菜', ui: '催', ao: '草', ou: '凑', an: '参', en: '岑', un: '村', ang: '苍', eng: '层', ong: '从' } },
+  { initial: 's', syllables: { a: '撒', e: '色', i: '思', u: '苏', ai: '赛', ui: '岁', ao: '扫', ou: '搜', an: '三', en: '森', un: '孙', ang: '桑', eng: '僧', ong: '松' } },
+  { initial: 'y', syllables: { a: '呀', o: '哟', e: '耶', i: '衣', u: '鱼', ao: '腰', ou: '优', ie: '爷', üe: '月', an: '烟', in: '音', ün: '云', ang: '羊', eng: '英', ong: '用' } },
+  { initial: 'w', syllables: { a: '哇', o: '我', u: '乌', ai: '外', ei: '威', an: '弯', en: '温', ang: '王', eng: '翁' } },
+];
+
+export function getAudioCharForPinyin(symbol) {
+  return pinyinAudioMap[symbol]?.char || symbol;
+}

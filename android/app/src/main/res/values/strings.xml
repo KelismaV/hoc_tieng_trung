@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Han Ngu Lo Trinh</string>
+    <string name="title_activity_main">Han Ngu Lo Trinh</string>
+    <string name="package_name">com.hoctiengtrung.app</string>
+    <string name="custom_url_scheme">com.hoctiengtrung.app</string>
+</resources>

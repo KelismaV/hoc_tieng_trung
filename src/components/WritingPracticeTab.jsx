@@ -43,9 +43,18 @@ export default function WritingPracticeTab({ words, speechRate }) {
         drawingWidth: 16,
         showHintAfterMisses: 2,
         highlightOnComplete: true,
+        charDataLoader: (char, onLoad, onError) => {
+          fetch(`/hanzi-data/${encodeURIComponent(char)}.json`)
+            .then((res) => {
+              if (!res.ok) throw new Error(`Missing stroke data for ${char}`);
+              return res.json();
+            })
+            .then(onLoad)
+            .catch(onError);
+        },
         onLoadCharDataError: () => {
           if (!cancelled) {
-            setStatusMsg(`Không tải được dữ liệu nét chữ "${activeChar}". Kiểm tra kết nối mạng.`);
+            setStatusMsg(`Chưa có dữ liệu nét chữ cục bộ cho "${activeChar}".`);
           }
         },
       });
